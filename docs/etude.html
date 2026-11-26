@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Étude du marché de l'occasion</title>
+<meta name="description" content="Étude du marché de la voiture d'occasion à partir de 489 454 annonces leboncoin et des immatriculations du SDES : ce qui fait le prix, et comment reconnaître une bonne affaire.">
+<link rel="stylesheet" href="style.css?v=202611260926">
+<style>
+.etude { max-width: 780px; margin: 0 auto; }
+.etude h2 { text-align: left; margin-top: 48px; }
+.etude h2 .num { color: var(--accent); margin-right: 6px; }
+.etude p, .etude li { font-size: 17px; line-height: 1.65; }
+.etude .chapeau { font-size: 19px; color: var(--muted); }
+.limite { display: block; margin: 4px 0 0; font-size: 13.5px; color: var(--muted); padding-left: 10px; border-left: 3px solid var(--line); }
+.cle { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin: 18px 0; }
+.cle b { color: var(--accent); }
+.question { font-size: 20px; font-weight: 700; line-height: 1.4; border-left: 5px solid var(--accent); padding: 10px 16px; background: var(--surface); border-radius: 0 12px 12px 0; }
+.a-valider { display: inline-block; font-size: 12px; font-weight: 700; color: var(--haut); border: 1px solid var(--haut); border-radius: 6px; padding: 0 6px; margin-left: 6px; vertical-align: middle; }
+figure.graphe { margin: 22px 0; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+figure.graphe h3 { margin: 0 0 10px; font-size: 18px; line-height: 1.3; }
+figure.graphe svg { width: 100%; height: auto; display: block; }
+figure.graphe svg text { font: 12px system-ui, sans-serif; fill: var(--muted); }
+figure.graphe .lecture { margin: 10px 0 4px; font-size: 15.5px; }
+figure.graphe figcaption { font-size: 12.5px; color: var(--muted); }
+table.sources { width: 100%; border-collapse: collapse; font-size: 14px; margin: 14px 0; }
+table.sources th, table.sources td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.sources th { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+.tableau-defile { overflow-x: auto; }
+.reco { counter-reset: r; list-style: none; padding: 0; }
+.reco li { counter-increment: r; position: relative; padding: 12px 14px 12px 52px; margin: 10px 0; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
+.reco li::before { content: counter(r); position: absolute; left: 14px; top: 12px; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 800; display: grid; place-items: center; font-size: 14px; }
+</style>
+</head>
+<body>
+<nav class="onglets" aria-label="Pages du site"><div>
+  <a href="etude.html" aria-current="page">📊 L'étude</a>
+  <a href="index.html">🚗 Trouver ma voiture</a>
+  <a href="verifier.html">€ Vérifier le prix<span class="long"> de mon annonce</span></a>
+</div></nav>
+<div class="wrap"><article class="etude">
+
+<header class="hero" style="text-align:left">
+  <h1>Voiture d'occasion : <span>ce qui fait le prix</span></h1>
+  <p class="chapeau" id="chapeau">Étude du marché à partir des annonces leboncoin et des immatriculations publiées par l'État.</p>
+</header>
+
+<h2><span class="num">1</span>Le marché</h2>
+<p>Le marché étudié est celui de la <b>voiture particulière d'occasion</b> vendue en France, par des particuliers comme par des professionnels.
+Code d'activité (nomenclature NAF de l'INSEE) : <b>45.11Z, Commerce de voitures et de véhicules automobiles légers</b><span class="a-valider">à valider par le groupe</span>.</p>
+<p id="marche"></p>
+
+<h2><span class="num">2</span>Les données récupérées</h2>
+<div class="tableau-defile"><table class="sources">
+  <thead><tr><th>Source</th><th>Nature</th><th>Rythme</th><th>Unité · clé</th><th>Récupérée</th></tr></thead>
+  <tbody id="sources"></tbody>
+</table></div>
+<p id="nettoyage"></p>
+
+<h2><span class="num">3</span>La question posée</h2>
+<p>Notre utilisateur<span class="a-valider">à valider par le groupe</span> : <b>une personne qui achète sa première voiture d'occasion, avec un budget de 5 000 à 15 000 €, et qui cherche sur leboncoin</b>. Elle ne sait pas si le prix d'une annonce est juste ni quelle voiture viser.</p>
+<p class="question">À budget donné, qu'est-ce qui fait le prix d'une voiture d'occasion sur leboncoin, et à quel prix une annonce devient-elle une bonne affaire ?</p>
+
+<h2><span class="num">4</span>Les résultats</h2>
+<div id="resultats"></div>
+
+<h2><span class="num">5</span>La recommandation<span class="a-valider">à valider par le groupe</span></h2>
+<ol class="reco" id="reco"></ol>
+<p>Pour appliquer ces règles à une annonce précise, nous avons construit deux outils : <a href="index.html">trouver la voiture adaptée à son budget et à son usage</a>, et <a href="verifier.html">vérifier le prix d'une annonce</a> par rapport aux annonces comparables.</p>
+
+<h2><span class="num">6</span>Ce que la donnée ne dit pas</h2>
+<ul id="ne-dit-pas"></ul>
+
+<h2><span class="num">7</span>L'étude qu'il faudrait payer pour le savoir</h2>
+<ul id="a-payer"></ul>
+
+<h2><span class="num">8</span>Le dépôt</h2>
+<ul id="depot"></ul>
+
+</article></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const NF = new Intl.NumberFormat('fr-FR', {maximumFractionDigits: 0});
+const nb = v => NF.format(v), eur = v => NF.format(Math.round(v / 10) * 10) + ' €';
+const pc = (x, d = 0) => (x * 100).toLocaleString('fr-FR', {minimumFractionDigits: d, maximumFractionDigits: d}) + ' %';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+Promise.all([fetch('data/etude.json').then(r => r.json()), fetch('data/immatriculations_regions.json').then(r => r.json()), fetch('data/insee_regions.json').then(r => r.json())])
+  .then(([E, S, I]) => rediger(E, E.leboncoin, S, I));
+
+function rediger(E, L, S, I) {
+  const an = E.sdes.annee, neufs = S.regions.reduce((s, r) => s + (r.neufs[an]?.total || 0), 0), occ = E.sdes.occasions;
+  const lbcSrc = `annonces leboncoin collectées ${E.collecte}`;
+  const legende = n => `Source : ${lbcSrc} · effectif : ${nb(n)} annonces · calculs : scripts/etude_leboncoin.ps1`;
+
+  $('#chapeau').textContent = `Étude du marché à partir de ${nb(L.n)} annonces leboncoin et des immatriculations publiées par l'État : ce qui fait le prix d'une voiture d'occasion, et comment reconnaître une bonne affaire.`;
+
+  // 1. Le marché
+  $('#marche').innerHTML = `En ${an}, <b>${nb(occ)} voitures d'occasion</b> ont changé de propriétaire en France, soit <b>${(occ / neufs).toLocaleString('fr-FR', {maximumFractionDigits: 1})} fois plus</b> que de voitures neuves immatriculées (${nb(neufs)}). ${pc(I.france.menages_motorises / 100)} des ménages ont au moins une voiture (INSEE, ${esc(I.millesimes.menages_motorises)}).
+    <span class="limite">Limite : une immatriculation d'occasion compte un changement de titulaire, pas un prix ; elle inclut les reprises entre professionnels. Données ${an}, publiées en ${esc(E.sdes.millesime)}.</span>`;
+
+  // 2. Les sources
+  const src = [
+    [`<a href="https://www.leboncoin.fr/c/voitures" target="_blank" rel="noopener">leboncoin, rubrique Voitures</a>`, `Secondaire (annonces publiées par des tiers), collectée par nous`, `Quotidien (stock du jour : pas d'historique avant la collecte)`, `L'annonce · identifiant de l'annonce`, `${E.collecte} · ${nb(L.n)} annonces`],
+    [`<a href="${esc(E.sdes.jeu)}" target="_blank" rel="noopener">SDES, immatriculations de véhicules routiers</a>`, `Secondaire, donnée ouverte (État)`, `Annuel`, `Commune × carburant × neuf/occasion · code commune INSEE, agrégé par région`, `16/10/2026 (millésime ${esc(E.sdes.millesime)})`],
+    [`<a href="https://api.insee.fr/melodi" target="_blank" rel="noopener">INSEE, API Melodi</a> (population, Filosofi, recensement)`, `Secondaire, donnée ouverte`, `Annuel`, `Région · code région INSEE`, `16/10/2026 (millésime ${esc(I.millesimes.population)})`],
+  ];
+  $('#sources').innerHTML = src.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('');
+  $('#nettoyage').innerHTML = `Pour chaque annonce, nous gardons dix champs : identifiant, prix, marque, modèle, année, kilométrage, carburant, boîte, puissance et type de vendeur. Les prix symboliques (moins de 300 €) et les valeurs impossibles sont écartés, les doublons supprimés.
+    <span class="limite">Limite : la collecte a parcouru les annonces par prix croissant et n'est pas complète au-delà de 15 000 € (${pc(1 - L.prix.sous15k)} seulement des annonces collectées dépassent ce prix) : les voitures récentes et chères sont sous-représentées.</span>`;
+
+  // 4. Résultats
+  const R = [];
+  // Graphique 1 : prix médian par âge
+  {
+    const d = L.ages.filter(a => a[2] >= 500), a5 = d.find(a => a[0] === 5), a10 = d.find(a => a[0] === 10), a15 = d.find(a => a[0] === 15);
+    R.push(graphe(`Une voiture d'occasion perd environ ${pc(L.perteAn)} de son prix chaque année`,
+      barres(d.map(a => [a[0] + '', a[1]]), v => nb(v / 1000) + ' k€', 'âge (années)'),
+      `Lecture : une voiture de 5 ans est affichée ${eur(a5[1])} en prix médian, une de 10 ans ${eur(a10[1])} et une de 15 ans ${eur(a15[1])}. Entre 3 et 15 ans, le prix médian baisse d'environ ${pc(L.perteAn)} par an.`,
+      legende(d.reduce((s, a) => s + a[2], 0)) + ' (âges comptant au moins 500 annonces)',
+      `Limite : les voitures jeunes et chères sont sous-représentées (collecte incomplète au-delà de 15 000 €), ce qui tire vers le bas les prix médians des premières années. Les ${pc(L.perteAn)} par an mêlent l'âge, les kilomètres accumulés et le changement de modèles d'une année à l'autre ; à modèle et kilométrage égaux, une année de plus coûte ${pc(-L.test.an.effet, 1)} (test ci-dessous).`));
+  }
+  // Graphique 2 : à âge égal, prix selon le kilométrage
+  {
+    const d = L.km812, p0 = d[1], pF = d.at(-1), haut = Math.max(...d.map(k => k[1])), pM = d.find(k => k[0] > p0[0] && k[1] < 0.95 * haut);
+    R.push(graphe(`Entre 8 et 12 ans, le prix médian ne baisse nettement qu'au-delà de ${nb(pM[0])} km`,
+      barres(d.map(k => [nb(k[0] / 1000) + 'k', k[1]]), v => nb(v / 1000) + ' k€', 'kilométrage (tranches de 20 000 km)'),
+      `Lecture : parmi les voitures de 8 à 12 ans, celles qui ont entre ${nb(p0[0])} et ${nb(p0[0] + 20000)} km sont affichées ${eur(p0[1])} en prix médian, contre ${eur(pM[1])} entre ${nb(pM[0])} et ${nb(pM[0] + 20000)} km et ${eur(pF[1])} au-delà de ${nb(pF[0])} km.`,
+      legende(d.reduce((s, k) => s + k[2], 0)) + ' (voitures de 8 à 12 ans, tranches d\'au moins 100 annonces)',
+      `Limite : le palier sous ${nb(pM[0])} km vient en partie de la collecte, incomplète au-delà de 15 000 € : les voitures peu kilométrées les plus chères manquent, ce qui tire leur prix médian vers le bas. Et à âge égal, peu et beaucoup kilométrées ne sont pas les mêmes modèles (les grosses rouleuses sont souvent des diesels plus chers neufs). Le test ci-dessous compare à voiture égale : 10 000 km de plus y coûtent ${pc(-L.test.km10k.effet, 1)} du prix.`));
+  }
+  // Résultat 3 : dispersion
+  R.push(`<div class="cle"><b>Pour une même voiture, les prix demandés varient de ${pc(L.dispersion.ecartMedian)}.</b> Dans les ${nb(L.dispersion.groupes)} groupes d'annonces de même modèle, même année et même tranche de 20 000 km (au moins 30 annonces chacun, ${nb(L.dispersion.annonces)} annonces), le quart le plus cher est en médiane ${pc(L.dispersion.ecartMedian)} au-dessus du quart le moins cher.
+    <span class="limite">Limite : l'écart inclut ce que l'annonce ne dit pas (état, finition, options, entretien) ; tout l'écart n'est donc pas de la « marge » à négocier.</span></div>`);
+  // Graphique 4 : test
+  {
+    const T = L.test, e = [['Vendeur professionnel', T.pro], ['Boîte automatique', T.auto], ['Essence (au lieu de diesel)', T.essence], ['10 000 km de plus', T.km10k], ['Un an de plus', T.an]];
+    R.push(graphe(`À voiture égale, un vendeur professionnel affiche des prix ${pc(T.pro.effet)} plus élevés`,
+      effets(e),
+      `Lecture : à modèle, âge, kilométrage, puissance, boîte et carburant identiques, une annonce de professionnel est ${pc(T.pro.effet)} plus chère qu'une annonce de particulier (intervalle de confiance à 95 % : ${pc(T.pro.bas, 1)} à ${pc(T.pro.haut, 1)}). Une voiture affichée 10 000 € par un professionnel le serait environ ${eur(10000 / (1 + T.pro.effet))} par un particulier.`,
+      legende(T.annonces) + ` (annonces dont la puissance est connue, ${nb(T.modeles)} modèles)`,
+      `Hypothèse testée. H0 : à voiture égale, le type de vendeur ne change pas le prix ; H1 : il le change. Test choisi : régression du logarithme du prix avec un effet fixe par modèle, puis test de nullité du coefficient « vendeur pro » (test z). Pourquoi : le prix est une variable quantitative et le vendeur une variable binaire, mais pros et particuliers ne vendent pas les mêmes voitures ; la régression multiple compare à voiture égale, ce qu'un simple test t de comparaison de moyennes ne fait pas. Résultat : z = ${T.pro.z.toLocaleString('fr-FR', {maximumFractionDigits: 0})}, p < 0,001 ; H0 est rejetée. Taille d'effet : d de Cohen = ${L.cohenPro.toLocaleString('fr-FR', {maximumFractionDigits: 2})}, un effet petit à moyen. Le modèle explique ${pc(T.r2Intra)} des écarts de prix au sein d'un même modèle.
+       <br>Limite : avec ${nb(T.annonces)} annonces, presque tout écart devient « significatif » ; c'est la taille de l'effet qui compte. Les erreurs types supposent des annonces indépendantes, et le surcoût du pro peut payer une garantie que l'annonce ne mentionne pas.`));
+  }
+  // Graphique 5 : croisement avec les immatriculations (donnée ouverte)
+  {
+    const lc = L.carburants, ln = L.n, sc = E.sdes.carburants;
+    const lignes = [['Diesel', lc['Diesel'] / ln, sc['Diesel'] / occ], ['Essence', lc['Essence'] / ln, sc['Essence'] / occ],
+      ['Hybride non rechargeable', lc['Hybride'] / ln, sc['Hybride non rechargeable'] / occ], ['Hybride rechargeable', lc['Hybride rechargeable'] / ln, sc['Hybride rechargeable'] / occ], ['Électrique', lc['Électrique'] / ln, sc['Électrique'] / occ]];
+    R.push(graphe(`Le diesel pèse plus dans les annonces que dans les ventes, les hybrides deux fois moins`,
+      doubles(lignes),
+      `Lecture : le diesel représente ${pc(lignes[0][1])} des annonces collectées, contre ${pc(lignes[0][2])} des voitures d'occasion immatriculées en ${an} ; les hybrides non rechargeables ${pc(lignes[2][1], 1)} des annonces contre ${pc(lignes[2][2], 1)} des ventes. À petit budget, l'offre est surtout faite de diesels anciens.`,
+      `Sources : ${lbcSrc} (${nb(ln)} annonces) ; SDES, immatriculations de voitures d'occasion ${an} (${nb(occ)} véhicules), jointure sur le carburant`,
+      `Limite : les deux sources ne mesurent pas la même chose (un stock d'annonces sur deux semaines, des ventes sur un an) et la collecte est presque limitée aux voitures de moins de 15 000 €, plus anciennes donc plus souvent diesel. Les catégories « GPL » et « Autre » ne se recoupent pas exactement et sont laissées de côté.`));
+  }
+  $('#resultats').innerHTML = R.join('');
+
+  // 5. Recommandation
+  const top = L.topModeles.slice(0, 3).map(m => m[0]).join(', ');
+  $('#reco').innerHTML = [
+    `<b>Ne jugez jamais un prix seul : comparez-le à la cote du même modèle, de la même année et du même kilométrage.</b> Pour une même voiture, les prix demandés varient de ${pc(L.dispersion.ecartMedian)} ; une annonce dans le quart le moins cher est une bonne affaire, au-dessus du quart le plus cher il faut négocier ou passer.`,
+    `<b>Chez un particulier, attendez-vous à payer environ ${pc(1 - 1 / (1 + L.test.pro.effet))} de moins qu'à un professionnel.</b> Chez un pro, ce surcoût n'est justifié que s'il s'accompagne d'une garantie écrite.`,
+    `<b>Avec 10 000 €, visez une voiture d'environ ${L.ages.reduce((b, a) => Math.abs(a[1] - 10000) < Math.abs(b[1] - 10000) ? a : b)[0]} ans</b> (c'est l'âge dont le prix médian est le plus proche de 10 000 €), et regardez d'abord les modèles les plus proposés (${esc(top)}) : avec des milliers d'annonces, la comparaison est plus facile et la négociation plus forte.`,
+    `<b>Préférez une boîte manuelle si l'automatique n'est pas indispensable</b> : à voiture égale, elle coûte environ ${pc(1 - 1 / (1 + L.test.auto.effet))} de moins.`,
+  ].map(t => `<li>${t}</li>`).join('');
+
+  // 6. Ce que la donnée ne dit pas
+  $('#ne-dit-pas').innerHTML = [
+    `<b>Le prix de vente réel.</b> Nous voyons des prix demandés ; le prix payé après négociation n'est publié nulle part.`,
+    `<b>L'état de la voiture.</b> Entretien, accidents, usure, options : rien de cela n'est dans les champs que nous avons gardés, alors que c'est une partie de l'écart de ${pc(L.dispersion.ecartMedian)} entre annonces comparables.`,
+    `<b>Le temps de vente.</b> Notre collecte couvre deux semaines (${E.collecte}) : nous ne savons pas en combien de temps une annonce part, ni si une annonce trop chère finit par baisser.`,
+    `<b>Le haut du marché.</b> Au-delà de 15 000 €, la collecte est incomplète : nos résultats valent pour les voitures à petit et moyen budget.`,
+    `<b>Le reste du marché.</b> leboncoin n'est qu'un canal : les concessions, La Centrale ou les ventes entre proches n'y sont pas. Nous ne savons pas si les prix y sont différents.`,
+    `<b>Le droit d'utiliser ces annonces.</b> Ce ne sont pas des données ouvertes : les conditions de leboncoin encadrent leur réutilisation. Nous ne publions que des chiffres agrégés, jamais les annonces elles-mêmes.`,
+  ].map(t => `<li>${t}</li>`).join('');
+
+  // 7. L'étude à payer
+  $('#a-payer').innerHTML = [
+    `<b>Les prix réellement payés</b> : une base de transactions de voitures d'occasion (prix de vente, date, modèle, kilométrage), comme en vendent les éditeurs de cotes ou les sociétés spécialisées dans les données d'immatriculation, pour mesurer l'écart entre prix demandé et prix payé.`,
+    `<b>Une enquête auprès d'acheteurs récents</b> (quelques centaines de personnes ayant acheté une voiture d'occasion dans l'année) : prix affiché, prix payé, vendeur, pannes dans les six mois. Elle dirait si le surcoût de ${pc(L.test.pro.effet)} des professionnels achète vraiment moins de pannes.`,
+    `<b>Un suivi des annonces dans le temps</b> sur plusieurs mois, pour mesurer la durée de mise en vente et les baisses de prix selon l'écart à la cote.`,
+  ].map(t => `<li>${t}</li>`).join('');
+
+  // 8. Le dépôt
+  $('#depot').innerHTML = [
+    `Dépôt public : <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener">github.com/amandinelegendr/Projet</a>. Les calculs de cette page : <code>scripts/etude_leboncoin.ps1</code>, qui produit <code>docs/data/etude.json</code> (chiffres agrégés seulement). Calculé le ${esc(E.calcule)}.`,
+    `Données ouvertes : <code>scripts/extraction_immatriculations.py</code> (SDES) et <code>scripts/extraction_insee.py</code> (INSEE), avec la source et la date de chaque fichier dans <code>README.md</code>.`,
+    `Code repris : contours des régions et départements de <a href="https://github.com/gregoiredavid/france-geojson" target="_blank" rel="noopener">france-geojson</a> (données IGN/INSEE). Le code du site et des calculs a été écrit avec un agent d'IA (Claude Code) ; chaque chiffre de cette page est recalculé par le script ci-dessus à partir des données, et a été vérifié par le groupe<span class="a-valider">à faire</span>.`,
+  ].map(t => `<li>${t}</li>`).join('');
+}
+
+// ---------- Graphiques (SVG simples, un seul axe des ordonnées) ----------
+function graphe(titre, svg, lecture, source, limite) {
+  return `<figure class="graphe"><h3>${titre}</h3>${svg}<p class="lecture">${lecture}</p><span class="limite">${limite}</span><figcaption style="margin-top:8px">${source}</figcaption></figure>`;
+}
+function barres(d, fmt, axe) {
+  const W = 700, H = 260, g = 48, b = 34, max = Math.max(...d.map(x => x[1])) * 1.08, w = (W - g - 8) / d.length, Y = v => H - b - v / max * (H - b - 16);
+  const pas = [1000, 2000, 5000, 10000, 20000].find(p => max / p <= 6);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(axe)}">`;
+  for (let v = 0; v <= max; v += pas) s += `<line x1="${g}" x2="${W - 8}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--grid)"/><text x="${g - 6}" y="${Y(v) + 4}" text-anchor="end">${fmt(v)}</text>`;
+  const saut = Math.ceil(d.length / 14);
+  d.forEach(([l, v], i) => { const x = g + i * w; s += `<rect x="${x + w * .15}" y="${Y(v)}" width="${w * .7}" height="${H - b - Y(v)}" rx="3" fill="var(--s1)"><title>${esc(l)} : ${eur(v)}</title></rect>`;
+    if (i % saut === 0) s += `<text x="${x + w / 2}" y="${H - b + 15}" text-anchor="middle">${esc(l)}</text>`; });
+  return s + `<text x="${(W + g) / 2}" y="${H - 4}" text-anchor="middle">${esc(axe)}</text></svg>`;
+}
+function effets(e) {
+  const W = 700, H = e.length * 42 + 30, c = 380, max = Math.max(...e.map(x => Math.abs(x[1].haut)), ...e.map(x => Math.abs(x[1].bas))) * 1.15, X = v => c + v / max * 280;
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Effet de chaque caractéristique sur le prix"><line x1="${c}" x2="${c}" y1="4" y2="${H - 22}" stroke="var(--muted)"/>`;
+  e.forEach(([l, t], i) => { const y = 10 + i * 42, v = t.effet;
+    s += `<text x="8" y="${y + 17}" style="fill:var(--text);font-weight:600">${esc(l)}</text><rect x="${Math.min(c, X(v))}" y="${y + 4}" width="${Math.abs(X(v) - c)}" height="20" rx="4" fill="${v >= 0 ? 'var(--s2)' : 'var(--s1)'}"/>
+      <line x1="${X(t.bas)}" x2="${X(t.haut)}" y1="${y + 14}" y2="${y + 14}" stroke="var(--text)" stroke-width="2"/><text x="${v >= 0 ? X(v) + 6 : X(v) - 6}" y="${y + 18}" text-anchor="${v >= 0 ? 'start' : 'end'}" style="fill:var(--text)">${v >= 0 ? '+' : '−'}${pc(Math.abs(v), 1)}</text>`; });
+  return s + `<text x="${c}" y="${H - 6}" text-anchor="middle">effet sur le prix, à voiture égale (trait : intervalle de confiance à 95 %)</text></svg>`;
+}
+function doubles(l) {
+  const W = 700, H = l.length * 46 + 34, g = 190, max = Math.max(...l.flatMap(x => [x[1], x[2]])) * 1.15, X = v => g + v / max * (W - g - 60);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Part de chaque carburant">`;
+  l.forEach(([n, a, b], i) => { const y = 8 + i * 46;
+    s += `<text x="8" y="${y + 24}" style="fill:var(--text);font-weight:600">${esc(n)}</text>
+      <rect x="${g}" y="${y + 4}" width="${X(a) - g}" height="16" rx="3" fill="var(--s1)"/><text x="${X(a) + 5}" y="${y + 16}">${pc(a, 1)}</text>
+      <rect x="${g}" y="${y + 22}" width="${X(b) - g}" height="16" rx="3" fill="var(--s2)"/><text x="${X(b) + 5}" y="${y + 34}">${pc(b, 1)}</text>`; });
+  return s + `<rect x="${g}" y="${H - 18}" width="12" height="12" fill="var(--s1)"/><text x="${g + 18}" y="${H - 8}">annonces leboncoin</text><rect x="${g + 170}" y="${H - 18}" width="12" height="12" fill="var(--s2)"/><text x="${g + 188}" y="${H - 8}">voitures d'occasion immatriculées (SDES)</text></svg>`;
+}
+</script>
+</body>
+</html>

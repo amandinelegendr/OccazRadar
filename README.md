@@ -42,3 +42,14 @@ Aucune dépendance ni clé d'API n'est nécessaire. Si une future source en dema
 ## Publication
 
 *Settings → Pages* : source « Deploy from a branch », branche `main`, dossier `/docs`.
+
+## Étude du marché de l'occasion (`docs/etude.html`)
+
+| Fichier | Contenu |
+| --- | --- |
+| `scripts/etude_leboncoin.ps1` | Calcule les chiffres de l'étude (PowerShell + C#) et écrit `docs/data/etude.json` |
+| `docs/data/etude.json` | Chiffres agrégés seulement (aucune annonce individuelle) |
+| `docs/etude.html` | Page de l'étude, qui lit `etude.json` et les données SDES / INSEE ci-dessus |
+
+- **Annonces leboncoin** : [rubrique Voitures](https://www.leboncoin.fr/c/voitures), collectées du 23/10/2026 au 05/11/2026 (489 454 annonces après nettoyage). Ce ne sont pas des données ouvertes : les annonces brutes restent hors du dépôt (dossier `recherches/`, exclu par `.gitignore`) et seuls des chiffres agrégés sont publiés.
+- Le script lit `recherches/outil-affaire/donnees-utiles.csv` (une ligne par annonce : id, prix, marque, modèle, année, km, carburant, boîte, puissance, vendeur) : `powershell -File scripts/etude_leboncoin.ps1`.
