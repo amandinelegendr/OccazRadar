@@ -62,9 +62,11 @@ public static class Etude {
     var cellules = new Dictionary<string, List<double>>();
     for (int i = 0; i < N; i++) { if (modele[i] == "Autres") continue; string k = marque[i] + "|" + modele[i] + "|" + annee[i] + "|" + (int)(km[i] / 20000);
       if (!cellules.ContainsKey(k)) cellules[k] = new List<double>(); cellules[k].Add(prix[i]); }
-    var ecarts = new List<double>(); int nCell = 0, nAnn = 0;
-    foreach (var v in cellules.Values) { if (v.Count < 30) continue; ecarts.Add(Q(v, .75) / Q(v, .25) - 1); nCell++; nAnn += v.Count; }
-    o.Append("\"dispersion\":{\"ecartMedian\":" + J(Med(ecarts)) + ",\"groupes\":" + nCell + ",\"annonces\":" + nAnn + "},");
+    var ecarts = new List<double>(); var eco = new List<double>(); var ecoEur = new List<double>(); int nCell = 0, nAnn = 0;
+    foreach (var v in cellules.Values) { if (v.Count < 30) continue; double q1 = Q(v, .25), me = Med(v); ecarts.Add(Q(v, .75) / q1 - 1);
+      eco.Add(1 - q1 / me); ecoEur.Add(me - q1); nCell++; nAnn += v.Count; }
+    // Économie d'une bonne affaire : écart entre le prix médian du groupe et le seuil du quart le moins cher
+    o.Append("\"dispersion\":{\"ecartMedian\":" + J(Med(ecarts)) + ",\"economie\":" + J(Med(eco)) + ",\"economieEur\":" + J(Med(ecoEur)) + ",\"groupes\":" + nCell + ",\"annonces\":" + nAnn + "},");
 
     // 5. Test : à voiture égale, un vendeur pro est-il plus cher ? Une boîte automatique ?
     // Régression du log du prix avec effets fixes modèle (transformation « within ») :
@@ -89,6 +91,12 @@ public static class Etude {
       return "{\"effet\":" + J(Math.Exp(beta[a]) - 1) + ",\"bas\":" + J(Math.Exp(beta[a] - 1.96 * se) - 1) + ",\"haut\":" + J(Math.Exp(beta[a] + 1.96 * se) - 1) + ",\"z\":" + J(z) + ",\"p\":" + PNorm(z).ToString("E2", CI) + "}"; };
     o.Append("\"test\":{\"annonces\":" + rows.Count + ",\"modeles\":" + cnt.Count + ",\"r2Intra\":" + J(1 - ssr / sst) + ",\"pro\":" + coef(5) + ",\"auto\":" + coef(4) +
       ",\"an\":" + coef(0) + ",\"km10k\":" + coef(1) + ",\"essence\":" + coef(6) + "},");
+    // Poids de chaque caractéristique : écart-type de sa contribution au log du prix, au sein d'un même modèle (coefficient standardisé)
+    { var grp = new Dictionary<string, int[]> { { "age", new[] { 0 } }, { "kilometrage", new[] { 1, 2 } }, { "puissance", new[] { 3 } }, { "boite", new[] { 4 } }, { "vendeur", new[] { 5 } }, { "carburant", Enumerable.Range(6, carbs.Length).ToArray() } };
+      var c1 = grp.Keys.ToDictionary(k => k, k => 0.0); var c2 = grp.Keys.ToDictionary(k => k, k => 0.0);
+      foreach (var i in rows) { string g = marque[i] + "|" + modele[i]; var x = X(i);
+        foreach (var kv in grp) { double c = 0; foreach (var a in kv.Value) c += (x[a] - moyX[g][a]) * beta[a]; c1[kv.Key] += c; c2[kv.Key] += c * c; } }
+      o.Append("\"poids\":{" + string.Join(",", grp.Keys.Select(k => { double m = c1[k] / rows.Count; return S(k) + ":" + J(Math.Sqrt(c2[k] / rows.Count - m * m)); })) + "},"); }
     // Taille d'effet du vendeur pro : écart des moyennes de résidus pro / particulier, rapporté à l'écart-type des résidus (d de Cohen)
     { double sp = 0, sq = 0, spp = 0, sqq = 0; int np = 0, nq = 0;
       foreach (var i in rows) { string g = marque[i] + "|" + modele[i]; var x = X(i); double y = Math.Log(prix[i]) - moyY[g], f = 0;
