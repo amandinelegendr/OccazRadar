@@ -202,19 +202,19 @@ a.lbc:hover { filter: brightness(1.05); }
 .hero h1 span { color: var(--accent); }
 .prop .rang { background: var(--jaune); color: var(--nuit); }
 .pied { background: var(--nuit); color: #C9D8E6; margin-top: 56px; border-top: 3px solid var(--turquoise); }
-.pied > div { max-width: 1080px; margin: 0 auto; padding: 28px 16px; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 24px; align-items: start; }
-@media (max-width: 720px) { .pied > div { grid-template-columns: 1fr; } }
+.pied > div:not(.ruban) { max-width: 1080px; margin: 0 auto; padding: 28px 16px; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+@media (max-width: 720px) { .pied > div:not(.ruban) { grid-template-columns: 1fr; } }
 .pied .marque { display: flex; align-items: center; gap: 12px; color: #fff; font-size: 22px; font-weight: 800; letter-spacing: -.02em; }
 .pied .marque img { width: 44px; height: 44px; }
 .pied .marque b { color: var(--turquoise); }
 .pied p { margin: 8px 0 0; font-size: 14px; line-height: 1.55; }
-.pied nav { display: flex; flex-direction: column; gap: 6px; font-size: 15px; }
+.pied > div > nav { display: flex; flex-direction: column; gap: 6px; font-size: 15px; }
 .pied a { color: #EAF1F7; }
 .pied a:hover { color: var(--jaune); }
 .pied .petit { font-size: 12.5px; color: #93A9BF; }/* ---------- ruban du bas de page ---------- */
 .ruban { background: #091C31; border-top: 1px solid rgb(255 255 255 / .08); }
 .ruban > div { max-width: 1080px; margin: 0 auto; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between; font-size: 13.5px; color: #93A9BF; }
-.ruban nav { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.pied .ruban nav { display: flex; flex-direction: row; flex-wrap: wrap; gap: 6px 18px; font-size: 13.5px; }
 .ruban a { color: #D7E4EF; text-decoration: none; }
 .ruban a:hover { color: var(--jaune); text-decoration: underline; }
 @media (max-width: 720px) { .ruban > div { justify-content: center; text-align: center; } .ruban nav { justify-content: center; } }
