@@ -279,3 +279,6 @@ a.lbc:hover { filter: brightness(1.06); }
 .coeurs-vide p { margin: 12px 0; line-height: 1.6; }
 .coeurs-vide b { color: var(--text); }
 .coeurs-vide a { font-weight: 800; color: var(--accent); }
+/* libellés courts des onglets sur mobile */
+.onglets .court-maj { display: none; }
+@media (max-width: 720px) { .onglets .long, .onglets .long-min { display: none; } .onglets .court-maj { display: inline; } .onglets a:not(.marque) .emo { display: inline; } .onglets a:not(.marque) { font-size: 14px; } }
