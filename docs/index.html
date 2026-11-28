@@ -6,31 +6,43 @@
 <title>Occaz'Radar · Trouver ma voiture d'occasion</title>
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <meta name="description" content="Trouver sa voiture d'occasion au bon prix : 3 questions pour connaître les modèles adaptés à votre budget et à votre usage, d'après des centaines de milliers d'annonces leboncoin.">
-<link rel="stylesheet" href="style.css?v=202611281054">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="style.css?v=202611281106">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
   <a class="marque" href="index.html" aria-label="Occaz'Radar, accueil"><img src="logo-clair.svg" alt="" width="34" height="34"><span>Occaz<b>'Radar</b></span></a>
-  <a href="etude.html">📊 L'étude</a>
-  <a href="index.html" aria-current="page">🚗 Trouver ma voiture</a>
-  <a href="verifier.html">€ Vérifier le prix<span class="long"> de mon annonce</span></a>
+  <a href="index.html" aria-current="page"><i class="ti ti-car" aria-hidden="true"></i> Trouver ma voiture</a>
+  <a href="verifier.html"><i class="ti ti-currency-euro" aria-hidden="true"></i> Vérifier une annonce</a>
+  <a href="etude.html"><i class="ti ti-chart-bar" aria-hidden="true"></i> Notre étude</a>
 </div></nav>
 <div class="wrap">
 
-  <header class="hero">
-    <h1>Trouver ma voiture d'occasion<br><span>au bon prix</span></h1>
-    <p id="chapo"></p>
-    <p class="renvoi">Vous avez déjà repéré une annonce ? <a href="verifier.html">Vérifiez son prix →</a></p>
+  <header class="hero accueil">
+    <span class="sur-titre">Première voiture d'occasion</span>
+    <h1>Choisissez la voiture qui vous coûtera <span>vraiment le moins</span></h1>
+    <p class="chapo" id="chapo">Les annonces ne montrent que le prix d'achat. Nous calculons aussi <b>ce que chaque modèle vous coûtera chaque mois</b>, carburant et revente compris.</p>
+    <div class="hero-actions">
+      <a class="cta" href="#besoins">Commencer : 3 questions <i class="ti ti-arrow-down" aria-hidden="true"></i></a>
+      <a class="cta-lien" href="verifier.html">J'ai déjà une annonce : vérifier son prix</a>
+    </div>
+    <div class="etapes3">
+      <a href="#besoins"><span class="n">1</span><span><b>Vos besoins</b><small>Budget, type de voiture, usage : 30 secondes.</small></span></a>
+      <a href="#propositions"><span class="n">2</span><span><b>Vos coups de cœur</b><small>Gardez les modèles qui vous plaisent, d'un geste.</small></span></a>
+      <a href="#coeurs"><span class="n">3</span><span><b>Le vrai coût</b><small>Coût par mois, diesel ou essence, bon prix, annonces.</small></span></a>
+    </div>
+    <p class="saviez" id="saviez" hidden></p>
   </header>
 
-  <h2 id="besoins">Quelle voiture pour vous ?</h2>
+  <div class="etape"><span>Étape 1</span></div>
+  <h2 id="besoins" style="margin-top:12px">Quelle voiture pour vous ?</h2>
   <p class="sous-h2">Répondez à 3 questions : nous vous proposons les modèles les plus adaptés, à la meilleure année pour votre budget.</p>
   <section class="questions" aria-label="Vos besoins">
     <div class="question">
       <div class="q-titre"><span class="q-n">1</span>Avez-vous un budget ?</div>
       <div class="choix" id="q-budget">
-        <button type="button" data-v="non"><span class="em">🤷</span>Pas encore</button>
-        <button type="button" data-v="oui" class="on"><span class="em">💶</span>Oui</button>
+        <button type="button" data-v="non"><span class="em"><i class="ti ti-help-circle" aria-hidden="true"></i></span>Pas encore</button>
+        <button type="button" data-v="oui" class="on"><span class="em"><i class="ti ti-wallet" aria-hidden="true"></i></span>Oui</button>
       </div>
       <label class="budget-champ" id="budget-champ">Budget maximum
         <span class="budget-ligne"><input id="budget" type="range" min="2000" max="30000" step="500" value="10000"><output id="budget-val">10 000 €</output></span>
@@ -43,10 +55,10 @@
     <div class="question">
       <div class="q-titre"><span class="q-n">3</span>Comment allez-vous l'utiliser ? <small>(plusieurs choix possibles)</small></div>
       <div class="choix" id="q-usage">
-        <button type="button" data-v="quotidien"><span class="em">🏙️</span>Tous les jours<small>trajets courts, ville</small></button>
-        <button type="button" data-v="occasionnel"><span class="em">📅</span>De temps en temps<small>courses, week-ends</small></button>
-        <button type="button" data-v="route"><span class="em">🛣️</span>Grands trajets<small>autoroute, beaucoup de km</small></button>
-        <button type="button" data-v="plaisir"><span class="em">🏁</span>Pour le plaisir<small>balades, conduite sportive</small></button>
+        <button type="button" data-v="quotidien"><span class="em"><i class="ti ti-building-skyscraper" aria-hidden="true"></i></span>Tous les jours<small>trajets courts, ville</small></button>
+        <button type="button" data-v="occasionnel"><span class="em"><i class="ti ti-calendar" aria-hidden="true"></i></span>De temps en temps<small>courses, week-ends</small></button>
+        <button type="button" data-v="route"><span class="em"><i class="ti ti-road" aria-hidden="true"></i></span>Grands trajets<small>autoroute, beaucoup de km</small></button>
+        <button type="button" data-v="plaisir"><span class="em"><i class="ti ti-flag" aria-hidden="true"></i></span>Pour le plaisir<small>balades, conduite sportive</small></button>
       </div>
     </div>
   </section>
@@ -62,32 +74,32 @@
     <p class="petit">Projet Smart Data Marketing · M2 MAE, IAE Clermont Auvergne. Données : annonces leboncoin (agrégées), Insee, SDES, ADEME, RappelConso. <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener">Code et sources</a> · <a href="https://github.com/amandinelegendr/Projet/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">Données personnelles</a></p>
   </div>
   <nav aria-label="Pages du site (pied de page)">
-    <a href="etude.html">📊 L'étude du marché</a>
-    <a href="index.html">🚗 Trouver ma voiture</a>
-    <a href="verifier.html">€ Vérifier le prix de mon annonce</a>
+    <a href="etude.html"><i class="ti ti-chart-bar" aria-hidden="true"></i> L'étude du marché</a>
+    <a href="index.html"><i class="ti ti-car" aria-hidden="true"></i> Trouver ma voiture</a>
+    <a href="verifier.html"><i class="ti ti-currency-euro" aria-hidden="true"></i> Vérifier le prix de mon annonce</a>
   </nav>
 </div>
 <div class="ruban"><div>
   <span>© 2026 Occaz'Radar · projet universitaire</span>
   <nav aria-label="Informations">
-    <a href="aide.html">❓ Aide</a>
-    <a href="sources.html">📚 Sources</a>
-    <a href="confidentialite.html">🔒 Confidentialité</a>
-    <a href="mentions-legales.html">⚖️ Mentions légales</a>
-    <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener">💻 Code</a>
+    <a href="aide.html"><i class="ti ti-help-circle" aria-hidden="true"></i> Aide</a>
+    <a href="sources.html"><i class="ti ti-book" aria-hidden="true"></i> Sources</a>
+    <a href="confidentialite.html"><i class="ti ti-lock" aria-hidden="true"></i> Confidentialité</a>
+    <a href="mentions-legales.html"><i class="ti ti-scale" aria-hidden="true"></i> Mentions légales</a>
+    <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener"><i class="ti ti-brand-github" aria-hidden="true"></i> Code</a>
   </nav>
-</div></div></footer><script src="modele-prix.js?v=202611281054"></script>
-<script src="lbc-modeles.js?v=202611281054"></script>
-<script src="photos.js?v=202611281054"></script>
-<script src="generations.js?v=202611281054"></script>
+</div></div></footer><script src="modele-prix.js?v=202611281106"></script>
+<script src="lbc-modeles.js?v=202611281106"></script>
+<script src="photos.js?v=202611281106"></script>
+<script src="generations.js?v=202611281106"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/couts.js"></script>
-<script src="commun.js?v=202611281054"></script>
+<script src="commun.js?v=202611281106"></script>
 <script>
-$('#chapo').textContent = `Nous avons analysé ${NF.format(arrondi(M.n, 1000))} annonces de voitures d'occasion. Répondez à 3 questions : nous vous proposons les modèles les plus adaptés à votre budget et à votre usage.`;
+$('#chapo').innerHTML = `Les annonces ne montrent que le prix d'achat. Nous calculons aussi <b>ce que chaque modèle vous coûtera chaque mois</b>, carburant et revente compris, à partir de ${NF.format(arrondi(M.n, 1000))} annonces et des données publiques.`;
 
 // ============ Questionnaire : proposer les voitures idéales ============
-const TYPES = [['Citadine', '🚗'], ['Berline', '🚘'], ['SUV / 4x4', '🚙'], ['Break', '🧳'], ['Monospace', '👨‍👩‍👧'], ['Utilitaire', '🚐'], ['Coupé / cabriolet', '🏎️'], ['Sans permis', '🛺']];
+const TYPES = [['Citadine', 'car'], ['Berline', 'car'], ['SUV / 4x4', 'car-suv'], ['Break', 'luggage'], ['Monospace', 'users-group'], ['Utilitaire', 'truck'], ['Coupé / cabriolet', 'steering-wheel'], ['Sans permis', 'scooter']].map(([t, i]) => [t, '<i class="ti ti-' + i + '" aria-hidden="true"></i>']);
 // Conseils généraux par usage (règles d'usage courantes, pas tirées des annonces) : carburants à privilégier, types et puissance favorisés
 const USAGES = {
   quotidien: {carbs: ['Hybride', 'Essence', 'Électrique'], types: {'Citadine': 1}, conseil: `Pour des trajets courts et la ville, privilégiez une <b>essence</b> ou une <b>hybride</b> : un diesel supporte mal les petits trajets répétés (encrassement du filtre à particules). Une voiture compacte se gare plus facilement.`},
@@ -218,7 +230,7 @@ const COEURS = (() => { try { return JSON.parse(localStorage.getItem('coups-de-c
   .map(c => ({...c, g: G[c.marque + '|' + c.modele]})).filter(c => c.g);
 const sauverCoeurs = () => { try { localStorage.setItem('coups-de-coeur', JSON.stringify(COEURS.map(({g, ...c}) => c))); } catch {} };
 const D = {liste: [], pos: 0, hist: []};
-const emojiType = g => { if (g.sansPermis) return '🛺'; const t = Object.entries(g.types || {}).sort((a, b) => b[1] - a[1])[0]?.[0]; return (TYPES.find(x => x[0] === t) || [, '🚗'])[1]; };
+const emojiType = g => { if (g.sansPermis) return TYPES.at(-1)[1]; const t = Object.entries(g.types || {}).sort((a, b) => b[1] - a[1])[0]?.[0]; return (TYPES.find(x => x[0] === t) || TYPES[0])[1]; };
 // Photo du modèle (Wikimedia Commons, fichiers nommés par l'année du modèle) :
 // - si la génération de l'année est connue (Wikidata), la photo datée la plus proche DANS cette génération, sinon la photo de la génération ;
 // - sinon, une photo datée à un an près ;
@@ -250,7 +262,7 @@ const photo = (c, lien) => { const p = photoDe(c);
   const quoi = p.an === c.y ? `${esc(c.marque + ' ' + c.modele)} ${p.an}` : p.gen ? `${esc(p.gen.nom)} (${p.gen.debut}-${p.gen.fin}), photo de ${p.an}` : `${esc(c.marque + ' ' + c.modele)}, photo de ${p.an}`;
   const f = encodeURIComponent(p.f), leg = `${quoi} · ${esc(p.auteur || 'auteur inconnu')}, ${esc(p.licence || 'licence non précisée')} · Wikimedia Commons`;
   return `<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/${p.h}/${f}/500px-${f}" alt="${esc(c.marque + ' ' + c.modele + ' ' + p.an)}" draggable="false"><figcaption>${lien ? `<a href="https://commons.wikimedia.org/wiki/File:${f}" target="_blank" rel="noopener">${leg}</a>` : leg}</figcaption></figure>`; };
-const tags = c => `<div class="tags">${c.garde ? '<span>📉 garde bien sa valeur</span>' : ''}<span>🔎 ${NF.format(c.n)} annonces</span>${Q.usages.has('route') && c.g.pMed >= 100 ? '<span>🛣️ assez puissante</span>' : ''}${Q.usages.has('plaisir') && c.g.pMed >= 150 ? '<span>🏁 puissante</span>' : ''}</div>`;
+const tags = c => `<div class="tags">${c.garde ? '<span><i class="ti ti-trending-down" aria-hidden="true"></i> garde bien sa valeur</span>' : ''}<span><i class="ti ti-search" aria-hidden="true"></i> ${NF.format(c.n)} annonces</span>${Q.usages.has('route') && c.g.pMed >= 100 ? '<span><i class="ti ti-road" aria-hidden="true"></i> assez puissante</span>' : ''}${Q.usages.has('plaisir') && c.g.pMed >= 150 ? '<span><i class="ti ti-flag" aria-hidden="true"></i> puissante</span>' : ''}</div>`;
 const entete = c => `<h3>${esc(c.marque)} ${esc(c.modele)}</h3>
     <div class="an">${c.y}${c.carb ? ' · ' + esc(c.carb.toLowerCase()) : ''} · environ ${NF.format(c.km)} km</div>
     <div class="px">${eur(c.p.moyen)} <small>prix moyen</small></div>
@@ -264,10 +276,10 @@ function afficherPropositions() {
   $('#propositions').innerHTML = (liste.length ? `<p class="note" style="text-align:center;margin:0 0 14px">${esc(contexte)} — ${Q.budget ? 'pour chaque modèle, l\'année dont le prix s\'approche le plus de votre budget' : 'pour chaque modèle, l\'année la plus proposée entre 4 et 10 ans'}, au kilométrage habituel. Vos « j'aime » et « non » réordonnent la suite des cartes.</p>
     <div class="swipe">
       <div class="pile" id="pile"></div>
-      <div class="swipe-btns"><button type="button" id="passer" title="Passer (flèche gauche)" aria-label="Passer">✕</button><button type="button" id="retour" title="Revenir à la carte précédente" aria-label="Revenir">↩</button><button type="button" id="aimer" title="J'aime (flèche droite)" aria-label="J'aime">♥</button></div>
+      <div class="swipe-btns"><button type="button" id="passer" title="Passer (flèche gauche)" aria-label="Passer"><i class="ti ti-x" aria-hidden="true"></i></button><button type="button" id="retour" title="Revenir à la carte précédente" aria-label="Revenir"><i class="ti ti-arrow-back-up" aria-hidden="true"></i></button><button type="button" id="aimer" title="J'aime (flèche droite)" aria-label="J'aime"><i class="ti ti-heart" aria-hidden="true"></i></button></div>
       <div class="note">Glissez la carte ou utilisez les boutons · <span id="compteur"></span></div>
     </div>
-    ${usage ? usage.conseils.map(t => `<div class="conseil-usage">💡 <b>Conseil :</b> ${t}</div>`).join('') : ''}
+    ${usage ? usage.conseils.map(t => `<div class="conseil-usage"><i class="ti ti-bulb" aria-hidden="true"></i> <b>Conseil :</b> ${t}</div>`).join('') : ''}
     ${Q.budget && M.plafondCollecte && Q.budget > 0.85 * M.plafondCollecte ? `<p class="avert" style="text-align:center">ℹ Au-delà de ${NF.format(M.plafondCollecte)} €, nos données sont encore incomplètes : les propositions sont moins sûres.</p>` : ''}`
     : `<div class="vide-props">Aucun modèle courant ne correspond (${esc(contexte)}).${Q.budget ? ' Essayez un budget un peu plus élevé ou un autre type.' : ''}</div>`) + '<div id="coeurs"></div>';
   if (liste.length) {
@@ -284,9 +296,9 @@ function afficherPile() {
   $('#compteur').textContent = fini ? 'tous les modèles vus' : `modèle ${D.pos + 1} sur ${D.liste.length}`;
   $('#retour').disabled = !D.hist.length; $('#passer').disabled = $('#aimer').disabled = fini;
   $('#pile').innerHTML = fini
-    ? `<div class="pile-fin"><div><div class="em-type">🏁</div><p>Vous avez vu les ${D.liste.length} modèles proposés.</p>${D.hist.some(h => !h.aime) ? '<button type="button" id="revoir">Revoir les modèles passés</button>' : ''}</div></div>`
+    ? `<div class="pile-fin"><div><div class="em-type"><i class="ti ti-flag" aria-hidden="true"></i></div><p>Vous avez vu les ${D.liste.length} modèles proposés.</p>${D.hist.some(h => !h.aime) ? '<button type="button" id="revoir">Revoir les modèles passés</button>' : ''}</div></div>`
     : reste.map((c, i) => `<article class="prop swipe-carte" style="--i:${i}"${i ? ' aria-hidden="true"' : ' data-top'}>
-    ${c.aff?.motif ? '<span class="rang">♥ Pour vous</span>' : c.rang === 1 ? '<span class="rang">★ Notre choix</span>' : ''}
+    ${c.aff?.motif ? '<span class="rang"><i class="ti ti-heart" aria-hidden="true"></i> Pour vous</span>' : c.rang === 1 ? '<span class="rang"><i class="ti ti-star" aria-hidden="true"></i> Notre choix</span>' : ''}
     <span class="tampon oui">J'AIME</span><span class="tampon non">NON</span>
     ${photo(c)}
     ${entete(c)}
@@ -350,10 +362,10 @@ const euroMois = v => NF.format(Math.round(v / 5) * 5) + ' €/mois';
 function blocCout(u) {
   if (!u) return '';
   const carbu = u.carbMois != null
-    ? `<div class="ligne"><span>⛽ Carburant</span><b>${euroMois(u.carbMois)}</b></div><small>${u.conso.toLocaleString('fr-FR')} L/100 km (ADEME, catalogue actuel) × ${u.prixL.toLocaleString('fr-FR', {minimumFractionDigits: 2, maximumFractionDigits: 2})} €/L de ${POMPE_NOM[u.pompe] || u.pompe}</small>`
-    : `<div class="ligne"><span>⛽ Carburant</span><b>non chiffré</b></div><small>${u.carb === 'Électrique' ? 'coût de recharge non calculé (pas de prix public moyen de la recharge)' : 'ce modèle n\'est plus au catalogue des voitures neuves de l\'ADEME : consommation officielle inconnue'}</small>`;
-  const perte = u.perteMois != null ? `<div class="ligne"><span>📉 Perte de valeur</span><b>${euroMois(u.perteMois)}</b></div><small>elle vaudra environ ${eur(u.dans3)} dans 3 ans</small>` : '';
-  return `<div class="cout"><div class="cout-titre">💸 Ce qu'elle vous coûtera vraiment</div>${carbu}${perte}
+    ? `<div class="ligne"><span><i class="ti ti-gas-station" aria-hidden="true"></i> Carburant</span><b>${euroMois(u.carbMois)}</b></div><small>${u.conso.toLocaleString('fr-FR')} L/100 km (ADEME, catalogue actuel) × ${u.prixL.toLocaleString('fr-FR', {minimumFractionDigits: 2, maximumFractionDigits: 2})} €/L de ${POMPE_NOM[u.pompe] || u.pompe}</small>`
+    : `<div class="ligne"><span><i class="ti ti-gas-station" aria-hidden="true"></i> Carburant</span><b>non chiffré</b></div><small>${u.carb === 'Électrique' ? 'coût de recharge non calculé (pas de prix public moyen de la recharge)' : 'ce modèle n\'est plus au catalogue des voitures neuves de l\'ADEME : consommation officielle inconnue'}</small>`;
+  const perte = u.perteMois != null ? `<div class="ligne"><span><i class="ti ti-trending-down" aria-hidden="true"></i> Perte de valeur</span><b>${euroMois(u.perteMois)}</b></div><small>elle vaudra environ ${eur(u.dans3)} dans 3 ans</small>` : '';
+  return `<div class="cout"><div class="cout-titre"><i class="ti ti-cash" aria-hidden="true"></i> Ce qu'elle vous coûtera vraiment</div>${carbu}${perte}
     ${u.total != null ? `<div class="ligne total"><span>Total</span><b>${euroMois(u.total)}</b></div>` : ''}
     <small class="cout-note">Pour ${NF.format(arrondi(M.kmParAn, 100))} km par an, sur 3 ans. Consommation officielle : en conduite réelle, on consomme souvent plus. Hors assurance, entretien et carte grise (<a href="https://www.service-public.gouv.fr/simulateur/calcul/cout-certificat-immatriculation" target="_blank" rel="noopener">calculer la carte grise</a>).</small></div>`;
 }
@@ -362,14 +374,14 @@ function blocCout(u) {
 function afficherCoeurs() {
   const couts = COEURS.map(coutUsage), totaux = couts.map(u => u?.total).filter(t => t != null);
   const moinsChere = totaux.length >= 2 ? couts.findIndex(u => u?.total === Math.min(...totaux)) : -1;
-  $('#coeurs').innerHTML = COEURS.length ? `<h3 class="coeurs-titre">♥ Mes coups de cœur (${COEURS.length})</h3><div class="props">${COEURS.map((c, i) => `<article class="prop coeur${i === moinsChere ? ' moins-chere' : ''}"><span class="rang">♥ Coup de cœur</span>
-    <button type="button" class="retirer" data-i="${i}" title="Retirer des coups de cœur">✕ Retirer</button>
+  $('#coeurs').innerHTML = COEURS.length ? `<h3 class="coeurs-titre"><i class="ti ti-heart" aria-hidden="true"></i> Mes coups de cœur (${COEURS.length})</h3><div class="props">${COEURS.map((c, i) => `<article class="prop coeur${i === moinsChere ? ' moins-chere' : ''}"><span class="rang"><i class="ti ti-heart" aria-hidden="true"></i> Coup de cœur</span>
+    <button type="button" class="retirer" data-i="${i}" title="Retirer des coups de cœur"><i class="ti ti-x" aria-hidden="true"></i> Retirer</button>
     ${photo(c, true)}
-    ${i === moinsChere ? '<div class="moins-chere-titre">💡 La moins chère à l\'usage de vos coups de cœur</div>' : ''}
+    ${i === moinsChere ? '<div class="moins-chere-titre"><i class="ti ti-bulb" aria-hidden="true"></i> La moins chère à l\'usage de vos coups de cœur</div>' : ''}
     ${entete(c)}${tags(c)}
     ${blocCout(couts[i])}
     <div class="liens-lbc">
-      <a class="lbc" target="_blank" rel="noopener" href="${esc(lienLeboncoin({marque: c.marque, modele: c.modele, annee: c.y, carb: c.carb, prixMax: c.p.bon}))}">🔍 Rechercher les bonnes affaires du moment <small>${esc(c.modele)} ${c.y}${c.carb ? ' ' + esc(c.carb.toLowerCase()) : ''}, moins de ${eur(c.p.bon)}</small></a>
+      <a class="lbc" target="_blank" rel="noopener" href="${esc(lienLeboncoin({marque: c.marque, modele: c.modele, annee: c.y, carb: c.carb, prixMax: c.p.bon}))}"><i class="ti ti-search" aria-hidden="true"></i> Rechercher les bonnes affaires du moment <small>${esc(c.modele)} ${c.y}${c.carb ? ' ' + esc(c.carb.toLowerCase()) : ''}, moins de ${eur(c.p.bon)}</small></a>
       <a class="lbc secondaire" target="_blank" rel="noopener" href="${esc(lienLeboncoin({marque: c.marque, modele: c.modele, annee: c.y, carb: c.carb, prixMax: Q.budget || null}))}">Toutes les annonces${Q.budget ? ' dans mon budget' : ''}</a>
     </div>
     <button type="button" class="verifier" data-i="${i}">Vérifier un prix et tout savoir sur ce modèle →</button></article>`).join('')}</div>`
@@ -390,6 +402,21 @@ $('#budget').oninput = e => { Q.budget = +e.target.value; $('#budget-val').textC
 $('#q-type').onclick = e => { const b = e.target.closest('button'); if (!b) return; b.classList.toggle('on'); b.classList.contains('on') ? Q.types.add(b.dataset.v) : Q.types.delete(b.dataset.v); afficherPropositions(); };
 $('#q-usage').onclick = e => { const b = e.target.closest('button'); if (!b) return; b.classList.toggle('on'); b.classList.contains('on') ? Q.usages.add(b.dataset.v) : Q.usages.delete(b.dataset.v); afficherPropositions(); };
 afficherPropositions();
+
+// « Le saviez-vous ? » : pour un budget de 10 000 €, écart de coût d'usage sur 3 ans (carburant + perte de valeur) entre le modèle
+// proposé le moins coûteux et le modèle médian, comparé à ce que rapporte une bonne négociation (prix moyen - seuil de bonne affaire)
+function saviezVous() {
+  const avant = {budget: Q.budget, types: Q.types, usages: Q.usages};
+  Q.budget = 10000; Q.types = new Set(); Q.usages = new Set();
+  const l = proposer(); Object.assign(Q, avant);
+  const tot = l.map(c => coutUsage(c)?.total).filter(t => t != null).sort((a, b) => a - b);
+  if (tot.length < 5) return;
+  const choix = (tot[tot.length >> 1] - tot[0]) * 36, nego = l.map(c => c.p.moyen - c.p.bon).sort((a, b) => a - b)[l.length >> 1], r = choix / nego;
+  const compare = r >= 1.5 ? `${(Math.floor(r * 10) / 10).toLocaleString('fr-FR')} fois ce que rapporte` : r >= 0.9 ? 'autant que' : 'un peu moins que';
+  $('#saviez').innerHTML = `<i class="ti ti-bulb" aria-hidden="true"></i> <b>Le saviez-vous ?</b> Avec 10 000 €, bien choisir son modèle fait économiser environ ${eur(choix)} en 3 ans (carburant et revente, entre le modèle le moins coûteux à l'usage et le modèle médian des ${tot.length} proposés) : ${compare} une bonne négociation (environ ${eur(nego)}). <a href="etude.html">Voir notre étude →</a>`;
+  $('#saviez').hidden = false;
+}
+saviezVous();
 </script>
 </body>
 </html>
