@@ -211,4 +211,23 @@ a.lbc:hover { filter: brightness(1.05); }
 .pied nav { display: flex; flex-direction: column; gap: 6px; font-size: 15px; }
 .pied a { color: #EAF1F7; }
 .pied a:hover { color: var(--jaune); }
-.pied .petit { font-size: 12.5px; color: #93A9BF; }
+.pied .petit { font-size: 12.5px; color: #93A9BF; }/* ---------- ruban du bas de page ---------- */
+.ruban { background: #091C31; border-top: 1px solid rgb(255 255 255 / .08); }
+.ruban > div { max-width: 1080px; margin: 0 auto; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between; font-size: 13.5px; color: #93A9BF; }
+.ruban nav { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.ruban a { color: #D7E4EF; text-decoration: none; }
+.ruban a:hover { color: var(--jaune); text-decoration: underline; }
+@media (max-width: 720px) { .ruban > div { justify-content: center; text-align: center; } .ruban nav { justify-content: center; } }
+/* ---------- pages de texte (aide, sources, confidentialité, mentions légales) ---------- */
+.page-texte { max-width: 820px; margin: 0 auto; padding-top: 40px; }
+.page-texte h1 { font-size: clamp(28px, 4vw, 40px); letter-spacing: -.02em; margin: 0 0 10px; }
+.page-texte h2 { text-align: left; font-size: 22px; margin: 32px 0 8px; }
+.page-texte p, .page-texte li { font-size: 16.5px; line-height: 1.65; }
+.page-texte .chapeau { font-size: 18px; color: var(--muted); }
+.faq { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 8px 0; }
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq p { margin: 8px 0 0; }
+.page-texte table.sources { width: 100%; border-collapse: collapse; font-size: 14px; margin: 14px 0; background: var(--surface); border-radius: 12px; overflow: hidden; }
+.page-texte table.sources th, .page-texte table.sources td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.page-texte table.sources th { font-size: 12.5px; color: var(--muted); }
+.page-texte .tableau-defile { overflow-x: auto; }

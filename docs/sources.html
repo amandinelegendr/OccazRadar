@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Occaz'Radar · Sources des données</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="description" content="Les données utilisées par Occaz'Radar : leur producteur, leur licence et leur date de mise à jour.">
+<link rel="stylesheet" href="style.css?v=202611281053">
+</head>
+<body>
+<nav class="onglets" aria-label="Pages du site"><div>
+  <a class="marque" href="index.html" aria-label="Occaz'Radar, accueil"><img src="logo-clair.svg" alt="" width="34" height="34"><span>Occaz<b>'Radar</b></span></a>
+  <a href="etude.html">📊 L'étude</a>
+  <a href="index.html">🚗 Trouver ma voiture</a>
+  <a href="verifier.html">€ Vérifier le prix<span class="long"> de mon annonce</span></a>
+</div></nav>
+<div class="wrap"><article class="page-texte">
+<h1>Sources des données</h1><p class="chapeau">Chaque chiffre du site vient d'une des sources ci-dessous. Toutes sauf les annonces sont des données publiques réutilisables (Licence Ouverte 2.0).</p>
+<div class="tableau-defile"><table class="sources">
+  <thead><tr><th>Donnée</th><th>Producteur et lien</th><th>Licence</th><th>Mise à jour</th><th>Sert à</th></tr></thead>
+  <tbody id="liste-sources"></tbody>
+</table></div>
+<p class="note">Le code qui récupère et calcule ces données est public : <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener">dépôt du projet</a> (dossier <code>scripts</code>), avec la méthode dans le <a href="https://github.com/amandinelegendr/Projet#readme" target="_blank" rel="noopener">README</a>.</p>
+<script src="modele-prix.js?v=202611281053"></script>
+<script src="data/indice_prix.js"></script>
+<script src="data/rappels.js"></script>
+<script src="data/couts.js"></script>
+<script>
+const jour = d => d ? d.split('-').reverse().join('/') : '';
+const M = window.MODELE_PRIX, I = window.INDICE_PRIX, R = window.RAPPELS, C = window.COUTS, nb = n => new Intl.NumberFormat('fr-FR').format(n);
+const lignes = [
+  ['Annonces de voitures d\'occasion', '<a href="https://www.leboncoin.fr/c/voitures" target="_blank" rel="noopener">leboncoin</a>, collectées par le groupe', 'Données d\'un site privé : seuls des chiffres agrégés sont publiés', M ? 'Relevées ' + M.periode + ' (' + nb(M.n) + ' annonces)' : '', 'Cotes, propositions, étude'],
+  ['Indice des prix des voitures d\'occasion', '<a href="https://www.insee.fr/fr/statistiques/serie/011816549" target="_blank" rel="noopener">Insee</a>, série 011816549', 'Licence Ouverte 2.0', I ? 'Chaque jour (dernier mois publié : ' + I.dernier.mois + ')' : 'Chaque jour', 'Actualisation des cotes'],
+  ['Rappels de voitures', '<a href="https://rappel.conso.gouv.fr" target="_blank" rel="noopener">RappelConso</a> (DGCCRF)', 'Licence Ouverte 2.0', R ? 'Chaque jour (le ' + jour(R.mise_a_jour) + ')' : 'Chaque jour', 'Rappels sur la page Vérifier'],
+  ['Consommation des voitures neuves', '<a href="https://data.ademe.fr/datasets/ademe-car-labelling" target="_blank" rel="noopener">ADEME</a>, Car Labelling', 'Licence Ouverte 2.0', C ? 'Chaque jour (' + nb(C.versions_ademe) + ' versions)' : 'Chaque jour', 'Coût d\'usage'],
+  ['Prix des carburants', '<a href="https://www.prix-carburants.gouv.fr" target="_blank" rel="noopener">prix-carburants.gouv.fr</a> (DGCCRF)', 'Licence Ouverte 2.0', C ? 'Chaque jour (' + nb(C.stations) + ' stations, le ' + jour(C.prix_releve) + ')' : 'Chaque jour', 'Coût d\'usage'],
+  ['Immatriculations de voitures', '<a href="https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=dataset&datasetId=682c30aad455a8571c7d00fe" target="_blank" rel="noopener">SDES</a> (ministère de la Transition écologique)', 'Licence Ouverte 2.0', 'Chaque semaine', 'Taille du marché, étude'],
+  ['Population, revenus, ménages motorisés', '<a href="https://api.insee.fr/melodi" target="_blank" rel="noopener">Insee</a>, API Melodi', 'Licence Ouverte 2.0', 'Chaque semaine', 'Étude'],
+  ['Générations des modèles', '<a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> et Wikipédia', 'CC0 (Wikidata)', 'Relevées le 28/11/2026', 'Choix de la photo'],
+  ['Photos des modèles', '<a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>', 'Licences libres (auteur et licence sous chaque photo)', 'Relevées les 05-06/11/2026', 'Photos des cartes'],
+];
+document.getElementById('liste-sources').innerHTML = lignes.map(l => '<tr>' + l.map(c => '<td>' + c + '</td>').join('') + '</tr>').join('');
+</script>
+</article></div>
+<footer class="pied"><div>
+  <div>
+    <div class="marque"><img src="logo-clair.svg" alt="" width="44" height="44"><span>Occaz<b>'Radar</b></span></div>
+    <p>Repère les bonnes affaires : la cote juste d'une voiture d'occasion, calculée sur des centaines de milliers d'annonces et mise à jour chaque jour avec des données publiques.</p>
+    <p class="petit">Projet Smart Data Marketing · M2 MAE, IAE Clermont Auvergne. Données : annonces leboncoin (agrégées), Insee, SDES, ADEME, RappelConso. <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener">Code et sources</a> · <a href="https://github.com/amandinelegendr/Projet/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">Données personnelles</a></p>
+  </div>
+  <nav aria-label="Pages du site (pied de page)">
+    <a href="etude.html">📊 L'étude du marché</a>
+    <a href="index.html">🚗 Trouver ma voiture</a>
+    <a href="verifier.html">€ Vérifier le prix de mon annonce</a>
+  </nav>
+</div>
+<div class="ruban"><div>
+  <span>© 2026 Occaz'Radar · projet universitaire</span>
+  <nav aria-label="Informations">
+    <a href="aide.html">❓ Aide</a>
+    <a href="sources.html">📚 Sources</a>
+    <a href="confidentialite.html">🔒 Confidentialité</a>
+    <a href="mentions-legales.html">⚖️ Mentions légales</a>
+    <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener">💻 Code</a>
+  </nav>
+</div></div></footer>
+</body>
+</html>
