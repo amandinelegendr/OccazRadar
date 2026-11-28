@@ -4,17 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Occaz'Radar · Vérifier le prix d'une annonce</title>
-<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="description" content="Le prix de cette voiture d'occasion est-il bon ? Comparez-le en quelques secondes à des centaines de milliers d'annonces leboncoin : prix moyen, bonne affaire, trop cher.">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
-<link rel="stylesheet" href="style.css?v=202611281107">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
+<link rel="stylesheet" href="style.css?v=202611281113">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
-  <a class="marque" href="index.html" aria-label="Occaz'Radar, accueil"><img src="logo-clair.svg" alt="" width="34" height="34"><span>Occaz<b>'Radar</b></span></a>
-  <a href="index.html"><i class="ti ti-car" aria-hidden="true"></i> Trouver ma voiture</a>
-  <a href="verifier.html" aria-current="page"><i class="ti ti-currency-euro" aria-hidden="true"></i> Vérifier une annonce</a>
-  <a href="etude.html"><i class="ti ti-chart-bar" aria-hidden="true"></i> Notre étude</a>
+  <a class="marque" href="index.html" aria-label="Occaz’Radar, accueil"><span class="marque-icone" aria-hidden="true">🔧</span><span class="marque-nom">Occaz’Radar</span></a>
+  <a href="index.html"><span class="emo" aria-hidden="true">🚗</span> Trouver ma voiture</a>
+  <a href="verifier.html" aria-current="page"><span class="emo" aria-hidden="true">💶</span> Vérifier une annonce</a>
+  <a href="etude.html"><span class="emo" aria-hidden="true">📊</span> Notre étude</a>
 </div></nav>
 <div class="wrap">
 
@@ -61,30 +63,30 @@
 
 <footer class="pied"><div>
   <div>
-    <div class="marque"><img src="logo-clair.svg" alt="" width="44" height="44"><span>Occaz<b>'Radar</b></span></div>
+    <div class="marque"><span class="marque-icone" aria-hidden="true">🔧</span><span class="marque-nom">Occaz’Radar</span></div>
     <p>Repère les bonnes affaires : la cote juste d'une voiture d'occasion, calculée sur des centaines de milliers d'annonces et mise à jour chaque jour avec des données publiques.</p>
     <p class="petit">Projet Smart Data Marketing · M2 MAE, IAE Clermont Auvergne. Données : annonces leboncoin (agrégées), Insee, SDES, ADEME, RappelConso. <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener">Code et sources</a> · <a href="https://github.com/amandinelegendr/Projet/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">Données personnelles</a></p>
   </div>
   <nav aria-label="Pages du site (pied de page)">
-    <a href="etude.html"><i class="ti ti-chart-bar" aria-hidden="true"></i> L'étude du marché</a>
-    <a href="index.html"><i class="ti ti-car" aria-hidden="true"></i> Trouver ma voiture</a>
-    <a href="verifier.html"><i class="ti ti-currency-euro" aria-hidden="true"></i> Vérifier le prix de mon annonce</a>
+    <a href="etude.html"><span class="emo" aria-hidden="true">📊</span> L'étude du marché</a>
+    <a href="index.html"><span class="emo" aria-hidden="true">🚗</span> Trouver ma voiture</a>
+    <a href="verifier.html"><span class="emo" aria-hidden="true">💶</span> Vérifier le prix de mon annonce</a>
   </nav>
 </div>
 <div class="ruban"><div>
   <span>© 2026 Occaz'Radar · projet universitaire</span>
   <nav aria-label="Informations">
-    <a href="aide.html"><i class="ti ti-help-circle" aria-hidden="true"></i> Aide</a>
-    <a href="sources.html"><i class="ti ti-book" aria-hidden="true"></i> Sources</a>
-    <a href="confidentialite.html"><i class="ti ti-lock" aria-hidden="true"></i> Confidentialité</a>
-    <a href="mentions-legales.html"><i class="ti ti-scale" aria-hidden="true"></i> Mentions légales</a>
-    <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener"><i class="ti ti-brand-github" aria-hidden="true"></i> Code</a>
+    <a href="aide.html"><span class="emo" aria-hidden="true">❓</span> Aide</a>
+    <a href="sources.html"><span class="emo" aria-hidden="true">📚</span> Sources</a>
+    <a href="confidentialite.html"><span class="emo" aria-hidden="true">🔒</span> Confidentialité</a>
+    <a href="mentions-legales.html"><span class="emo" aria-hidden="true">⚖️</span> Mentions légales</a>
+    <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
   </nav>
-</div></div></footer><script src="modele-prix.js?v=202611281107"></script>
-<script src="lbc-modeles.js?v=202611281107"></script>
+</div></div></footer><script src="modele-prix.js?v=202611281113"></script>
+<script src="lbc-modeles.js?v=202611281113"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/rappels.js"></script>
-<script src="commun.js?v=202611281107"></script>
+<script src="commun.js?v=202611281113"></script>
 <script>
 $('#chapo').textContent = `Renseignez ce que vous savez de la voiture : nous comparons son prix à ${NF.format(arrondi(M.n, 1000))} annonces de voitures d'occasion. Plus vous précisez, plus la réponse est juste.`;
 
@@ -175,13 +177,13 @@ function calcul() {
   }
   $('#jauge').innerHTML = jauge(S, prix);
   $('#resume').innerHTML = `${esc(qui)} : <b style="color:var(--bas)">bonne affaire sous ${eur(S.s25)}</b>, <b style="color:var(--haut)">trop cher au-dessus de ${eur(S.s75)}</b>.`;
-  $('#liens-outil').innerHTML = `<a class="lbc" target="_blank" rel="noopener" href="${esc(lienLeboncoin({marque: $('#marque').value, modele: $('#modele').value, annee, carb: $('#carburant').value, prixMax: S.s25}))}"><i class="ti ti-search" aria-hidden="true"></i> Voir les bonnes affaires sur leboncoin <small>moins de ${eur(S.s25)}${annee ? ', ' + annee : ''}</small></a>`;
+  $('#liens-outil').innerHTML = `<a class="lbc" target="_blank" rel="noopener" href="${esc(lienLeboncoin({marque: $('#marque').value, modele: $('#modele').value, annee, carb: $('#carburant').value, prixMax: S.s25}))}"><span class="emo" aria-hidden="true">🔎</span> Voir les bonnes affaires sur leboncoin <small>moins de ${eur(S.s25)}${annee ? ', ' + annee : ''}</small></a>`;
   const av = [];
   if (niveau !== 'modele') av.push(`Choisissez une marque et un modèle pour une réponse plus précise.`);
   else if (!annee) av.push(`Ajoutez l'année : selon la génération, le même modèle ne vaut pas le même prix.`);
   if (M.plafondCollecte && S.s75 > 0.85 * M.plafondCollecte) av.push(`Au-delà de ${NF.format(M.plafondCollecte)} €, nos données sont encore incomplètes : ces montants sont probablement un peu sous-estimés.`);
   // Prix très en dessous de la cote : signal d'arnaque possible ou de défaut caché
-  const tropBeau = prix > 0 && prix < 0.8 * S.moyen ? `<div class="trop-beau"><i class="ti ti-alert-triangle" aria-hidden="true"></i> <b>${pc(1 - prix / S.moyen)} sous la cote : trop beau pour être vrai ?</b> Avant de payer, voyez la voiture, demandez le carnet d'entretien et le contrôle technique, et consultez son historique gratuit sur <a href="https://histovec.interieur.gouv.fr" target="_blank" rel="noopener">HistoVec</a> (site officiel de l'État). Ne versez jamais d'acompte à distance.</div>` : '';
+  const tropBeau = prix > 0 && prix < 0.8 * S.moyen ? `<div class="trop-beau"><span class="emo" aria-hidden="true">⚠️</span> <b>${pc(1 - prix / S.moyen)} sous la cote : trop beau pour être vrai ?</b> Avant de payer, voyez la voiture, demandez le carnet d'entretien et le contrôle technique, et consultez son historique gratuit sur <a href="https://histovec.interieur.gouv.fr" target="_blank" rel="noopener">HistoVec</a> (site officiel de l'État). Ne versez jamais d'acompte à distance.</div>` : '';
   $('#avert').innerHTML = tropBeau + av.map(a => `<p class="avert">ℹ ${a}</p>`).join('');
   savoir(g, niveau, nom, kmS);
   if ($('#detail').open) graphes(g, nom, km, annee);
@@ -202,7 +204,7 @@ function graphes(g, nom, km, annee) {
   s += `<path d="M${pts.map(p => X(p.k) + ',' + Y(p.h)).join('L')}L${pts.slice().reverse().map(p => X(p.k) + ',' + Y(p.b)).join('L')}Z" fill="var(--ok)" opacity=".22"/>`;
   s += `<path d="M${pts.map(p => X(p.k) + ',' + Y(p.m)).join('L')}" fill="none" stroke="var(--text)" stroke-width="2"/>`;
   s += obs.map(o => `<circle cx="${X(o.k)}" cy="${Y(o.med)}" r="5" fill="var(--accent)" fill-opacity=".65" stroke="var(--surface)" stroke-width="1.5"><title>Occaz'Radar · Vérifier le prix d'une annonce</title>
-<link rel="icon" href="logo.svg" type="image/svg+xml"></circle>`).join('');
+<link rel="icon" href="favicon.svg" type="image/svg+xml"></circle>`).join('');
   s += `<line x1="${X(km)}" x2="${X(km)}" y1="${mg.h}" y2="${H - mg.b}" stroke="var(--accent)" stroke-dasharray="4 3"/>`;
   $('#t-km').textContent = `Prix selon le kilométrage — ${nom}${annee ? ' ' + annee : ''}`;
   $('#g-km').innerHTML = s + `</svg><div class="legende"><span><i style="background:var(--text);height:2px"></i>prix moyen</span><span><i style="background:var(--ok);opacity:.4"></i>prix normal</span>${obs.length ? '<span><i style="background:var(--accent);border-radius:50%;width:9px;height:9px"></i>prix médians observés</span>' : ''}<span><i style="background:var(--accent);height:2px"></i>votre kilométrage</span></div>`;
@@ -218,7 +220,7 @@ function graphes(g, nom, km, annee) {
   t += `<path d="M${d.map(p => XA(p.y) + ',' + YA(p.h)).join('L')}L${d.slice().reverse().map(p => XA(p.y) + ',' + YA(p.b)).join('L')}Z" fill="var(--ok)" opacity=".22"/>`;
   t += `<path d="M${d.map(p => XA(p.y) + ',' + YA(p.m)).join('L')}" fill="none" stroke="var(--s1)" stroke-width="2"/>`;
   t += d.map(p => `<circle cx="${XA(p.y)}" cy="${YA(p.m)}" r="${p.y === annee ? 7 : 4.5}" fill="${p.y === annee ? 'var(--accent)' : 'var(--s1)'}" stroke="var(--surface)" stroke-width="2"><title>Occaz'Radar · Vérifier le prix d'une annonce</title>
-<link rel="icon" href="logo.svg" type="image/svg+xml"></circle>`).join('');
+<link rel="icon" href="favicon.svg" type="image/svg+xml"></circle>`).join('');
   $('#t-an').textContent = `Prix selon l'année — ${nom} à ${NF.format(km)} km`;
   $('#g-an').innerHTML = t + `</svg><div class="legende"><span><i style="background:var(--s1);height:2px"></i>prix moyen par année</span><span><i style="background:var(--ok);opacity:.4"></i>prix normal</span>${annee ? '<span><i style="background:var(--accent);border-radius:50%;width:9px;height:9px"></i>année choisie</span>' : ''}</div><p class="note">Un saut d'une année à l'autre peut correspondre à un changement de génération.</p>`;
 }
@@ -312,7 +314,7 @@ function savoir(g, niveau, nom, kmS) {
     const concernes = tous.filter(r => r.fabrication ? Y >= r.fabrication[0] && Y <= r.fabrication[1] : Y >= +r.date.slice(0, 4) - 10);
     const fiche = r => `<li><a href="${esc(r.lien)}" target="_blank" rel="noopener">${esc(r.risque ? r.risque.charAt(0).toUpperCase() + r.risque.slice(1) : 'Rappel')}</a> : ${esc(r.motif.length > 140 ? r.motif.slice(0, 137) + '…' : r.motif)} <small>(${r.fabrication ? 'fabrication ' + r.fabrication.join('-') : 'période non précisée'}, publié le ${r.date.split('-').reverse().join('/')})</small></li>`;
     cartes.push({
-      visuel: `<div class="visuel-icone"><i class="ti ti-${concernes.length ? 'tool' : 'circle-check'}" aria-hidden="true"></i><small>${concernes.length} rappel${concernes.length > 1 ? 's' : ''} pour une ${Y}</small></div>`,
+      visuel: `<div class="visuel-icone"><span class="emo" aria-hidden="true">${concernes.length ? '🔧' : '✅'}</span><small>${concernes.length} rappel${concernes.length > 1 ? 's' : ''} pour une ${Y}</small></div>`,
       titre: concernes.length ? `${concernes.length} rappel${concernes.length > 1 ? 's' : ''} officiel${concernes.length > 1 ? 's' : ''} du constructeur pour cette voiture` : `Aucun rappel officiel publié pour une ${esc(voiture)}`,
       texte: concernes.length ? `<ul class="rappels">${concernes.slice(0, 4).map(fiche).join('')}</ul>${concernes.length > 4 ? `<small>et ${concernes.length - 4} autre(s).</small>` : ''}`
         : `RappelConso (registre officiel de l'État) ne recense aucun rappel ${tous.length ? `pour l'année ${Y} (${tous.length} pour d'autres années de fabrication)` : 'pour ce modèle'} depuis mars 2021.`,
@@ -326,11 +328,11 @@ function savoir(g, niveau, nom, kmS) {
 // ============ Rappel : ce que le prix ne vérifie pas ============
 function rappel() {
   const points = [
-    ['<i class="ti ti-receipt" aria-hidden="true"></i>', 'Le carnet d\'entretien et les factures', 'vidanges régulières, distribution faite à temps, gros travaux récents.'],
-    ['<i class="ti ti-tool" aria-hidden="true"></i>', 'Le contrôle technique', 'obligatoire et de moins de 6 mois pour vendre une voiture de plus de 4 ans : lisez les défauts relevés et vérifiez s\'il y a une contre-visite.'],
-    ['<i class="ti ti-file-text" aria-hidden="true"></i>', 'L\'historique et les papiers', 'carte grise au nom du vendeur, nombre de propriétaires, sinistres, gage : le vendeur peut vous transmettre le rapport officiel gratuit HistoVec.'],
-    ['<i class="ti ti-steering-wheel" aria-hidden="true"></i>', 'L\'essai', 'démarrage à froid, freinage, passage des vitesses, bruits, voyants au tableau de bord.'],
-    ['<i class="ti ti-credit-card" aria-hidden="true"></i>', 'Le paiement en sécurité', 'jamais d\'acompte ni de mandat à distance avant d\'avoir vu la voiture ; chèque de banque vérifié ou virement à la remise des clés.'],
+    ['<span class="emo" aria-hidden="true">🧾</span>', 'Le carnet d\'entretien et les factures', 'vidanges régulières, distribution faite à temps, gros travaux récents.'],
+    ['<span class="emo" aria-hidden="true">🔧</span>', 'Le contrôle technique', 'obligatoire et de moins de 6 mois pour vendre une voiture de plus de 4 ans : lisez les défauts relevés et vérifiez s\'il y a une contre-visite.'],
+    ['<span class="emo" aria-hidden="true">📜</span>', 'L\'historique et les papiers', 'carte grise au nom du vendeur, nombre de propriétaires, sinistres, gage : le vendeur peut vous transmettre le rapport officiel gratuit HistoVec.'],
+    ['<span class="emo" aria-hidden="true">🚦</span>', 'L\'essai', 'démarrage à froid, freinage, passage des vitesses, bruits, voyants au tableau de bord.'],
+    ['<span class="emo" aria-hidden="true">💳</span>', 'Le paiement en sécurité', 'jamais d\'acompte ni de mandat à distance avant d\'avoir vu la voiture ; chèque de banque vérifié ou virement à la remise des clés.'],
   ];
   $('#rappel-liste').innerHTML = points.map(([e, t, d, c = '']) => `<li><span class="em" aria-hidden="true">${e}</span><span><b>${t}</b><small>${d}</small>${c}</span></li>`).join('');
 }
