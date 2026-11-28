@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Occaz'Radar">
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#4A7099" stroke-width="3.5"/>
+  <circle cx="32" cy="32" r="16" fill="none" stroke="#4A7099" stroke-width="3.5"/>
+  <path d="M32 32 L32 4 A28 28 0 0 1 56.25 18 Z" fill="#12A3A3"/>
+  <circle cx="47" cy="15" r="5.5" fill="#F5B82E"/>
+  <circle cx="32" cy="32" r="4.5" fill="#FFFFFF"/>
+</svg>
