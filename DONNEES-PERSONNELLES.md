@@ -27,12 +27,24 @@ Avec ces champs, un vendeur n'est plus identifiable par des moyens raisonnables 
 
 Le dépôt et le site ne publient **que des chiffres agrégés** : médianes, coefficients du modèle de prix (`docs/modele-prix.js`), résultats de l'étude (`docs/data/etude.json`). Aucune annonce individuelle, aucun identifiant d'annonce. Le dossier `recherches/` est exclu du dépôt par `.gitignore`.
 
-Une première version du site publiait des identifiants d'annonces (`docs/affaires.js`, liens vers les « meilleures annonces »). Ce fichier a été retiré le 28/11/2026 ; il reste dans l'historique git (commits 009438c et dd25ed0) tant que celui-ci n'est pas réécrit.
+## Ce qui a été supprimé pour respecter le RGPD (28/11/2026)
+
+| Supprimé | Contenait | Pourquoi |
+| --- | --- | --- |
+| `docs/affaires.js` (site) | 391 identifiants d'annonces leboncoin, avec prix et kilométrage, sous forme de liens vers les « meilleures annonces » | Chaque identifiant mène à une annonce, donc à un vendeur identifiable : donnée personnelle publiée sans nécessité |
+| Le même fichier **dans tout l'historique git** (historique réécrit puis republié) | Les mêmes identifiants, dans les anciennes versions du dépôt | Qu'il ne reste aucune donnée personnelle sur GitHub, même dans les anciens commits |
+| `verification/` (dépôt) | La liste des groupes d'annonces à vérifier (sans identifiant) | Ne servait plus qu'aux « meilleures annonces » retirées |
+| Annonces brutes sur le poste du groupe : lots de collecte (610 Mo), sauvegardes, page leboncoin enregistrée ; export CSV complet (150 Mo) : suppression en cours (fichier ouvert dans un tableur) | Pseudonyme ou prénom des vendeurs, ville, code postal, coordonnées, adresse de l'annonce, photos, titres, quelques descriptions | Minimisation (article 5.1.c) et limitation de la conservation (article 5.1.e) : ces champs ne servent pas à l'étude ; la version minimisée les remplace |
+| Fichiers dérivés sur le poste : liste des annonces une par une pour le nuage de points, annonces candidates aux « meilleures annonces », copies de travail de la collecte | Identifiants d'annonces, et pour les copies de travail les mêmes champs que les annonces brutes | Mêmes raisons |
+
+Ce qui reste : le fichier minimisé décrit plus haut (aucune donnée permettant de retrouver un vendeur) et les chiffres agrégés publiés. Le site, l'étude et les calculs fonctionnent à l'identique.
+
+Conséquences assumées : plus de lien vers des annonces précises (le site renvoie vers des recherches leboncoin pré-remplies), plus d'analyse au niveau de la ville, et une éventuelle nouvelle collecte repartirait de zéro.
 
 ## Conservation, sécurité, information
 
-- **Conservation** : fichiers bruts supprimés après minimisation (*à confirmer par le groupe*) ; fichier minimisé conservé jusqu'à la fin de l'évaluation du module, puis supprimé (*date à fixer par le groupe*).
-- **Sécurité** : fichiers stockés sur un poste du groupe, hors du dépôt public.
+- **Conservation** : fichiers bruts supprimés le 28/11/2026 ; fichier minimisé conservé jusqu'à la fin de l'évaluation du module, puis supprimé (*date à fixer par le groupe*).
+- **Sécurité** : fichier minimisé stocké sur un poste du groupe, hors du dépôt public.
 - **Information des personnes** : informer individuellement les quelque 490 000 vendeurs demanderait un effort disproportionné au regard d'une étude statistique dont les résultats sont agrégés (article 14.5.b) ; cette fiche, publique, tient lieu d'information.
 - **Visiteurs du site** : pas de mesure d'audience ni de cookie ; les coups de cœur restent dans le navigateur du visiteur (stockage local). Les photos sont chargées depuis Wikimedia Commons, qui reçoit donc l'adresse IP du visiteur.
 
@@ -41,5 +53,5 @@ Une première version du site publiait des identifiants d'annonces (`docs/affair
 - **Droit des bases de données (Code de la propriété intellectuelle, articles L.342-1 et suivants)** : leboncoin est producteur de sa base d'annonces, et ses conditions d'utilisation interdisent l'extraction automatisée. L'extraction d'environ 490 000 annonces en est une partie substantielle. Le projet est universitaire, non commercial, et ne republie aucune annonce ; ce risque est signalé dans l'étude (section « Ce que la donnée ne dit pas ») et doit être discuté avec l'enseignant.
 - **Data Act (règlement 2023/2854)** : non concerné ; il vise les données des objets connectés et les services de cloud.
 - **AI Act (règlement 2024/1689)** : le modèle de prix est une régression statistique (risque minimal au plus, aucune obligation spécifique). Le code et des textes ont été écrits avec un agent d'IA (Claude Code) ; les chiffres sont recalculés par les scripts du dépôt et relus par le groupe, qui en garde la responsabilité éditoriale.
-- **Photos** : fichiers de Wikimedia Commons, sous licences libres (surtout CC BY-SA 4.0) ; l'auteur et la licence de chaque photo sont affichés sous la photo, avec un lien vers sa page Commons.
+- **Photos** : fichiers de Wikimedia Commons, sous licences libres (surtout CC BY-SA 4.0) ; l'auteur et la licence de chaque photo sont affichés sous la photo, avec un lien vers sa page Commons. Les générations des modèles (pour choisir une photo de la bonne génération) viennent de Wikidata (CC0) et de l'introduction des articles Wikipédia.
 - **Données ouvertes** : SDES et INSEE, Licence Ouverte 2.0 (voir `README.md`).

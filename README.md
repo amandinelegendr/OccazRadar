@@ -51,6 +51,7 @@ Aucune dépendance ni clé d'API n'est nécessaire. Si une future source en dema
 | `scripts/construire_modele_prix.ps1` | Calcule le modèle de prix (cote par modèle, année, kilométrage) et écrit `docs/modele-prix.js` (coefficients seulement) |
 | `scripts/etude_leboncoin.ps1` | Calcule les chiffres de l'étude (PowerShell + C#) et écrit `docs/data/etude.json` (chiffres agrégés seulement) |
 | `scripts/ecrire_photos.ps1` | Écrit `docs/photos.js` : photos Wikimedia Commons par modèle et année, avec auteur et licence |
+| `docs/generations.js` | Générations de chaque modèle (années de production, photo) d'après Wikidata (CC0) et Wikipédia, relevées le 28/11/2026 : la photo affichée est toujours de la bonne génération |
 | `DONNEES-PERSONNELLES.md` | Fiche RGPD, droit des bases de données, AI Act, Data Act |
 
 Ordre de calcul : `minimiser_annonces.ps1`, puis `construire_modele_prix.ps1`, puis `etude_leboncoin.ps1` (`powershell -File scripts/<nom>.ps1`).

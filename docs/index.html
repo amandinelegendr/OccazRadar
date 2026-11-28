@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trouver ma voiture d'occasion</title>
 <meta name="description" content="Trouver sa voiture d'occasion au bon prix : 3 questions pour connaître les modèles adaptés à votre budget et à votre usage, d'après des centaines de milliers d'annonces leboncoin.">
-<link rel="stylesheet" href="style.css?v=202611280927">
+<link rel="stylesheet" href="style.css?v=202611281021">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -52,10 +52,11 @@
 
 </div>
 
-<script src="modele-prix.js?v=202611280927"></script>
-<script src="lbc-modeles.js?v=202611280927"></script>
-<script src="photos.js?v=202611280927"></script>
-<script src="commun.js?v=202611280927"></script>
+<script src="modele-prix.js?v=202611281021"></script>
+<script src="lbc-modeles.js?v=202611281021"></script>
+<script src="photos.js?v=202611281021"></script>
+<script src="generations.js?v=202611281021"></script>
+<script src="commun.js?v=202611281021"></script>
 <script>
 $('#chapo').textContent = `Nous avons analysé ${NF.format(arrondi(M.n, 1000))} annonces de voitures d'occasion. Répondez à 3 questions : nous vous proposons les modèles les plus adaptés à votre budget et à votre usage.`;
 
@@ -192,16 +193,36 @@ const COEURS = (() => { try { return JSON.parse(localStorage.getItem('coups-de-c
 const sauverCoeurs = () => { try { localStorage.setItem('coups-de-coeur', JSON.stringify(COEURS.map(({g, ...c}) => c))); } catch {} };
 const D = {liste: [], pos: 0, hist: []};
 const emojiType = g => { if (g.sansPermis) return '🛺'; const t = Object.entries(g.types || {}).sort((a, b) => b[1] - a[1])[0]?.[0]; return (TYPES.find(x => x[0] === t) || [, '🚗'])[1]; };
-// Photo du modèle (Wikimedia Commons, fichiers nommés par l'année du modèle) : la même année, sinon à un an près ;
+// Photo du modèle (Wikimedia Commons, fichiers nommés par l'année du modèle) :
+// - si la génération de l'année est connue (Wikidata), la photo datée la plus proche DANS cette génération, sinon la photo de la génération ;
+// - sinon, une photo datée à un an près ;
 // à défaut, l'icône du type plutôt qu'une photo d'une autre génération
+// Une génération « jusqu'à aujourd'hui » (sans successeur connu) n'est crue que sur 8 ans : au-delà, une nouvelle génération a pu sortir
+const generationDe = c => (window.GENERATIONS?.[c.marque + '|' + c.modele] || []).filter(g => c.y >= g[0] && c.y <= g[1] && !(g[1] >= AREF && c.y - g[0] > 8))
+  .sort((a, b) => (a[1] - a[0]) - (b[1] - b[0]))[0] || null;
+// Écarte les photos d'un modèle voisin dont le nom commence pareil (C4 Cactus pour une C4, 500X pour une 500…)
+const VOISIN = /^(cactus|picasso|aircross|spacetourer|pluriel|grand|cross|crossback|sportback|allroad|sportsvan|plus|x|l|c|abarth|cabrio\w*|coupe|touran|variant|break|sw|stepway|gt|e|ev|hybrid)$/i;
+function memeModele(f, modele) {
+  const t = f.replace(/_/g, ' ').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(), m = modele.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const i = t.indexOf(m); if (i < 0) return true;
+  const suite = t.slice(i + m.length); if (/^[a-z0-9]/.test(suite)) return false;              // « 500x », « c4cactus »
+  const mot = (suite.match(/^[\s-]+([a-z0-9+]+)/) || [])[1] || ''; return !VOISIN.test(mot);
+}
 function photoDe(c) {
-  let best = null, d0 = 1.5;
-  for (const [an, h, f, auteur, licence] of window.PHOTOS?.[c.marque + '|' + c.modele] || []) { const d = Math.abs(an - c.y) + (an > c.y ? 0.1 : 0); if (d < d0) { d0 = d; best = {an, h, f, auteur, licence}; } }
+  const ge = generationDe(c), gen = ge && {nom: ge[2], debut: ge[0], fin: ge[1]};
+  let best = null, d0 = Infinity;
+  for (const [an, h, f, auteur, licence] of window.PHOTOS?.[c.marque + '|' + c.modele] || []) {
+    if (ge ? an < ge[0] || an > ge[1] : Math.abs(an - c.y) > 1) continue;
+    if (!memeModele(f, c.modele)) continue;
+    const d = Math.abs(an - c.y) + (an > c.y ? 0.1 : 0); if (d < d0) { d0 = d; best = {an, h, f, auteur, licence, gen}; }
+  }
+  if (!best && ge && ge[4]) best = {an: +(ge[4].match(/(?:19|20)\d\d/) || [ge[0]])[0], h: ge[3], f: ge[4], auteur: ge[5], licence: ge[6], gen};
   return best;
 }
 const photo = (c, lien) => { const p = photoDe(c);
   if (!p) return `<div class="photo vide" aria-hidden="true">${emojiType(c.g)}</div>`;
-  const f = encodeURIComponent(p.f), leg = `${esc(c.marque + ' ' + c.modele)} ${p.an} · photo ${esc(p.auteur || 'auteur inconnu')}, ${esc(p.licence || 'licence non précisée')} · Wikimedia Commons`;
+  const quoi = p.an === c.y ? `${esc(c.marque + ' ' + c.modele)} ${p.an}` : p.gen ? `${esc(p.gen.nom)} (${p.gen.debut}-${p.gen.fin}), photo de ${p.an}` : `${esc(c.marque + ' ' + c.modele)}, photo de ${p.an}`;
+  const f = encodeURIComponent(p.f), leg = `${quoi} · ${esc(p.auteur || 'auteur inconnu')}, ${esc(p.licence || 'licence non précisée')} · Wikimedia Commons`;
   return `<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/${p.h}/${f}/500px-${f}" alt="${esc(c.marque + ' ' + c.modele + ' ' + p.an)}" draggable="false"><figcaption>${lien ? `<a href="https://commons.wikimedia.org/wiki/File:${f}" target="_blank" rel="noopener">${leg}</a>` : leg}</figcaption></figure>`; };
 const tags = c => `<div class="tags">${c.garde ? '<span>📉 garde bien sa valeur</span>' : ''}<span>🔎 ${NF.format(c.n)} annonces</span>${Q.usages.has('route') && c.g.pMed >= 100 ? '<span>🛣️ assez puissante</span>' : ''}${Q.usages.has('plaisir') && c.g.pMed >= 150 ? '<span>🏁 puissante</span>' : ''}</div>`;
 const entete = c => `<h3>${esc(c.marque)} ${esc(c.modele)}</h3>
