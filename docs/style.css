@@ -85,7 +85,7 @@ button, .cta, .px, .kpi .val, .verdict .t, .cout .total b, .budget-ligne output,
 .cta-lien:hover { text-decoration: underline; }
 .hero .etapes3 a:nth-child(2) .n { background: var(--action); color: var(--sur-action); }
 .hero .etapes3 a:nth-child(3) .n { background: color-mix(in srgb, var(--accent) 70%, var(--action)); }
-.saviez { max-width: 760px; margin: 22px auto 0; text-align: left; background: var(--surface); border: 1px solid var(--line); border-left: 5px solid var(--action); border-radius: 0 16px 16px 0; padding: 14px 18px; font-size: 15.5px; line-height: 1.55; color: var(--text); box-shadow: var(--ombre); }
+.saviez { max-width: none; margin: 28px 0 0; text-align: left; background: var(--surface); border: 1px solid var(--line); border-left: 5px solid var(--action); border-radius: 0 16px 16px 0; padding: 14px 18px; font-size: 15.5px; line-height: 1.55; color: var(--text); box-shadow: var(--ombre); }
 .etape { text-align: center; margin-top: 48px; }
 .etape span { display: inline-block; background: var(--action); color: var(--sur-action); font-size: 12.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 5px 14px; border-radius: 999px; }
 
