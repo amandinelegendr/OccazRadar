@@ -1,5 +1,7 @@
 // Code commun aux deux pages : données du modèle de prix, mise en forme, liens leboncoin.
 const M = window.MODELE_PRIX, G = M.groupes, CARBUS = M.carburants, AREF = M.anneeRef, NOEUDS = [5, 10, 15, 20, 25];
+// Actualisation des prix : indice Insee des prix des voitures d'occasion (data/indice_prix.js), rapport entre le dernier mois publié et le mois de la collecte
+const AJUST = Math.log(window.INDICE_PRIX?.coefficient || 1);
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NF = new Intl.NumberFormat('fr-FR', {maximumFractionDigits: 0});
@@ -19,6 +21,7 @@ function prixModele(g, an, km, carb) {
   let lp = c[1] + f[0] * k + NOEUDS.reduce((s, n, j) => s + f[1 + j] * Math.max(0, k - n), 0);
   for (let j = 0; j < 9; j++) lp += g.forme[6 + j] * x[j];
   const u = carb ? g.carbuAnnee?.[an]?.[carb] : null; if (u) lp += u[1];
+  lp += AJUST;
   return {moyen: Math.exp(lp), bon: Math.exp(lp - Z25 * c[2])};
 }
 // Perte de valeur par an (entre 4 et 15 ans, à 120 000 km), mise en cache
@@ -54,3 +57,16 @@ function lienLeboncoin({marque, modele, annee, carb, prixMax, kmMax}) {
   if (kmMax) p.set('mileage', 'min-' + Math.round(kmMax / 5000) * 5000);
   return 'https://www.leboncoin.fr/recherche?' + p.toString();
 }
+
+// Date des données, en bas de page : annonces, actualisation par l'indice Insee, rappels
+function afficherMaj() {
+  const el = $('#maj'); if (!el) return;
+  const mois = m => { const [a, n] = (m || '').split('-'); return n ? ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'][+n - 1] + ' ' + a : m; };
+  const jour = d => d ? d.split('-').reverse().join('/') : '';
+  const I = window.INDICE_PRIX, R = window.RAPPELS, ev = I ? I.coefficient - 1 : 0;
+  el.innerHTML = [
+    `Cotes calculées sur ${NF.format(M.n)} annonces leboncoin collectées ${esc(M.periode)}` + (I ? `, actualisées avec l'<a href="https://www.insee.fr/fr/statistiques/serie/${I.source.match(/\d{9}/)?.[0] || ''}" target="_blank" rel="noopener">indice Insee des prix des voitures d'occasion</a> (dernier mois publié : ${mois(I.dernier.mois)}, ${ev >= 0 ? '+' : '−'}${pc(Math.abs(ev), 1)} depuis ${mois(I.reference.mois)})` : '') + '.',
+    R ? `Rappels constructeurs : <a href="https://rappel.conso.gouv.fr" target="_blank" rel="noopener">RappelConso</a>, mis à jour le ${jour(R.mise_a_jour)}.` : null,
+  ].filter(Boolean).join(' ');
+}
+afficherMaj();

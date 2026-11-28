@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vérifier le prix d'une annonce</title>
 <meta name="description" content="Le prix de cette voiture d'occasion est-il bon ? Comparez-le en quelques secondes à des centaines de milliers d'annonces leboncoin : prix moyen, bonne affaire, trop cher.">
-<link rel="stylesheet" href="style.css?v=202611281021">
+<link rel="stylesheet" href="style.css?v=202611281028">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -52,12 +52,15 @@
   <p class="sous-h2">Un bon prix ne suffit pas : avant d'acheter, vérifiez aussi ces points, que l'outil ne peut pas voir.</p>
   <ul class="rappel" id="rappel-liste"></ul>
 
+  <p class="note maj" id="maj"></p>
 </div>
 <div id="bulle"></div>
 
-<script src="modele-prix.js?v=202611281021"></script>
-<script src="lbc-modeles.js?v=202611281021"></script>
-<script src="commun.js?v=202611281021"></script>
+<script src="modele-prix.js?v=202611281028"></script>
+<script src="lbc-modeles.js?v=202611281028"></script>
+<script src="data/indice_prix.js"></script>
+<script src="data/rappels.js"></script>
+<script src="commun.js?v=202611281028"></script>
 <script>
 $('#chapo').textContent = `Renseignez ce que vous savez de la voiture : nous comparons son prix à ${NF.format(arrondi(M.n, 1000))} annonces de voitures d'occasion. Plus vous précisez, plus la réponse est juste.`;
 
@@ -91,13 +94,13 @@ function estime(g, km, annee = +$('#annee').value) {
       const niv = c ? c[1] : g.tendance[0] + g.tendance[1] * Math.max(0, AREF - annee);
       const f = c && c.length >= 11 ? [...c.slice(5, 11), ...g.forme.slice(6)] : g.forme;
       const u = $('#carburant').value ? g.carbuAnnee?.[annee]?.[$('#carburant').value] : null;
-      return {lp: niv + z.reduce((s, v, i) => s + v * f[i], 0) + (u ? u[1] : 0), s: c ? c[2] : g.sigmaCote, n: c ? c[0] : 0};
+      return {lp: AJUST + niv + z.reduce((s, v, i) => s + v * f[i], 0) + (u ? u[1] : 0), s: c ? c[2] : g.sigmaCote, n: c ? c[0] : 0};
     }
-    return {lp: x.reduce((s, v, i) => s + v * g.b[i], 0), s: g.sigma, n: 0};
+    return {lp: AJUST + x.reduce((s, v, i) => s + v * g.b[i], 0), s: g.sigma, n: 0};
   }
-  if (precise()) { const x = vecteur(g, AREF - Math.round(g.ageMed), km, null); return {lp: x.reduce((s, v, i) => s + v * g.b[i], 0), s: g.sigma, n: 0}; }
+  if (precise()) { const x = vecteur(g, AREF - Math.round(g.ageMed), km, null); return {lp: AJUST + x.reduce((s, v, i) => s + v * g.b[i], 0), s: g.sigma, n: 0}; }
   const k = km / 10000;
-  return {lp: g.bk[0] + g.bk[1] * k + g.bk[2] * k * k / 10, s: g.sigmaK, n: 0, sansAnnee: true};
+  return {lp: AJUST + g.bk[0] + g.bk[1] * k + g.bk[2] * k * k / 10, s: g.sigmaK, n: 0, sansAnnee: true};
 }
 const seuils = e => ({moyen: Math.exp(e.lp), s5: Math.exp(e.lp - Z5 * e.s), s25: Math.exp(e.lp - Z25 * e.s), s75: Math.exp(e.lp + Z25 * e.s), s95: Math.exp(e.lp + Z5 * e.s)});
 
@@ -272,6 +275,22 @@ function savoir(g, niveau, nom, kmS) {
     texte: `Avec ${kmTxt(kmAn)} de plus. Une ${esc(nom)} perd environ ${pc(d)} de sa valeur par an, quand un modèle courant typique en perd ${pc(rep.med)}.`,
     conseil: d <= rep.q1 ? `<b>Ce modèle garde bien sa valeur :</b> il se revendra bien.` : d <= rep.med ? `<b>Perte de valeur plutôt modérée</b> pour ce modèle.` : `<b>Ce modèle perd vite sa valeur :</b> intéressant si vous le gardez longtemps, moins si vous comptez revendre vite.`
   });
+
+  // 6. Rappels officiels du constructeur (RappelConso, mis à jour chaque jour) : ceux dont la période de fabrication couvre l'année
+  const R = window.RAPPELS;
+  if (R) {
+    const tous = (R.par_modele[$('#marque').value + '|' + $('#modele').value] || []).map(i => R.rappels[i]);
+    const concernes = tous.filter(r => !r.fabrication || (Y >= r.fabrication[0] && Y <= r.fabrication[1]));
+    const fiche = r => `<li><a href="${esc(r.lien)}" target="_blank" rel="noopener">${esc(r.risque ? r.risque.charAt(0).toUpperCase() + r.risque.slice(1) : 'Rappel')}</a> : ${esc(r.motif.length > 140 ? r.motif.slice(0, 137) + '…' : r.motif)} <small>(${r.fabrication ? 'fabrication ' + r.fabrication.join('-') : 'période non précisée'}, publié le ${r.date.split('-').reverse().join('/')})</small></li>`;
+    cartes.push({
+      visuel: `<svg viewBox="0 0 300 110"><text x="150" y="70" text-anchor="middle" font-size="56">${concernes.length ? '🛠' : '✓'}</text><text x="150" y="102" text-anchor="middle" font-size="13" fill="var(--muted)">${concernes.length} rappel${concernes.length > 1 ? 's' : ''} pour une ${Y}</text></svg>`,
+      titre: concernes.length ? `${concernes.length} rappel${concernes.length > 1 ? 's' : ''} officiel${concernes.length > 1 ? 's' : ''} du constructeur pour cette voiture` : `Aucun rappel officiel publié pour une ${esc(voiture)}`,
+      texte: concernes.length ? `<ul class="rappels">${concernes.slice(0, 4).map(fiche).join('')}</ul>${concernes.length > 4 ? `<small>et ${concernes.length - 4} autre(s).</small>` : ''}`
+        : `RappelConso (registre officiel de l'État) ne recense aucun rappel ${tous.length ? `pour l'année ${Y} (${tous.length} pour d'autres années de fabrication)` : 'pour ce modèle'} depuis mars 2021.`,
+      conseil: concernes.length ? `<b>Demandez au vendeur si ${concernes.length > 1 ? 'ces rappels ont été faits' : 'ce rappel a été fait'}</b> et la preuve écrite du garage. Sinon, le concessionnaire le fait gratuitement : vérifiez avec le numéro de série (VIN) de la carte grise.`
+        : `Les rappels publiés avant mars 2021 n'y figurent pas : pour une voiture plus ancienne, demandez quand même au vendeur.`
+    });
+  }
   $('#cartes').innerHTML = cartes.map(c => `<article class="carte"><div class="visuel">${c.visuel}</div><h3>${c.titre}</h3><p>${c.texte}</p><div class="conseil">${c.conseil}</div></article>`).join('');
 }
 

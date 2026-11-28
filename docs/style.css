@@ -176,3 +176,5 @@ a.lbc:hover { filter: brightness(1.05); }
 .rappel .calc { display: block; margin-top: 6px; font-size: 14px; color: var(--text); }
 .rappel .calc b { display: inline; }
 #bulle { position: fixed; pointer-events: none; background: var(--text); color: var(--bg); font-size: 13px; padding: 6px 9px; border-radius: 8px; opacity: 0; transition: opacity .1s; z-index: 50; line-height: 1.35; }
+.maj { text-align: center; margin: 40px auto 0; max-width: 760px; line-height: 1.5; }
+.carte ul.rappels { margin: 0; padding-left: 18px; font-size: 14px; color: var(--muted); } .carte ul.rappels li { margin: 4px 0; } .carte ul.rappels small { font-size: 12px; }
