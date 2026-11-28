@@ -58,3 +58,13 @@ Ordre de calcul : `minimiser_annonces.ps1`, puis `construire_modele_prix.ps1`, p
 
 - **Annonces leboncoin** : [rubrique Voitures](https://www.leboncoin.fr/c/voitures), collectées du 23/10/2026 au 05/11/2026 (489 753 annonces après nettoyage). Ce ne sont pas des données ouvertes : les annonces restent hors du dépôt (dossier `recherches/`, exclu par `.gitignore`), sous forme minimisée, et seuls des chiffres agrégés sont publiés. Voir `DONNEES-PERSONNELLES.md`.
 - **Photos** : [Wikimedia Commons](https://commons.wikimedia.org), relevées le 05-06/11/2026 (crédits le 28/11/2026), licences libres indiquées sous chaque photo.
+
+## Mise à jour quotidienne (`.github/workflows/mise-a-jour-quotidienne.yml`, chaque jour à 5 h 30 UTC)
+
+| Script | Source (Licence Ouverte 2.0) | Fichier écrit | Usage sur le site |
+| --- | --- | --- | --- |
+| `scripts/extraction_rappels.py` | [RappelConso](https://data.economie.gouv.fr/explore/dataset/rappelconso-v2-gtin-espaces/) (DGCCRF), rappels « automobiles, motos, scooters » | `docs/data/rappels.js` | Rappels officiels du modèle et de l'année, page Vérifier (les numéros VIN ne sont pas recopiés) |
+| `scripts/extraction_indice_prix.py` | Insee, indice des prix à la consommation, série [011816549](https://www.insee.fr/fr/statistiques/serie/011816549) (automobiles d'occasion) | `docs/data/indice_prix.js` | Cotes actualisées : prix × (dernier indice / indice d'octobre 2026, mois de la collecte) |
+| `scripts/extraction_couts.py` | [ADEME Car Labelling](https://data.ademe.fr/datasets/ademe-car-labelling) (consommation officielle) ; DGCCRF, [prix des carburants, flux instantané v2](https://data.economie.gouv.fr/explore/dataset/prix-des-carburants-en-france-flux-instantane-v2/) | `docs/data/couts.js` | Coût d'usage des coups de cœur (carburant + perte de valeur sur 3 ans) |
+
+La tâche ne crée un commit que si les données ont changé. Les annonces leboncoin, elles, ne sont pas recollectées (voir `DONNEES-PERSONNELLES.md`).

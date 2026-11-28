@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vérifier le prix d'une annonce</title>
 <meta name="description" content="Le prix de cette voiture d'occasion est-il bon ? Comparez-le en quelques secondes à des centaines de milliers d'annonces leboncoin : prix moyen, bonne affaire, trop cher.">
-<link rel="stylesheet" href="style.css?v=202611281029">
+<link rel="stylesheet" href="style.css?v=202611281033">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -56,11 +56,11 @@
 </div>
 <div id="bulle"></div>
 
-<script src="modele-prix.js?v=202611281029"></script>
-<script src="lbc-modeles.js?v=202611281029"></script>
+<script src="modele-prix.js?v=202611281033"></script>
+<script src="lbc-modeles.js?v=202611281033"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/rappels.js"></script>
-<script src="commun.js?v=202611281029"></script>
+<script src="commun.js?v=202611281033"></script>
 <script>
 $('#chapo').textContent = `Renseignez ce que vous savez de la voiture : nous comparons son prix à ${NF.format(arrondi(M.n, 1000))} annonces de voitures d'occasion. Plus vous précisez, plus la réponse est juste.`;
 
@@ -156,7 +156,9 @@ function calcul() {
   if (niveau !== 'modele') av.push(`Choisissez une marque et un modèle pour une réponse plus précise.`);
   else if (!annee) av.push(`Ajoutez l'année : selon la génération, le même modèle ne vaut pas le même prix.`);
   if (M.plafondCollecte && S.s75 > 0.85 * M.plafondCollecte) av.push(`Au-delà de ${NF.format(M.plafondCollecte)} €, nos données sont encore incomplètes : ces montants sont probablement un peu sous-estimés.`);
-  $('#avert').innerHTML = av.map(a => `<p class="avert">ℹ ${a}</p>`).join('');
+  // Prix très en dessous de la cote : signal d'arnaque possible ou de défaut caché
+  const tropBeau = prix > 0 && prix < 0.8 * S.moyen ? `<div class="trop-beau">⚠ <b>${pc(1 - prix / S.moyen)} sous la cote : trop beau pour être vrai ?</b> Avant de payer, voyez la voiture, demandez le carnet d'entretien et le contrôle technique, et consultez son historique gratuit sur <a href="https://histovec.interieur.gouv.fr" target="_blank" rel="noopener">HistoVec</a> (site officiel de l'État). Ne versez jamais d'acompte à distance.</div>` : '';
+  $('#avert').innerHTML = tropBeau + av.map(a => `<p class="avert">ℹ ${a}</p>`).join('');
   savoir(g, niveau, nom, kmS);
   if ($('#detail').open) graphes(g, nom, km, annee);
 }

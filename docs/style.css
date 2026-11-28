@@ -178,3 +178,15 @@ a.lbc:hover { filter: brightness(1.05); }
 #bulle { position: fixed; pointer-events: none; background: var(--text); color: var(--bg); font-size: 13px; padding: 6px 9px; border-radius: 8px; opacity: 0; transition: opacity .1s; z-index: 50; line-height: 1.35; }
 .maj { text-align: center; margin: 40px auto 0; max-width: 760px; line-height: 1.5; }
 .carte ul.rappels { margin: 0; padding-left: 18px; font-size: 14px; color: var(--muted); } .carte ul.rappels li { margin: 4px 0; } .carte ul.rappels small { font-size: 12px; }
+.trop-beau { margin: 12px 0 0; padding: 12px 14px; border: 1.5px solid var(--haut); border-radius: 12px; background: color-mix(in srgb, var(--haut) 10%, var(--surface)); font-size: 15px; line-height: 1.5; }
+/* Coût d'usage des coups de cœur */
+.cout { background: var(--soft); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; font-size: 15px; }
+.cout-titre { font-weight: 800; margin-bottom: 4px; }
+.cout .ligne { display: flex; justify-content: space-between; gap: 10px; margin-top: 6px; }
+.cout .ligne b { white-space: nowrap; }
+.cout small { color: var(--muted); font-size: 13px; line-height: 1.4; }
+.cout .total { border-top: 1px solid var(--line); padding-top: 8px; margin-top: 8px; font-size: 17px; }
+.cout .total b { color: var(--accent); font-size: 19px; }
+.cout .cout-note { margin-top: 6px; }
+.prop.moins-chere { border-color: var(--bas); }
+.moins-chere-titre { color: var(--bas); font-weight: 800; }

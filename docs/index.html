@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trouver ma voiture d'occasion</title>
 <meta name="description" content="Trouver sa voiture d'occasion au bon prix : 3 questions pour connaître les modèles adaptés à votre budget et à votre usage, d'après des centaines de milliers d'annonces leboncoin.">
-<link rel="stylesheet" href="style.css?v=202611281029">
+<link rel="stylesheet" href="style.css?v=202611281033">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -53,12 +53,13 @@
   <p class="note maj" id="maj"></p>
 </div>
 
-<script src="modele-prix.js?v=202611281029"></script>
-<script src="lbc-modeles.js?v=202611281029"></script>
-<script src="photos.js?v=202611281029"></script>
-<script src="generations.js?v=202611281029"></script>
+<script src="modele-prix.js?v=202611281033"></script>
+<script src="lbc-modeles.js?v=202611281033"></script>
+<script src="photos.js?v=202611281033"></script>
+<script src="generations.js?v=202611281033"></script>
 <script src="data/indice_prix.js"></script>
-<script src="commun.js?v=202611281029"></script>
+<script src="data/couts.js"></script>
+<script src="commun.js?v=202611281033"></script>
 <script>
 $('#chapo').textContent = `Nous avons analysé ${NF.format(arrondi(M.n, 1000))} annonces de voitures d'occasion. Répondez à 3 questions : nous vous proposons les modèles les plus adaptés à votre budget et à votre usage.`;
 
@@ -309,12 +310,41 @@ document.addEventListener('keydown', e => {
   else if (e.key === 'ArrowLeft') { e.preventDefault(); decider(false); }
 });
 
+// Coût d'usage sur 3 ans : carburant (consommation officielle ADEME × prix moyen à la pompe, data/couts.js) + perte de valeur
+const POMPE_NOM = {e10: 'SP95-E10', gazole: 'gazole', sp95: 'SP95', sp98: 'SP98'};
+function coutUsage(c) {
+  const C = window.COUTS; if (!C) return null;
+  const carb = c.carb || Object.entries(c.g.carbus || {}).sort((a, b) => b[1] - a[1])[0]?.[0];
+  const conso = C.conso[c.marque + '|' + c.modele]?.[carb], pompe = C.pompe[carb], prixL = C.prix[pompe];
+  const carbMois = conso && prixL ? conso / 100 * M.kmParAn / 12 * prixL : null;
+  // dans 3 ans, la voiture ressemblera aux annonces de 3 ans plus anciennes, avec 3 ans de kilomètres en plus
+  const futur = prixModele(c.g, c.y - 3, c.km + 3 * M.kmParAn, c.carb);
+  const dans3 = futur ? futur.moyen : c.d != null ? c.p.moyen * (1 - c.d) ** 3 : null;
+  const perteMois = dans3 != null ? Math.max(0, c.p.moyen - dans3) / 36 : null;
+  return {carb, conso, pompe, prixL, carbMois, dans3, perteMois, total: carbMois != null && perteMois != null ? carbMois + perteMois : null};
+}
+const euroMois = v => NF.format(Math.round(v / 5) * 5) + ' €/mois';
+function blocCout(u) {
+  if (!u) return '';
+  const carbu = u.carbMois != null
+    ? `<div class="ligne"><span>⛽ Carburant</span><b>${euroMois(u.carbMois)}</b></div><small>${u.conso.toLocaleString('fr-FR')} L/100 km (ADEME, catalogue actuel) × ${u.prixL.toLocaleString('fr-FR', {minimumFractionDigits: 2, maximumFractionDigits: 2})} €/L de ${POMPE_NOM[u.pompe] || u.pompe}</small>`
+    : `<div class="ligne"><span>⛽ Carburant</span><b>non chiffré</b></div><small>${u.carb === 'Électrique' ? 'coût de recharge non calculé (pas de prix public moyen de la recharge)' : 'ce modèle n\'est plus au catalogue des voitures neuves de l\'ADEME : consommation officielle inconnue'}</small>`;
+  const perte = u.perteMois != null ? `<div class="ligne"><span>📉 Perte de valeur</span><b>${euroMois(u.perteMois)}</b></div><small>elle vaudra environ ${eur(u.dans3)} dans 3 ans</small>` : '';
+  return `<div class="cout"><div class="cout-titre">💸 Ce qu'elle vous coûtera vraiment</div>${carbu}${perte}
+    ${u.total != null ? `<div class="ligne total"><span>Total</span><b>${euroMois(u.total)}</b></div>` : ''}
+    <small class="cout-note">Pour ${NF.format(arrondi(M.kmParAn, 100))} km par an, sur 3 ans. Consommation officielle : en conduite réelle, on consomme souvent plus. Hors assurance, entretien et carte grise (<a href="https://www.service-public.gouv.fr/simulateur/calcul/cout-certificat-immatriculation" target="_blank" rel="noopener">calculer la carte grise</a>).</small></div>`;
+}
+
 // Coups de cœur : la fiche complète, avec les recherches leboncoin pré-remplies
 function afficherCoeurs() {
-  $('#coeurs').innerHTML = COEURS.length ? `<h3 class="coeurs-titre">♥ Mes coups de cœur (${COEURS.length})</h3><div class="props">${COEURS.map((c, i) => `<article class="prop coeur"><span class="rang">♥ Coup de cœur</span>
+  const couts = COEURS.map(coutUsage), totaux = couts.map(u => u?.total).filter(t => t != null);
+  const moinsChere = totaux.length >= 2 ? couts.findIndex(u => u?.total === Math.min(...totaux)) : -1;
+  $('#coeurs').innerHTML = COEURS.length ? `<h3 class="coeurs-titre">♥ Mes coups de cœur (${COEURS.length})</h3><div class="props">${COEURS.map((c, i) => `<article class="prop coeur${i === moinsChere ? ' moins-chere' : ''}"><span class="rang">♥ Coup de cœur</span>
     <button type="button" class="retirer" data-i="${i}" title="Retirer des coups de cœur">✕ Retirer</button>
     ${photo(c, true)}
+    ${i === moinsChere ? '<div class="moins-chere-titre">💡 La moins chère à l\'usage de vos coups de cœur</div>' : ''}
     ${entete(c)}${tags(c)}
+    ${blocCout(couts[i])}
     <div class="liens-lbc">
       <a class="lbc" target="_blank" rel="noopener" href="${esc(lienLeboncoin({marque: c.marque, modele: c.modele, annee: c.y, carb: c.carb, prixMax: c.p.bon}))}">🔍 Rechercher les bonnes affaires du moment <small>${esc(c.modele)} ${c.y}${c.carb ? ' ' + esc(c.carb.toLowerCase()) : ''}, moins de ${eur(c.p.bon)}</small></a>
       <a class="lbc secondaire" target="_blank" rel="noopener" href="${esc(lienLeboncoin({marque: c.marque, modele: c.modele, annee: c.y, carb: c.carb, prixMax: Q.budget || null}))}">Toutes les annonces${Q.budget ? ' dans mon budget' : ''}</a>
