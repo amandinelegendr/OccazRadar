@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Occaz'Radar · Vérifier le prix d'une annonce</title>
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <meta name="description" content="Le prix de cette voiture d'occasion est-il bon ? Comparez-le en quelques secondes à des centaines de milliers d'annonces leboncoin : prix moyen, bonne affaire, trop cher.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202611281114">
+<link rel="stylesheet" href="style.css?v=202611281117">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
-  <a class="marque" href="index.html" aria-label="Occaz’Radar, accueil"><span class="marque-icone" aria-hidden="true">🔧</span><span class="marque-nom">Occaz’Radar</span></a>
+  <a class="marque" href="index.html" aria-label="Occaz’Radar, accueil"><img class="marque-icone" src="logo.svg" alt="" width="38" height="38"><span class="marque-nom">Occaz’Radar</span></a>
   <a href="index.html"><span class="emo" aria-hidden="true">🚗</span> Trouver<span class="long"> ma voiture</span></a>
   <a href="verifier.html" aria-current="page"><span class="emo" aria-hidden="true">💶</span> Vérifier<span class="long"> une annonce</span></a>
   <a href="etude.html"><span class="emo" aria-hidden="true">📊</span> <span class="long">Notre </span><span class="court-maj">É</span><span class="long-min">é</span>tude</a>
@@ -63,7 +63,7 @@
 
 <footer class="pied"><div>
   <div>
-    <div class="marque"><span class="marque-icone" aria-hidden="true">🔧</span><span class="marque-nom">Occaz’Radar</span></div>
+    <div class="marque"><img class="marque-icone" src="logo.svg" alt="" width="38" height="38"><span class="marque-nom">Occaz’Radar</span></div>
     <p>Repère les bonnes affaires : la cote juste d'une voiture d'occasion, calculée sur des centaines de milliers d'annonces et mise à jour chaque jour avec des données publiques.</p>
     <p class="petit">Projet Smart Data Marketing · M2 MAE, IAE Clermont Auvergne. Données : annonces leboncoin (agrégées), Insee, SDES, ADEME, RappelConso. <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener">Code et sources</a> · <a href="https://github.com/amandinelegendr/Projet/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">Données personnelles</a></p>
   </div>
@@ -82,11 +82,11 @@
     <a href="mentions-legales.html"><span class="emo" aria-hidden="true">⚖️</span> Mentions légales</a>
     <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
   </nav>
-</div></div></footer><script src="modele-prix.js?v=202611281114"></script>
-<script src="lbc-modeles.js?v=202611281114"></script>
+</div></div></footer><script src="modele-prix.js?v=202611281117"></script>
+<script src="lbc-modeles.js?v=202611281117"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/rappels.js"></script>
-<script src="commun.js?v=202611281114"></script>
+<script src="commun.js?v=202611281117"></script>
 <script>
 $('#chapo').textContent = `Renseignez ce que vous savez de la voiture : nous comparons son prix à ${NF.format(arrondi(M.n, 1000))} annonces de voitures d'occasion. Plus vous précisez, plus la réponse est juste.`;
 
@@ -204,7 +204,7 @@ function graphes(g, nom, km, annee) {
   s += `<path d="M${pts.map(p => X(p.k) + ',' + Y(p.h)).join('L')}L${pts.slice().reverse().map(p => X(p.k) + ',' + Y(p.b)).join('L')}Z" fill="var(--ok)" opacity=".22"/>`;
   s += `<path d="M${pts.map(p => X(p.k) + ',' + Y(p.m)).join('L')}" fill="none" stroke="var(--text)" stroke-width="2"/>`;
   s += obs.map(o => `<circle cx="${X(o.k)}" cy="${Y(o.med)}" r="5" fill="var(--accent)" fill-opacity=".65" stroke="var(--surface)" stroke-width="1.5"><title>Occaz'Radar · Vérifier le prix d'une annonce</title>
-<link rel="icon" href="favicon.svg" type="image/svg+xml"></circle>`).join('');
+<link rel="icon" href="logo.svg" type="image/svg+xml"></circle>`).join('');
   s += `<line x1="${X(km)}" x2="${X(km)}" y1="${mg.h}" y2="${H - mg.b}" stroke="var(--accent)" stroke-dasharray="4 3"/>`;
   $('#t-km').textContent = `Prix selon le kilométrage — ${nom}${annee ? ' ' + annee : ''}`;
   $('#g-km').innerHTML = s + `</svg><div class="legende"><span><i style="background:var(--text);height:2px"></i>prix moyen</span><span><i style="background:var(--ok);opacity:.4"></i>prix normal</span>${obs.length ? '<span><i style="background:var(--accent);border-radius:50%;width:9px;height:9px"></i>prix médians observés</span>' : ''}<span><i style="background:var(--accent);height:2px"></i>votre kilométrage</span></div>`;
@@ -220,7 +220,7 @@ function graphes(g, nom, km, annee) {
   t += `<path d="M${d.map(p => XA(p.y) + ',' + YA(p.h)).join('L')}L${d.slice().reverse().map(p => XA(p.y) + ',' + YA(p.b)).join('L')}Z" fill="var(--ok)" opacity=".22"/>`;
   t += `<path d="M${d.map(p => XA(p.y) + ',' + YA(p.m)).join('L')}" fill="none" stroke="var(--s1)" stroke-width="2"/>`;
   t += d.map(p => `<circle cx="${XA(p.y)}" cy="${YA(p.m)}" r="${p.y === annee ? 7 : 4.5}" fill="${p.y === annee ? 'var(--accent)' : 'var(--s1)'}" stroke="var(--surface)" stroke-width="2"><title>Occaz'Radar · Vérifier le prix d'une annonce</title>
-<link rel="icon" href="favicon.svg" type="image/svg+xml"></circle>`).join('');
+<link rel="icon" href="logo.svg" type="image/svg+xml"></circle>`).join('');
   $('#t-an').textContent = `Prix selon l'année — ${nom} à ${NF.format(km)} km`;
   $('#g-an').innerHTML = t + `</svg><div class="legende"><span><i style="background:var(--s1);height:2px"></i>prix moyen par année</span><span><i style="background:var(--ok);opacity:.4"></i>prix normal</span>${annee ? '<span><i style="background:var(--accent);border-radius:50%;width:9px;height:9px"></i>année choisie</span>' : ''}</div><p class="note">Un saut d'une année à l'autre peut correspondre à un changement de génération.</p>`;
 }
