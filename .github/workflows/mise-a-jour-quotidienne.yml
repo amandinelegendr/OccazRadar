@@ -1,4 +1,4 @@
-name: Mise à jour quotidienne (rappels, indice des prix)
+name: Mise à jour quotidienne (rappels, indice des prix, coûts d'usage)
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch: # lancement manuel depuis l'onglet Actions
   push: # et à chaque modification de ces scripts
     branches: [main]
-    paths: ["scripts/extraction_rappels.py", "scripts/extraction_indice_prix.py", ".github/workflows/mise-a-jour-quotidienne.yml"]
+    paths: ["scripts/extraction_rappels.py", "scripts/extraction_indice_prix.py", "scripts/extraction_couts.py", ".github/workflows/mise-a-jour-quotidienne.yml"]
 
 permissions:
   contents: write
@@ -27,14 +27,17 @@ jobs:
       - name: Indice Insee des prix des voitures d'occasion
         run: python scripts/extraction_indice_prix.py
 
+      - name: Consommation officielle (ADEME) et prix des carburants
+        run: python scripts/extraction_couts.py
+
       - name: Enregistrer les nouvelles données
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/rappels.js docs/data/indice_prix.js
+          git add docs/data/rappels.js docs/data/indice_prix.js docs/data/couts.js
           # La date d'extraction change à chaque passage : on ne commit que si les données ont bougé
           if git diff --cached -U0 | grep -E '^[+-][^+-]' | grep -qv '"mise_a_jour"'; then
-            git commit -m "Rappels et indice des prix : mise à jour automatique du $(date +%F)"
+            git commit -m "Rappels, indice des prix et coûts d'usage : mise à jour automatique du $(date +%F)"
             git pull --rebase
             git push
           else
