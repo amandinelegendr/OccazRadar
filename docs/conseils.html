@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Occaz'Radar · Les bons réflexes avant d'acheter</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="description" content="Carnet d'entretien, factures, distribution, embrayage, contrôle technique : les questions à poser avant d'acheter une voiture d'occasion, avec les chiffres de 490 000 annonces.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
+<link rel="stylesheet" href="style.css?v=202611281128">
+</head>
+<body>
+<nav class="onglets" aria-label="Pages du site"><div>
+  <a class="marque" href="index.html" aria-label="Occaz’Radar, accueil"><img class="marque-icone" src="logo.svg" alt="" width="38" height="38"><span class="marque-nom">Occaz’Radar</span></a>
+  <a href="index.html"><span class="emo" aria-hidden="true">🚗</span> Trouver<span class="long"> ma voiture</span></a>
+  <a href="verifier.html"><span class="emo" aria-hidden="true">💶</span> Vérifier<span class="long"> une annonce</span></a>
+  <a href="conseils.html" aria-current="page"><span class="emo" aria-hidden="true">🧰</span> Conseils<span class="long"></span></a>
+  <a href="etude.html"><span class="emo" aria-hidden="true">📊</span> Étude<span class="long"></span></a>
+</div></nav>
+<div class="wrap page-guide">
+
+<header class="bandeau-guide">
+  <h1>Acheter sans se faire avoir : <span>les bons réflexes</span></h1>
+  <p id="chapeau-guide">Une voiture d'occasion, c'est d'abord son histoire : ce qui a été entretenu, réparé, ou pas. Voici les questions à poser au vendeur, et à partir de quel kilométrage elles deviennent importantes, d'après les annonces que nous avons étudiées.</p>
+  <nav class="puces-guide" aria-label="Questions de la page">
+    <a href="#carnet">Le carnet d'entretien ?</a>
+    <a href="#factures">Quelles factures, à quel km ?</a>
+    <a href="#distribution">La distribution ?</a>
+    <a href="#embrayage">L'embrayage ?</a>
+    <a href="#problemes">Quand les soucis arrivent ?</a>
+    <a href="#questions">Les questions à poser</a>
+    <a href="#controle">Contrôle technique et papiers</a>
+    <a href="#mots">Les mots à connaître</a>
+  </nav>
+</header>
+
+<section class="comment-lire">
+  <h2>Comment lire cette page ?</h2>
+  <ul>
+    <li><span class="etiq chiffre"><span class="emo" aria-hidden="true">📊</span> Chiffre de nos annonces</span> : calculé sur les annonces leboncoin collectées <span id="periode"></span>, à partir des titres où les vendeurs parlent de la distribution, de l'embrayage ou d'un problème. Un titre qui parle de la distribution dit souvent « distribution faite », parfois « à prévoir ».</li>
+    <li><span class="etiq conseil"><span class="emo" aria-hidden="true">💡</span> Conseil</span> : bonne pratique générale, qui ne vient pas de nos données. Les échéances exactes dépendent du moteur : c'est le carnet du constructeur qui fait foi.</li>
+  </ul>
+</section>
+
+<section class="bloc-guide" id="carnet">
+  <h2><span class="emo" aria-hidden="true">📘</span> Le carnet d'entretien ?</h2>
+  <p><span class="etiq conseil">💡 Conseil</span> Demandez-le dès le premier appel. Un carnet tamponné à chaque révision (ou un historique d'entretien imprimé par le garage) montre que la voiture a été suivie. Comparez les dates et les kilométrages : ils doivent avancer régulièrement, sans trou de plusieurs années.</p>
+  <p>Pas de carnet ? Ce n'est pas forcément rédhibitoire, mais les factures deviennent indispensables, et le prix doit en tenir compte.</p>
+</section>
+
+<section class="bloc-guide" id="factures">
+  <h2><span class="emo" aria-hidden="true">🧾</span> Quelles factures, à partir de quel kilométrage ?</h2>
+  <div class="chiffres-cles" id="cles-factures"></div>
+  <p><span class="etiq conseil">💡 Conseil</span> Demandez les factures des gros travaux : distribution, embrayage, freins, pneus, batterie. Une facture porte une date, un kilométrage et le nom du garage : c'est la meilleure preuve qu'une réparation a été faite.</p>
+</section>
+
+<section class="bloc-guide" id="distribution">
+  <h2><span class="emo" aria-hidden="true">⚙️</span> La distribution a-t-elle été faite ?</h2>
+  <p>La distribution synchronise le moteur. Si sa courroie casse, le moteur peut être détruit : c'est la réparation la plus importante à vérifier.</p>
+  <div id="graphe-distribution"></div>
+  <p><span class="etiq conseil">💡 Conseil</span> Demandez si la voiture a une courroie ou une chaîne, et la facture du dernier changement. L'échéance (en kilomètres et en années) est dans le carnet du constructeur : si elle est dépassée sans facture, comptez le prix de la réparation dans votre négociation.</p>
+</section>
+
+<section class="bloc-guide" id="embrayage">
+  <h2><span class="emo" aria-hidden="true">🦶</span> L'embrayage a-t-il été changé ?</h2>
+  <div class="chiffres-cles" id="cles-embrayage"></div>
+  <p><span class="etiq conseil">💡 Conseil</span> À l'essai, un embrayage fatigué patine (le moteur monte dans les tours sans que la voiture accélère) ou « attrape » très haut sur la pédale. Pour une boîte manuelle très kilométrée, demandez s'il a déjà été changé.</p>
+</section>
+
+<section class="bloc-guide" id="problemes">
+  <h2><span class="emo" aria-hidden="true">📈</span> À partir de quand les soucis arrivent-ils ?</h2>
+  <div id="graphe-problemes"></div>
+  <p><span class="etiq conseil">💡 Conseil</span> Plus le kilométrage est élevé, plus l'historique compte. Au-delà de 200 000 km, n'achetez qu'avec des factures récentes et un essai complet.</p>
+</section>
+
+<section class="bloc-guide" id="questions">
+  <h2><span class="emo" aria-hidden="true">🗣️</span> Les questions à poser au vendeur</h2>
+  <ol class="questions-vendeur" id="liste-questions"></ol>
+</section>
+
+<section class="bloc-guide" id="controle">
+  <h2><span class="emo" aria-hidden="true">🔎</span> Contrôle technique et papiers</h2>
+  <ul class="liste-guide">
+    <li><b>Contrôle technique de moins de 6 mois</b> : obligatoire pour vendre une voiture de plus de 4 ans. Lisez les défaillances relevées, et vérifiez s'il y a une contre-visite à faire.</li>
+    <li><b>Historique officiel</b> : demandez au vendeur le rapport <a href="https://histovec.interieur.gouv.fr" target="_blank" rel="noopener">HistoVec</a> (gratuit, site de l'État) : propriétaires successifs, sinistres, gage, cohérence du kilométrage.</li>
+    <li><b>Carte grise</b> au nom du vendeur, et numéro de série (VIN) identique à celui gravé sur la voiture.</li>
+    <li><b>Rappels du constructeur</b> : vérifiez qu'ils ont été faits (la page <a href="verifier.html">Vérifier une annonce</a> les liste pour chaque modèle et année).</li>
+    <li><b>Paiement</b> : jamais d'acompte à distance ; chèque de banque vérifié ou virement à la remise des clés et des papiers.</li>
+  </ul>
+</section>
+
+<section class="bloc-guide" id="mots">
+  <h2><span class="emo" aria-hidden="true">📖</span> Les mots à connaître</h2>
+  <dl class="glossaire">
+    <dt>Distribution (courroie ou chaîne)</dt><dd>Pièce qui synchronise le moteur. Une courroie se change à échéance fixe ; une chaîne dure plus longtemps mais peut s'user. Sa casse peut détruire le moteur.</dd>
+    <dt>Embrayage</dt><dd>Pièce qui relie le moteur aux roues sur une boîte manuelle. Il s'use avec les kilomètres, surtout en ville.</dd>
+    <dt>Carnet d'entretien</dt><dd>Livret où le garage note chaque révision, avec la date et le kilométrage.</dd>
+    <dt>Contre-visite</dt><dd>Nouveau passage au contrôle technique, obligatoire quand une défaillance majeure a été relevée.</dd>
+    <dt>HistoVec</dt><dd>Service gratuit de l'État qui donne l'historique administratif d'une voiture : propriétaires, sinistres, situation administrative.</dd>
+    <dt>Rappel constructeur</dt><dd>Réparation gratuite demandée par le constructeur quand un défaut est découvert sur une série de voitures.</dd>
+    <dt>Crit'Air</dt><dd>Vignette qui classe les voitures selon leur pollution ; elle décide de l'accès à certaines villes.</dd>
+    <dt>Cote</dt><dd>Prix moyen demandé pour la même voiture (modèle, année, kilométrage) sur les annonces.</dd>
+  </dl>
+</section>
+
+<p class="sources-guide" id="sources-guide"></p>
+</div>
+
+<footer class="pied"><div>
+  <div>
+    <div class="marque"><img class="marque-icone" src="logo.svg" alt="" width="38" height="38"><span class="marque-nom">Occaz’Radar</span></div>
+    <p>Repère les bonnes affaires : la cote juste d'une voiture d'occasion, calculée sur des centaines de milliers d'annonces et mise à jour chaque jour avec des données publiques.</p>
+    <p class="petit">Projet Smart Data Marketing · M2 MAE, IAE Clermont Auvergne. Données : annonces leboncoin (agrégées), Insee, SDES, ADEME, RappelConso. <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener">Code et sources</a> · <a href="https://github.com/amandinelegendr/Projet/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">Données personnelles</a></p>
+  </div>
+  <nav aria-label="Pages du site (pied de page)">
+    <a href="etude.html"><span class="emo" aria-hidden="true">📊</span> L'étude du marché</a>
+    <a href="index.html"><span class="emo" aria-hidden="true">🚗</span> Trouver<span class="long"> ma voiture</span></a>
+    <a href="verifier.html"><span class="emo" aria-hidden="true">💶</span> Vérifier le prix de mon annonce</a>
+    <a href="conseils.html"><span class="emo" aria-hidden="true">🧰</span> Les bons réflexes avant d'acheter</a>
+  </nav>
+</div>
+<div class="ruban"><div>
+  <span>© 2026 Occaz'Radar · projet universitaire</span>
+  <nav aria-label="Informations">
+    <a href="aide.html"><span class="emo" aria-hidden="true">❓</span> Aide</a>
+    <a href="sources.html"><span class="emo" aria-hidden="true">📚</span> Sources</a>
+    <a href="confidentialite.html"><span class="emo" aria-hidden="true">🔒</span> Confidentialité</a>
+    <a href="mentions-legales.html"><span class="emo" aria-hidden="true">⚖️</span> Mentions légales</a>
+    <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
+  </nav>
+</div></div></footer>
+<script>
+const $ = s => document.querySelector(s);
+const NF = new Intl.NumberFormat('fr-FR', {maximumFractionDigits: 0});
+const km = v => NF.format(Math.round(v / 1000) * 1000) + ' km';
+const pc = (x, d = 1) => (x * 100).toLocaleString('fr-FR', {minimumFractionDigits: d, maximumFractionDigits: d}) + ' %';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+fetch('data/entretien.json').then(r => r.json()).then(E => {
+  const C = E.chiffres, D = C.distribution, De = C.distributionEssence, Dd = C.distributionDiesel, Em = C.embrayage;
+  $('#periode').textContent = E.collecte;
+  const cle = (val, lib, det) => `<div class="cle-chiffre"><span class="etiq chiffre">📊 Chiffre de nos annonces</span><b>${val}</b><span>${lib}</span><small>${det}</small></div>`;
+
+  $('#cles-factures').innerHTML =
+    cle(km(D.q1), 'à partir de ce kilométrage, un quart des vendeurs parlent déjà de la distribution', `Sur ${NF.format(D.n)} annonces qui en parlent dans le titre ; la moitié ont entre ${km(D.q1)} et ${km(D.q3)}.`) +
+    cle(km(Em.q1), 'à partir de ce kilométrage, un quart des vendeurs parlent déjà de l\'embrayage', `Sur ${NF.format(Em.n)} annonces qui en parlent dans le titre.`) +
+    `<p class="lecture">Lecture : au-delà d'environ <b>${km(D.q1)}</b>, demandez systématiquement la facture de distribution ; au-delà d'environ <b>${km(Em.q1)}</b>, celle de l'embrayage.</p>`;
+
+  // Distribution : kilométrage médian des annonces qui en parlent, par modèle
+  const M = C.modeles, max = Math.max(...M.map(m => m[4]));
+  $('#graphe-distribution').innerHTML = `<figure class="graphe-guide"><h3>Les vendeurs d'essence parlent de la distribution plus tôt (vers ${km(De.mediane)}) que ceux de diesel (vers ${km(Dd.mediane)})</h3>
+    <div class="barres-modeles">${M.map(m => `<div class="ligne-modele"><span class="nom">${esc(m[0])}</span><span class="piste"><i style="left:${m[2] / max * 100}%;width:${(m[4] - m[2]) / max * 100}%"></i><b style="left:${m[3] / max * 100}%"></b></span><span class="val">${km(m[3])}</span></div>`).join('')}</div>
+    <p class="lecture">Lecture : pour une Renault Clio, la moitié des annonces qui parlent de la distribution affichent entre ${km(M[0][2])} et ${km(M[0][4])} (trait : kilométrage médian, ${km(M[0][3])}). Comparez avec le kilométrage de l'annonce qui vous intéresse.</p>
+    <figcaption>Source : ${NF.format(D.n)} annonces leboncoin dont le titre parle de la distribution (${NF.format(De.n)} essence, ${NF.format(Dd.n)} diesel), collectées ${esc(E.collecte)} ; 12 modèles les plus représentés (au moins 25 annonces chacun).</figcaption>
+    <span class="limite">Limite : un titre peut dire « distribution faite » comme « distribution à prévoir » ; ces chiffres disent quand la question se pose, pas l'échéance exacte de votre moteur.</span></figure>`;
+
+  $('#cles-embrayage').innerHTML = cle(km(Em.mediane), 'kilométrage médian des annonces dont le titre parle de l\'embrayage', `La moitié ont entre ${km(Em.q1)} et ${km(Em.q3)} (${NF.format(Em.n)} annonces).`);
+
+  // Problèmes signalés selon le kilométrage
+  const T = C.parTranche, mx = Math.max(...T.map(t => t[2])), avant = T.filter(t => t[0] < 120000), apres = T.filter(t => t[0] >= 200000 && t[0] < 260000);
+  const moy = l => l.reduce((s, t) => s + t[2] * t[1], 0) / l.reduce((s, t) => s + t[1], 0);
+  $('#graphe-problemes').innerHTML = `<figure class="graphe-guide"><h3>Au-delà de 200 000 km, les annonces qui signalent un problème sont environ ${Math.round(moy(apres) / moy(avant))} fois plus fréquentes</h3>
+    <div class="barres-km">${T.map(t => `<div class="col"><i style="height:${t[2] / mx * 100}%" title="${pc(t[2])}"></i><span>${t[0] >= 300000 ? '300k+' : NF.format(t[0] / 1000) + 'k'}</span></div>`).join('')}</div>
+    <p class="lecture">Lecture : sous 120 000 km, ${pc(moy(avant))} des annonces signalent un problème dans le titre (panne, accident, moteur HS…) ; entre 200 000 et 260 000 km, ${pc(moy(apres))}.</p>
+    <figcaption>Source : ${NF.format(C.annonces)} annonces leboncoin, collectées ${esc(E.collecte)}, par tranche de 20 000 km.</figcaption>
+    <span class="limite">Limite : seuls les problèmes écrits dans le titre sont comptés ; la plupart des défauts ne sont pas annoncés.</span></figure>`;
+
+  // Questions à poser
+  $('#liste-questions').innerHTML = [
+    `Avez-vous le carnet d'entretien et les factures ?`,
+    `La distribution a-t-elle été faite ? À quel kilométrage ? Avez-vous la facture ? <small>Surtout au-delà de ${km(D.q1)}.</small>`,
+    `L'embrayage a-t-il été changé ? <small>Surtout au-delà de ${km(Em.q1)} en boîte manuelle.</small>`,
+    `Quels travaux ont été faits ces deux dernières années (freins, pneus, batterie) ?`,
+    `La voiture a-t-elle eu un accident ? Pouvez-vous m'envoyer le rapport HistoVec ?`,
+    `Le contrôle technique a-t-il moins de 6 mois ? Y a-t-il une contre-visite ?`,
+    `Les rappels du constructeur ont-ils été faits ?`,
+    `Pourquoi la vendez-vous ? Depuis combien de temps l'avez-vous ?`,
+  ].map(q => `<li>${q}</li>`).join('');
+
+  $('#sources-guide').innerHTML = `Chiffres : ${NF.format(C.annonces)} annonces leboncoin collectées ${esc(E.collecte)} (agrégées, sans donnée personnelle), calculés par <a href="https://github.com/amandinelegendr/Projet/blob/main/scripts/etude_entretien.ps1" target="_blank" rel="noopener">scripts/etude_entretien.ps1</a>. Conseils : bonnes pratiques générales, à compléter par le carnet du constructeur. <a href="sources.html">Toutes nos sources</a> · <a href="confidentialite.html">Confidentialité</a>`;
+});
+</script>
+</body>
+</html>
