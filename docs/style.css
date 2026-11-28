@@ -233,7 +233,7 @@ a.lbc:hover { filter: brightness(1.05); }
 .page-texte .tableau-defile { overflow-x: auto; }/* ---------- accueil ---------- */
 .hero.accueil { padding-top: 44px; }
 .sur-titre { display: inline-block; font-size: 12.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); background: color-mix(in srgb, var(--turquoise) 14%, var(--surface)); padding: 5px 14px; border-radius: 999px; margin-bottom: 18px; }
-.hero.accueil h1 { font-size: clamp(32px, 5.4vw, 54px); max-width: 860px; margin: 0 auto 16px; }
+.hero.accueil h1 { font-size: clamp(32px, 5vw, 50px); max-width: 1000px; margin: 0 auto 16px; }
 .hero.accueil h1 span { display: block; }
 .hero .chapo { font-size: 19px; line-height: 1.6; max-width: 700px; margin: 0 auto; color: var(--muted); }
 .hero .chapo b { color: var(--text); }

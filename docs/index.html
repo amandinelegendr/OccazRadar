@@ -7,7 +7,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <meta name="description" content="Trouver sa voiture d'occasion au bon prix : 3 questions pour connaître les modèles adaptés à votre budget et à votre usage, d'après des centaines de milliers d'annonces leboncoin.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
-<link rel="stylesheet" href="style.css?v=202611281106">
+<link rel="stylesheet" href="style.css?v=202611281107">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -88,13 +88,13 @@
     <a href="mentions-legales.html"><i class="ti ti-scale" aria-hidden="true"></i> Mentions légales</a>
     <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener"><i class="ti ti-brand-github" aria-hidden="true"></i> Code</a>
   </nav>
-</div></div></footer><script src="modele-prix.js?v=202611281106"></script>
-<script src="lbc-modeles.js?v=202611281106"></script>
-<script src="photos.js?v=202611281106"></script>
-<script src="generations.js?v=202611281106"></script>
+</div></div></footer><script src="modele-prix.js?v=202611281107"></script>
+<script src="lbc-modeles.js?v=202611281107"></script>
+<script src="photos.js?v=202611281107"></script>
+<script src="generations.js?v=202611281107"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/couts.js"></script>
-<script src="commun.js?v=202611281106"></script>
+<script src="commun.js?v=202611281107"></script>
 <script>
 $('#chapo').innerHTML = `Les annonces ne montrent que le prix d'achat. Nous calculons aussi <b>ce que chaque modèle vous coûtera chaque mois</b>, carburant et revente compris, à partir de ${NF.format(arrondi(M.n, 1000))} annonces et des données publiques.`;
 
@@ -412,8 +412,8 @@ function saviezVous() {
   const tot = l.map(c => coutUsage(c)?.total).filter(t => t != null).sort((a, b) => a - b);
   if (tot.length < 5) return;
   const choix = (tot[tot.length >> 1] - tot[0]) * 36, nego = l.map(c => c.p.moyen - c.p.bon).sort((a, b) => a - b)[l.length >> 1], r = choix / nego;
-  const compare = r >= 1.5 ? `${(Math.floor(r * 10) / 10).toLocaleString('fr-FR')} fois ce que rapporte` : r >= 0.9 ? 'autant que' : 'un peu moins que';
-  $('#saviez').innerHTML = `<i class="ti ti-bulb" aria-hidden="true"></i> <b>Le saviez-vous ?</b> Avec 10 000 €, bien choisir son modèle fait économiser environ ${eur(choix)} en 3 ans (carburant et revente, entre le modèle le moins coûteux à l'usage et le modèle médian des ${tot.length} proposés) : ${compare} une bonne négociation (environ ${eur(nego)}). <a href="etude.html">Voir notre étude →</a>`;
+  const compare = r >= 1.5 ? `${(Math.floor(r * 10) / 10).toLocaleString('fr-FR')} fois ce que rapporte une` : r >= 0.9 ? "autant qu'une" : "presque autant qu'une";
+  $('#saviez').innerHTML = `<i class="ti ti-bulb" aria-hidden="true"></i> <b>Le saviez-vous ?</b> Avec 10 000 €, bien choisir son modèle fait économiser environ ${eur(choix)} en 3 ans (carburant et revente, entre le modèle le moins coûteux à l'usage et le modèle médian des ${tot.length} proposés) : ${compare} bonne négociation (environ ${eur(nego)}). <a href="etude.html">Voir notre étude →</a>`;
   $('#saviez').hidden = false;
 }
 saviezVous();
