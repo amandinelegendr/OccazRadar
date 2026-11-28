@@ -43,13 +43,17 @@ Aucune dépendance ni clé d'API n'est nécessaire. Si une future source en dema
 
 *Settings → Pages* : source « Deploy from a branch », branche `main`, dossier `/docs`.
 
-## Étude du marché de l'occasion (`docs/etude.html`)
+## Étude du marché de l'occasion (`docs/etude.html`) et outils (`docs/index.html`, `docs/verifier.html`)
 
 | Fichier | Contenu |
 | --- | --- |
-| `scripts/etude_leboncoin.ps1` | Calcule les chiffres de l'étude (PowerShell + C#) et écrit `docs/data/etude.json` |
-| `docs/data/etude.json` | Chiffres agrégés seulement (aucune annonce individuelle) |
-| `docs/etude.html` | Page de l'étude, qui lit `etude.json` et les données SDES / INSEE ci-dessus |
+| `scripts/minimiser_annonces.ps1` | Retire les données personnelles des annonces collectées (nom du vendeur, ville, coordonnées, identifiant, titre, photos) et écrit `recherches/annonces-minimisees.csv` (privé) |
+| `scripts/construire_modele_prix.ps1` | Calcule le modèle de prix (cote par modèle, année, kilométrage) et écrit `docs/modele-prix.js` (coefficients seulement) |
+| `scripts/etude_leboncoin.ps1` | Calcule les chiffres de l'étude (PowerShell + C#) et écrit `docs/data/etude.json` (chiffres agrégés seulement) |
+| `scripts/ecrire_photos.ps1` | Écrit `docs/photos.js` : photos Wikimedia Commons par modèle et année, avec auteur et licence |
+| `DONNEES-PERSONNELLES.md` | Fiche RGPD, droit des bases de données, AI Act, Data Act |
 
-- **Annonces leboncoin** : [rubrique Voitures](https://www.leboncoin.fr/c/voitures), collectées du 23/10/2026 au 05/11/2026 (489 454 annonces après nettoyage). Ce ne sont pas des données ouvertes : les annonces brutes restent hors du dépôt (dossier `recherches/`, exclu par `.gitignore`) et seuls des chiffres agrégés sont publiés.
-- Le script lit `recherches/outil-affaire/donnees-utiles.csv` (une ligne par annonce : id, prix, marque, modèle, année, km, carburant, boîte, puissance, vendeur) : `powershell -File scripts/etude_leboncoin.ps1`.
+Ordre de calcul : `minimiser_annonces.ps1`, puis `construire_modele_prix.ps1`, puis `etude_leboncoin.ps1` (`powershell -File scripts/<nom>.ps1`).
+
+- **Annonces leboncoin** : [rubrique Voitures](https://www.leboncoin.fr/c/voitures), collectées du 23/10/2026 au 05/11/2026 (489 753 annonces après nettoyage). Ce ne sont pas des données ouvertes : les annonces restent hors du dépôt (dossier `recherches/`, exclu par `.gitignore`), sous forme minimisée, et seuls des chiffres agrégés sont publiés. Voir `DONNEES-PERSONNELLES.md`.
+- **Photos** : [Wikimedia Commons](https://commons.wikimedia.org), relevées le 05-06/11/2026 (crédits le 28/11/2026), licences libres indiquées sous chaque photo.

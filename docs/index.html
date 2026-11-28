@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trouver ma voiture d'occasion</title>
 <meta name="description" content="Trouver sa voiture d'occasion au bon prix : 3 questions pour connaître les modèles adaptés à votre budget et à votre usage, d'après des centaines de milliers d'annonces leboncoin.">
-<link rel="stylesheet" href="style.css?v=202611271529">
+<link rel="stylesheet" href="style.css?v=202611280927">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -52,11 +52,10 @@
 
 </div>
 
-<script src="modele-prix.js?v=202611271529"></script>
-<script src="lbc-modeles.js?v=202611271529"></script>
-<script src="affaires.js?v=202611271529"></script>
-<script src="photos.js?v=202611271529"></script>
-<script src="commun.js?v=202611271529"></script>
+<script src="modele-prix.js?v=202611280927"></script>
+<script src="lbc-modeles.js?v=202611280927"></script>
+<script src="photos.js?v=202611280927"></script>
+<script src="commun.js?v=202611280927"></script>
 <script>
 $('#chapo').textContent = `Nous avons analysé ${NF.format(arrondi(M.n, 1000))} annonces de voitures d'occasion. Répondez à 3 questions : nous vous proposons les modèles les plus adaptés à votre budget et à votre usage.`;
 
@@ -197,12 +196,12 @@ const emojiType = g => { if (g.sansPermis) return '🛺'; const t = Object.entri
 // à défaut, l'icône du type plutôt qu'une photo d'une autre génération
 function photoDe(c) {
   let best = null, d0 = 1.5;
-  for (const [an, h, f] of window.PHOTOS?.[c.marque + '|' + c.modele] || []) { const d = Math.abs(an - c.y) + (an > c.y ? 0.1 : 0); if (d < d0) { d0 = d; best = {an, h, f}; } }
+  for (const [an, h, f, auteur, licence] of window.PHOTOS?.[c.marque + '|' + c.modele] || []) { const d = Math.abs(an - c.y) + (an > c.y ? 0.1 : 0); if (d < d0) { d0 = d; best = {an, h, f, auteur, licence}; } }
   return best;
 }
 const photo = (c, lien) => { const p = photoDe(c);
   if (!p) return `<div class="photo vide" aria-hidden="true">${emojiType(c.g)}</div>`;
-  const f = encodeURIComponent(p.f), leg = `${esc(c.marque + ' ' + c.modele)} ${p.an} · Wikimedia Commons`;
+  const f = encodeURIComponent(p.f), leg = `${esc(c.marque + ' ' + c.modele)} ${p.an} · photo ${esc(p.auteur || 'auteur inconnu')}, ${esc(p.licence || 'licence non précisée')} · Wikimedia Commons`;
   return `<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/${p.h}/${f}/500px-${f}" alt="${esc(c.marque + ' ' + c.modele + ' ' + p.an)}" draggable="false"><figcaption>${lien ? `<a href="https://commons.wikimedia.org/wiki/File:${f}" target="_blank" rel="noopener">${leg}</a>` : leg}</figcaption></figure>`; };
 const tags = c => `<div class="tags">${c.garde ? '<span>📉 garde bien sa valeur</span>' : ''}<span>🔎 ${NF.format(c.n)} annonces</span>${Q.usages.has('route') && c.g.pMed >= 100 ? '<span>🛣️ assez puissante</span>' : ''}${Q.usages.has('plaisir') && c.g.pMed >= 150 ? '<span>🏁 puissante</span>' : ''}</div>`;
 const entete = c => `<h3>${esc(c.marque)} ${esc(c.modele)}</h3>
@@ -287,33 +286,20 @@ document.addEventListener('keydown', e => {
   else if (e.key === 'ArrowLeft') { e.preventDefault(); decider(false); }
 });
 
-// Coups de cœur : la fiche complète, avec les meilleures annonces et les liens leboncoin
+// Coups de cœur : la fiche complète, avec les recherches leboncoin pré-remplies
 function afficherCoeurs() {
   $('#coeurs').innerHTML = COEURS.length ? `<h3 class="coeurs-titre">♥ Mes coups de cœur (${COEURS.length})</h3><div class="props">${COEURS.map((c, i) => `<article class="prop coeur"><span class="rang">♥ Coup de cœur</span>
     <button type="button" class="retirer" data-i="${i}" title="Retirer des coups de cœur">✕ Retirer</button>
     ${photo(c, true)}
     ${entete(c)}${tags(c)}
-    ${meilleuresAnnonces(c)}
     <div class="liens-lbc">
       <a class="lbc" target="_blank" rel="noopener" href="${esc(lienLeboncoin({marque: c.marque, modele: c.modele, annee: c.y, carb: c.carb, prixMax: c.p.bon}))}">🔍 Rechercher les bonnes affaires du moment <small>${esc(c.modele)} ${c.y}${c.carb ? ' ' + esc(c.carb.toLowerCase()) : ''}, moins de ${eur(c.p.bon)}</small></a>
       <a class="lbc secondaire" target="_blank" rel="noopener" href="${esc(lienLeboncoin({marque: c.marque, modele: c.modele, annee: c.y, carb: c.carb, prixMax: Q.budget || null}))}">Toutes les annonces${Q.budget ? ' dans mon budget' : ''}</a>
     </div>
     <button type="button" class="verifier" data-i="${i}">Vérifier un prix et tout savoir sur ce modèle →</button></article>`).join('')}</div>`
-    : `<p class="note coeurs-vide">Glissez à droite les modèles qui vous plaisent : ils s'ajoutent ici avec les meilleures annonces et les liens leboncoin.</p>`;
+    : `<p class="note coeurs-vide">Glissez à droite les modèles qui vous plaisent : ils s'ajoutent ici avec les recherches leboncoin pré-remplies.</p>`;
   $('#coeurs').querySelectorAll('.verifier').forEach(b => b.onclick = () => verifierModele(COEURS[+b.dataset.i]));
   $('#coeurs').querySelectorAll('.retirer').forEach(b => b.onclick = () => { COEURS.splice(+b.dataset.i, 1); sauverCoeurs(); afficherCoeurs(); });
-}
-
-// Meilleures annonces relevées pour ce modèle, cette année (et ce carburant) : les 3 plus sous la cote, dans le budget
-function meilleuresAnnonces(c) {
-  const A = window.AFFAIRES?.modeles?.[c.marque + '|' + c.modele]?.[c.y]; if (!A) return '';
-  let l = c.carb ? (A[c.carb] || []).map(x => [...x, c.carb]) : Object.entries(A).flatMap(([cb, xs]) => xs.map(x => [...x, cb]));
-  if (Q.budget) l = l.filter(x => x[1] <= Q.budget);
-  l = l.sort((a, b) => a[3] - b[3]).slice(0, 3);
-  if (!l.length) return '';
-  return `<div class="meilleures"><div class="m-titre">🏷️ Les meilleures annonces relevées</div>${l.map(([id, px, km, ec, cb]) =>
-    `<a target="_blank" rel="noopener" href="https://www.leboncoin.fr/ad/voitures/${id}"><b>${eur(px)}</b><span>${NF.format(km)} km${c.carb ? '' : ' · ' + esc(cb.toLowerCase())}</span><em>${ec}&nbsp;%</em><span class="fl">↗</span></a>`).join('')}
-    <div class="m-note">Annonces vérifiées en ligne le ${esc(window.AFFAIRES.verifie || window.AFFAIRES.releve)}.</div></div>`;
 }
 
 // Ouvre la page « Vérifier le prix » pré-remplie avec le modèle proposé

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Étude du marché de l'occasion</title>
 <meta name="description" content="Étude du marché de la voiture d'occasion à partir de 489 454 annonces leboncoin et des immatriculations du SDES : ce qui fait le prix, et comment reconnaître une bonne affaire.">
-<link rel="stylesheet" href="style.css?v=202611271529">
+<link rel="stylesheet" href="style.css?v=202611280927">
 <style>
 .etude { max-width: 780px; margin: 0 auto; }
 .etude h2 { text-align: left; margin-top: 48px; scroll-margin-top: 72px; }
@@ -174,7 +174,7 @@ function rediger(E, L, S, I) {
     [`<a href="https://api.insee.fr/melodi" target="_blank" rel="noopener">INSEE, API Melodi</a> (population, Filosofi, recensement)`, `Secondaire, donnée ouverte`, `Annuel`, `Région · code région INSEE`, `16/10/2026 (millésime ${esc(I.millesimes.population)})`],
   ];
   $('#sources').innerHTML = src.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('');
-  $('#nettoyage').innerHTML = `Pour chaque annonce, nous gardons dix champs : identifiant, prix, marque, modèle, année, kilométrage, carburant, boîte, puissance et type de vendeur. Les prix symboliques (moins de 300 €) et les valeurs impossibles sont écartés, les doublons supprimés.
+  $('#nettoyage').innerHTML = `Pour chaque annonce, nous gardons les seuls champs utiles : prix, marque, modèle, année, kilométrage, carburant, boîte, puissance, type de carrosserie, type de vendeur et département. Le nom du vendeur, la ville, les coordonnées, l'adresse de l'annonce et ses photos sont supprimés (minimisation RGPD, voir <a href="https://github.com/amandinelegendr/Projet/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">la fiche données personnelles</a>). Les prix symboliques (moins de 300 €) et les valeurs impossibles sont écartés, les doublons supprimés.
     <span class="limite">Limite : la collecte a parcouru les annonces par prix croissant et n'est pas complète au-delà de 15 000 € (${pc(1 - L.prix.sous15k)} seulement des annonces collectées dépassent ce prix) : les voitures récentes et chères sont sous-représentées.</span>`;
 
   // 4. Résultats
@@ -259,8 +259,9 @@ function rediger(E, L, S, I) {
   // 8. Le dépôt
   $('#depot').innerHTML = [
     `Dépôt public : <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener">github.com/amandinelegendr/Projet</a>. Les calculs de cette page : <code>scripts/etude_leboncoin.ps1</code>, qui produit <code>docs/data/etude.json</code> (chiffres agrégés seulement). Calculé le ${esc(E.calcule)}.`,
+    `Annonces : <code>scripts/minimiser_annonces.ps1</code> retire les données personnelles des annonces collectées, puis <code>scripts/construire_modele_prix.ps1</code> calcule le modèle de prix des outils (<code>docs/modele-prix.js</code>). Les annonces elles-mêmes ne sont pas dans le dépôt ; cadre juridique (RGPD, droit des bases de données, AI Act) : <a href="https://github.com/amandinelegendr/Projet/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">DONNEES-PERSONNELLES.md</a>.`,
     `Données ouvertes : <code>scripts/extraction_immatriculations.py</code> (SDES) et <code>scripts/extraction_insee.py</code> (INSEE), avec la source et la date de chaque fichier dans <code>README.md</code>.`,
-    `Code repris : contours des régions et départements de <a href="https://github.com/gregoiredavid/france-geojson" target="_blank" rel="noopener">france-geojson</a> (données IGN/INSEE). Le code du site et des calculs a été écrit avec un agent d'IA (Claude Code) ; chaque chiffre de cette page est recalculé par le script ci-dessus à partir des données, et a été vérifié par le groupe<span class="a-valider">à faire</span>.`,
+    `Code repris : contours des régions et départements de <a href="https://github.com/gregoiredavid/france-geojson" target="_blank" rel="noopener">france-geojson</a> (données IGN/INSEE). Photos des modèles : Wikimedia Commons, auteur et licence indiqués sous chaque photo. Le code du site et des calculs a été écrit avec un agent d'IA (Claude Code) ; chaque chiffre de cette page est recalculé par le script ci-dessus à partir des données, et a été vérifié par le groupe<span class="a-valider">à faire</span>.`,
   ].map(t => `<li>${t}</li>`).join('');
 }
 
