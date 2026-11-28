@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vérifier le prix d'une annonce</title>
 <meta name="description" content="Le prix de cette voiture d'occasion est-il bon ? Comparez-le en quelques secondes à des centaines de milliers d'annonces leboncoin : prix moyen, bonne affaire, trop cher.">
-<link rel="stylesheet" href="style.css?v=202611281028">
+<link rel="stylesheet" href="style.css?v=202611281029">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -56,11 +56,11 @@
 </div>
 <div id="bulle"></div>
 
-<script src="modele-prix.js?v=202611281028"></script>
-<script src="lbc-modeles.js?v=202611281028"></script>
+<script src="modele-prix.js?v=202611281029"></script>
+<script src="lbc-modeles.js?v=202611281029"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/rappels.js"></script>
-<script src="commun.js?v=202611281028"></script>
+<script src="commun.js?v=202611281029"></script>
 <script>
 $('#chapo').textContent = `Renseignez ce que vous savez de la voiture : nous comparons son prix à ${NF.format(arrondi(M.n, 1000))} annonces de voitures d'occasion. Plus vous précisez, plus la réponse est juste.`;
 
@@ -280,7 +280,8 @@ function savoir(g, niveau, nom, kmS) {
   const R = window.RAPPELS;
   if (R) {
     const tous = (R.par_modele[$('#marque').value + '|' + $('#modele').value] || []).map(i => R.rappels[i]);
-    const concernes = tous.filter(r => !r.fabrication || (Y >= r.fabrication[0] && Y <= r.fabrication[1]));
+    // période de fabrication inconnue : on ne retient le rappel que pour une voiture de 10 ans au plus à la date du rappel
+    const concernes = tous.filter(r => r.fabrication ? Y >= r.fabrication[0] && Y <= r.fabrication[1] : Y >= +r.date.slice(0, 4) - 10);
     const fiche = r => `<li><a href="${esc(r.lien)}" target="_blank" rel="noopener">${esc(r.risque ? r.risque.charAt(0).toUpperCase() + r.risque.slice(1) : 'Rappel')}</a> : ${esc(r.motif.length > 140 ? r.motif.slice(0, 137) + '…' : r.motif)} <small>(${r.fabrication ? 'fabrication ' + r.fabrication.join('-') : 'période non précisée'}, publié le ${r.date.split('-').reverse().join('/')})</small></li>`;
     cartes.push({
       visuel: `<svg viewBox="0 0 300 110"><text x="150" y="70" text-anchor="middle" font-size="56">${concernes.length ? '🛠' : '✓'}</text><text x="150" y="102" text-anchor="middle" font-size="13" fill="var(--muted)">${concernes.length} rappel${concernes.length > 1 ? 's' : ''} pour une ${Y}</text></svg>`,
