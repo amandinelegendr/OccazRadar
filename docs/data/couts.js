@@ -5,15 +5,15 @@ window.COUTS = {
   "carburants": "DGCCRF, prix des carburants en France, flux instantané v2 (moyenne des stations)"
  },
  "licence": "Licence Ouverte 2.0",
- "mise_a_jour": "2026-11-28",
+ "mise_a_jour": "2026-11-29",
  "versions_ademe": 3604,
  "prix": {
-  "gazole": 2.063,
-  "e10": 1.922,
+  "gazole": 2.062,
+  "e10": 1.923,
   "sp95": 2.001,
-  "sp98": 2.033
+  "sp98": 2.034
  },
- "prix_releve": "2026-11-28",
+ "prix_releve": "2026-11-29",
  "stations": 9830,
  "pompe": {
   "Essence": "e10",
