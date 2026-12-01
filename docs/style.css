@@ -331,7 +331,7 @@ a.lbc:hover { filter: brightness(1.06); }
 .barres-km .col i { width: 100%; background: var(--action); border-radius: 6px 6px 0 0; opacity: .85; }
 .barres-km .col span { font-size: 10.5px; color: var(--muted); white-space: nowrap; }
 @media (max-width: 560px) { .barres-km .col span { font-size: 9px; writing-mode: vertical-rl; transform: rotate(180deg); } }
-.questions-vendeur { margin: 0; padding-left: 0; list-style: none; counter-reset: q; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 10px; }
+.questions-vendeur { margin: 0; padding-left: 0; list-style: none; counter-reset: q; display: flex; flex-direction: column; gap: 8px; }
 .questions-vendeur li { counter-increment: q; position: relative; background: var(--soft); border-radius: 16px; padding: 12px 14px 12px 48px; font-weight: 700; }
 .questions-vendeur li::before { content: counter(q); position: absolute; left: 12px; top: 11px; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--action); color: var(--sur-action); font-family: var(--titres); font-size: 14px; }
 .questions-vendeur small { display: block; font-weight: 400; color: var(--muted); font-size: 13.5px; }
