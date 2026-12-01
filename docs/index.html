@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202612012026">
+<link rel="stylesheet" href="style.css?v=202612012035">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -98,13 +98,13 @@
     <a href="mentions-legales.html"><span class="emo" aria-hidden="true">⚖️</span> Mentions légales</a>
     <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
   </nav>
-</div></div></footer><script src="modele-prix.js?v=202612012026"></script>
-<script src="lbc-modeles.js?v=202612012026"></script>
-<script src="photos.js?v=202612012026"></script>
-<script src="generations.js?v=202612012026"></script>
+</div></div></footer><script src="modele-prix.js?v=202612012035"></script>
+<script src="lbc-modeles.js?v=202612012035"></script>
+<script src="photos.js?v=202612012035"></script>
+<script src="generations.js?v=202612012035"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/couts.js"></script>
-<script src="commun.js?v=202612012026"></script>
+<script src="commun.js?v=202612012035"></script>
 <script>
 $('#chapo').innerHTML = `Les annonces ne montrent que le prix d'achat. Nous calculons aussi <b>ce que chaque modèle vous coûtera chaque mois</b>, carburant et revente compris, à partir de ${NF.format(arrondi(M.n, 1000))} annonces et des données publiques.`;
 
@@ -265,11 +265,16 @@ function photoDe(c) {
     const d = Math.abs(an - c.y) + (an > c.y ? 0.1 : 0); if (d < d0) { d0 = d; best = {an, h, f, auteur, licence, gen}; }
   }
   if (!best && ge && ge[4]) best = {an: +(ge[4].match(/(?:19|20)\d\d/) || [ge[0]])[0], h: ge[3], f: ge[4], auteur: ge[5], licence: ge[6], gen};
+  // dernier recours : le même modèle, à l'année la plus proche disponible (signalé dans la légende)
+  if (!best) for (const [an, h, f, auteur, licence] of window.PHOTOS?.[c.marque + '|' + c.modele] || []) {
+    if (!memeModele(f, c.modele)) continue;
+    if (!best || Math.abs(an - c.y) < Math.abs(best.an - c.y)) best = {an, h, f, auteur, licence, proche: true};
+  }
   return best;
 }
 const photo = (c, lien) => { const p = photoDe(c);
   if (!p) return `<div class="photo vide" aria-hidden="true">${emojiType(c.g)}</div>`;
-  const quoi = p.an === c.y ? `${esc(c.marque + ' ' + c.modele)} ${p.an}` : p.gen ? `${esc(p.gen.nom)} (${p.gen.debut}-${p.gen.fin}), photo de ${p.an}` : `${esc(c.marque + ' ' + c.modele)}, photo de ${p.an}`;
+  const quoi = p.an === c.y ? `${esc(c.marque + ' ' + c.modele)} ${p.an}` : p.proche ? `${esc(c.marque + ' ' + c.modele)}, photo de ${p.an} (année la plus proche disponible)` : p.gen ? `${esc(p.gen.nom)} (${p.gen.debut}-${p.gen.fin}), photo de ${p.an}` : `${esc(c.marque + ' ' + c.modele)}, photo de ${p.an}`;
   const f = encodeURIComponent(p.f), leg = `${quoi} · ${esc(p.auteur || 'auteur inconnu')}, ${esc(p.licence || 'licence non précisée')} · Wikimedia Commons`;
   return `<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/${p.h}/${f}/500px-${f}" alt="${esc(c.marque + ' ' + c.modele + ' ' + p.an)}" draggable="false"><figcaption>${lien ? `<a href="https://commons.wikimedia.org/wiki/File:${f}" target="_blank" rel="noopener">${leg}</a>` : leg}</figcaption></figure>`; };
 const tags = c => `<div class="tags">${c.garde ? '<span><span class="emo" aria-hidden="true">📉</span> garde bien sa valeur</span>' : ''}<span><span class="emo" aria-hidden="true">🔎</span> ${NF.format(c.n)} annonces</span>${Q.usages.has('route') && c.g.pMed >= 100 ? '<span><span class="emo" aria-hidden="true">🛣️</span> assez puissante</span>' : ''}${Q.usages.has('plaisir') && c.g.pMed >= 150 ? '<span><span class="emo" aria-hidden="true">🏁</span> puissante</span>' : ''}</div>`;
