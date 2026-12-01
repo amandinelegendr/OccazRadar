@@ -376,3 +376,4 @@ a.lbc:hover { filter: brightness(1.06); }
 .props.grille-coeurs > .prop { display: grid; grid-row: span 9; grid-template-rows: subgrid; row-gap: 8px; align-items: start; }
 .props.grille-coeurs > .prop > .cout { align-self: stretch; }
 .prop.moins-chere .rang { background: var(--bas); color: #fff; }
+.glossaire > div { min-width: 0; }
