@@ -245,14 +245,14 @@ a.lbc:hover { filter: brightness(1.06); }
 .pied .marque-nom { color: var(--pied-texte); }
 .pied p { margin: 8px 0 0; font-size: 14px; line-height: 1.55; }
 .pied > div > nav { display: flex; flex-direction: column; gap: 6px; font-size: 15px; }
-.pied a { color: var(--pied-texte); }
-.pied a:hover { color: var(--action-texte); }
+.pied a { color: var(--pied-texte); text-decoration: none; }
+.pied a:hover { color: var(--action); }
 .pied .petit { font-size: 12.5px; color: var(--pied-doux); }
 .ruban { background: var(--ruban); }
 .ruban > div { max-width: var(--largeur); margin: 0 auto; padding: 12px var(--marge); display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between; font-size: 13.5px; color: var(--pied-doux); }
 .pied .ruban nav { display: flex; flex-direction: row; flex-wrap: wrap; gap: 6px 18px; font-size: 13.5px; }
 .ruban a { color: #e8e1d2; text-decoration: none; }
-.ruban a:hover { color: var(--action-texte); text-decoration: underline; }
+.ruban a:hover { color: var(--action); }
 @media (max-width: 720px) { .ruban > div { justify-content: center; text-align: center; } .pied .ruban nav { justify-content: center; } }
 
 /* ---------- pages de texte (aide, sources, confidentialité, mentions légales) ---------- */
