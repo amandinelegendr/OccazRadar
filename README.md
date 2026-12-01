@@ -13,6 +13,7 @@ Site : https://amandinelegendr.github.io/Projet/ (GitHub Pages, branche `main`, 
 | `docs/etude.html` | **L'étude** (rendu, hors navigation) : marché, données, question, résultats, test statistique, recommandation, limites, étude à payer |
 | `docs/index.html` | Trouver ma voiture : 3 questions, propositions, coût d'usage des coups de cœur |
 | `docs/verifier.html` | Vérifier le prix d'une annonce : cote, verdict, rappels constructeur |
+| `docs/chiffres.html` | Ce que disent les chiffres : résultats, conseils et limites de l'étude, sans ce qui ne sert qu'au rendu |
 | `docs/conseils.html` | Les bons réflexes avant d'acheter : carnet, factures, distribution, questions à poser |
 | `docs/aide.html`, `sources.html`, `confidentialite.html`, `mentions-legales.html` | Aide, sources et dates, confidentialité, mentions légales |
 
