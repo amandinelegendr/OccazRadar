@@ -4,11 +4,13 @@ Aider une personne qui achète sa première voiture d'occasion à choisir le bon
 
 Site : https://amandinelegendr.github.io/Projet/ (GitHub Pages, branche `main`, dossier `docs/`).
 
+**Étude (rendu du module)** : https://amandinelegendr.github.io/Projet/etude.html. Elle est publiée par GitHub Pages mais n'apparaît pas dans la navigation du site, réservée à ce qui sert aux acheteurs.
+
 ## Pages
 
 | Page | Rôle |
 | --- | --- |
-| `docs/etude.html` | **L'étude** (livrable) : marché, données, question, résultats, recommandation, limites, étude à payer |
+| `docs/etude.html` | **L'étude** (rendu, hors navigation) : marché, données, question, résultats, test statistique, recommandation, limites, étude à payer |
 | `docs/index.html` | Trouver ma voiture : 3 questions, propositions, coût d'usage des coups de cœur |
 | `docs/verifier.html` | Vérifier le prix d'une annonce : cote, verdict, rappels constructeur |
 | `docs/conseils.html` | Les bons réflexes avant d'acheter : carnet, factures, distribution, questions à poser |
