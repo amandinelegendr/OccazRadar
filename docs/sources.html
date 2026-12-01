@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202612011914">
+<link rel="stylesheet" href="style.css?v=202612012000">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -26,7 +26,7 @@
   <tbody id="liste-sources"></tbody>
 </table></div>
 <p class="note">Le code qui récupère et calcule ces données est public : <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener">dépôt du projet</a> (dossier <code>scripts</code>), avec la méthode dans le <a href="https://github.com/amandinelegendr/Projet#readme" target="_blank" rel="noopener">README</a>.</p>
-<script src="modele-prix.js?v=202612011914"></script>
+<script src="modele-prix.js?v=202612012000"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/rappels.js"></script>
 <script src="data/couts.js"></script>
@@ -40,7 +40,7 @@ const lignes = [
   ['Consommation des voitures neuves', '<a href="https://data.ademe.fr/datasets/ademe-car-labelling" target="_blank" rel="noopener">ADEME</a>, Car Labelling', 'Licence Ouverte 2.0', C ? 'Chaque jour (' + nb(C.versions_ademe) + ' versions)' : 'Chaque jour', 'Coût d\'usage'],
   ['Prix des carburants', '<a href="https://www.prix-carburants.gouv.fr" target="_blank" rel="noopener">prix-carburants.gouv.fr</a> (DGCCRF)', 'Licence Ouverte 2.0', C ? 'Chaque jour (' + nb(C.stations) + ' stations, le ' + jour(C.prix_releve) + ')' : 'Chaque jour', 'Coût d\'usage'],
   ['Immatriculations de voitures', '<a href="https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=dataset&datasetId=682c30aad455a8571c7d00fe" target="_blank" rel="noopener">SDES</a> (ministère de la Transition écologique)', 'Licence Ouverte 2.0', 'Chaque semaine', 'Taille du marché, étude'],
-  ['Population, revenus, ménages motorisés', '<a href="https://api.insee.fr/melodi" target="_blank" rel="noopener">Insee</a>, API Melodi', 'Licence Ouverte 2.0', 'Chaque semaine', 'Étude'],
+  ['Population, revenus, ménages motorisés', '<a href="https://catalogue-donnees.insee.fr/fr/catalogue/recherche" target="_blank" rel="noopener">Insee</a>, API Melodi', 'Licence Ouverte 2.0', 'Chaque semaine', 'Étude'],
   ['Générations des modèles', '<a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> et Wikipédia', 'CC0 (Wikidata)', 'Relevées le 28/11/2026', 'Choix de la photo'],
   ['Photos des modèles', '<a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>', 'Licences libres (auteur et licence sous chaque photo)', 'Relevées les 05-06/11/2026', 'Photos des cartes'],
 ];

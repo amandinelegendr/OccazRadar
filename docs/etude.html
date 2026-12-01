@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202612011914">
+<link rel="stylesheet" href="style.css?v=202612012000">
 <style>
 .etude { max-width: 1000px; margin: 0 auto; }
 .etude h2 { text-align: left; margin-top: 48px; scroll-margin-top: 72px; }
@@ -209,7 +209,7 @@ function rediger(E, L, S, I) {
   const src = [
     [`<a href="https://www.leboncoin.fr/c/voitures" target="_blank" rel="noopener">leboncoin, rubrique Voitures</a>`, `Secondaire (annonces publiées par des tiers), collectée par nous`, `Quotidien (stock du jour : pas d'historique avant la collecte)`, `L'annonce · identifiant de l'annonce`, `${E.collecte} · ${nb(L.n)} annonces`],
     [`<a href="${esc(E.sdes.jeu)}" target="_blank" rel="noopener">SDES, immatriculations de véhicules routiers</a>`, `Secondaire, donnée ouverte (État)`, `Annuel`, `Commune × carburant × neuf/occasion · code commune INSEE, agrégé par région`, `16/10/2026 (millésime ${esc(E.sdes.millesime)})`],
-    [`<a href="https://api.insee.fr/melodi" target="_blank" rel="noopener">INSEE, API Melodi</a> (population, Filosofi, recensement)`, `Secondaire, donnée ouverte`, `Annuel`, `Région · code région INSEE`, `16/10/2026 (millésime ${esc(I.millesimes.population)})`],
+    [`<a href="https://catalogue-donnees.insee.fr/fr/catalogue/recherche" target="_blank" rel="noopener">INSEE, API Melodi</a> (population, Filosofi, recensement)`, `Secondaire, donnée ouverte`, `Annuel`, `Région · code région INSEE`, `16/10/2026 (millésime ${esc(I.millesimes.population)})`],
   ];
   $('#sources').innerHTML = src.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('');
   $('#nettoyage').innerHTML = `Pour chaque annonce, nous gardons les seuls champs utiles : prix, marque, modèle, année, kilométrage, carburant, boîte, puissance, type de carrosserie, type de vendeur et département. Le nom du vendeur, la ville, les coordonnées, l'adresse de l'annonce et ses photos sont supprimés (minimisation RGPD, voir <a href="https://github.com/amandinelegendr/Projet/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">la fiche données personnelles</a>). Les prix symboliques (moins de 300 €) et les valeurs impossibles sont écartés, les doublons supprimés.

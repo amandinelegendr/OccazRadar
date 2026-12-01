@@ -4,7 +4,7 @@ Fiche de traitement au sens du RGPD (article 30, tenu à titre volontaire) pour 
 
 | | |
 | --- | --- |
-| **Responsable** | Le groupe du projet Smart Data Marketing (M2 MAE, IAE Clermont Auvergne). Contact : *à compléter par le groupe* |
+| **Responsable** | Le groupe du projet Smart Data Marketing (M2 MAE, IAE Clermont Auvergne). Axel Gruet, Flavien Gaget, Jules Sharma, Amandine Legendre. Contact : amandine.legendre@etu.uca.fr |
 | **Finalité** | Étude statistique du marché de la voiture d'occasion (prix, âge, kilométrage, type de vendeur), dans le cadre d'un projet universitaire non commercial |
 | **Base légale** | Intérêt légitime (article 6.1.f) pour une finalité statistique (article 89), sans décision prise à l'égard des personnes |
 | **Personnes concernées** | Vendeurs particuliers et professionnels ayant publié une annonce de voiture sur leboncoin entre le 23/10/2026 et le 05/11/2026 |
