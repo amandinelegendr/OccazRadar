@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202612012100">
+<link rel="stylesheet" href="style.css?v=202612012129">
 <style>
 .etude { max-width: 1000px; margin: 0 auto; }
 .etude h2 { text-align: left; margin-top: 48px; scroll-margin-top: 72px; }
@@ -123,7 +123,7 @@ table.sources th { font-size: 12.5px; color: var(--muted); font-weight: 600; }
   <div>
     <div class="marque"><img class="marque-icone" src="logo.svg?v=indigo" alt="" width="38" height="38"><span class="marque-nom">Occaz’Radar</span></div>
     <p>Repère les bonnes affaires : la cote juste d'une voiture d'occasion, calculée sur des centaines de milliers d'annonces et mise à jour chaque jour avec des données publiques.</p>
-    <p class="petit">Projet Smart Data Marketing · M2 MAE, IAE Clermont Auvergne. Données : annonces leboncoin (agrégées), Insee, SDES, ADEME, RappelConso. <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener">Code et sources</a> · <a href="https://github.com/amandinelegendr/Projet/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">Données personnelles</a></p>
+    <p class="petit">Projet Smart Data Marketing · M2 MAE, IAE Clermont Auvergne. Données : annonces leboncoin (agrégées), Insee, SDES, ADEME, RappelConso. <a href="https://github.com/amandinelegendr/OccazRadar" target="_blank" rel="noopener">Code et sources</a> · <a href="https://github.com/amandinelegendr/OccazRadar/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">Données personnelles</a></p>
   </div>
   <nav aria-label="Pages du site (pied de page)">
     <a href="index.html"><span class="emo" aria-hidden="true">🚗</span> Trouver<span class="long"> ma voiture</span></a>
@@ -139,7 +139,7 @@ table.sources th { font-size: 12.5px; color: var(--muted); font-weight: 600; }
     <a href="sources.html"><span class="emo" aria-hidden="true">📚</span> Sources</a>
     <a href="confidentialite.html"><span class="emo" aria-hidden="true">🔒</span> Confidentialité</a>
     <a href="mentions-legales.html"><span class="emo" aria-hidden="true">⚖️</span> Mentions légales</a>
-    <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
+    <a href="https://github.com/amandinelegendr/OccazRadar" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
   </nav>
 </div></div></footer><script>
 const $ = s => document.querySelector(s);
@@ -182,7 +182,7 @@ function rediger(E, L, S, I) {
     [`<a href="https://catalogue-donnees.insee.fr/fr/catalogue/recherche" target="_blank" rel="noopener">INSEE, API Melodi</a> (population, Filosofi, recensement)`, `Secondaire, donnée ouverte`, `Annuel`, `Région · code région INSEE`, `16/10/2026 (millésime ${esc(I.millesimes.population)})`],
   ];
   ($('#sources') || {}).innerHTML = src.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('');
-  ($('#nettoyage') || {}).innerHTML = `Pour chaque annonce, nous gardons les seuls champs utiles : prix, marque, modèle, année, kilométrage, carburant, boîte, puissance, type de carrosserie, type de vendeur et département. Le nom du vendeur, la ville, les coordonnées, l'adresse de l'annonce et ses photos sont supprimés (minimisation RGPD, voir <a href="https://github.com/amandinelegendr/Projet/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">la fiche données personnelles</a>). Les prix symboliques (moins de 300 €) et les valeurs impossibles sont écartés, les doublons supprimés.
+  ($('#nettoyage') || {}).innerHTML = `Pour chaque annonce, nous gardons les seuls champs utiles : prix, marque, modèle, année, kilométrage, carburant, boîte, puissance, type de carrosserie, type de vendeur et département. Le nom du vendeur, la ville, les coordonnées, l'adresse de l'annonce et ses photos sont supprimés (minimisation RGPD, voir <a href="https://github.com/amandinelegendr/OccazRadar/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">la fiche données personnelles</a>). Les prix symboliques (moins de 300 €) et les valeurs impossibles sont écartés, les doublons supprimés.
     <span class="limite">Limite : la collecte a parcouru les annonces par prix croissant et n'est pas complète au-delà de 15 000 € (${pc(1 - L.prix.sous15k)} seulement des annonces collectées dépassent ce prix) : les voitures récentes et chères sont sous-représentées.</span>`;
 
   // 4. Résultats
@@ -265,8 +265,8 @@ function rediger(E, L, S, I) {
 
   // 8. Le dépôt
   ($('#depot') || {}).innerHTML = [
-    `Dépôt public : <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener">github.com/amandinelegendr/Projet</a>. Les calculs de cette page : <code>scripts/etude_leboncoin.ps1</code>, qui produit <code>docs/data/etude.json</code> (chiffres agrégés seulement). Calculé le ${esc(E.calcule)}.`,
-    `Annonces : <code>scripts/minimiser_annonces.ps1</code> retire les données personnelles des annonces collectées, puis <code>scripts/construire_modele_prix.ps1</code> calcule le modèle de prix des outils (<code>docs/modele-prix.js</code>). Les annonces elles-mêmes ne sont pas dans le dépôt ; cadre juridique (RGPD, droit des bases de données, AI Act) : <a href="https://github.com/amandinelegendr/Projet/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">DONNEES-PERSONNELLES.md</a>.`,
+    `Dépôt public : <a href="https://github.com/amandinelegendr/OccazRadar" target="_blank" rel="noopener">github.com/amandinelegendr/OccazRadar</a>. Les calculs de cette page : <code>scripts/etude_leboncoin.ps1</code>, qui produit <code>docs/data/etude.json</code> (chiffres agrégés seulement). Calculé le ${esc(E.calcule)}.`,
+    `Annonces : <code>scripts/minimiser_annonces.ps1</code> retire les données personnelles des annonces collectées, puis <code>scripts/construire_modele_prix.ps1</code> calcule le modèle de prix des outils (<code>docs/modele-prix.js</code>). Les annonces elles-mêmes ne sont pas dans le dépôt ; cadre juridique (RGPD, droit des bases de données, AI Act) : <a href="https://github.com/amandinelegendr/OccazRadar/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">DONNEES-PERSONNELLES.md</a>.`,
     `Données ouvertes : <code>scripts/extraction_immatriculations.py</code> (SDES) et <code>scripts/extraction_insee.py</code> (INSEE), avec la source et la date de chaque fichier dans <code>README.md</code>.`,
     `Code repris : contours des régions et départements de <a href="https://github.com/gregoiredavid/france-geojson" target="_blank" rel="noopener">france-geojson</a> (données IGN/INSEE). Photos des modèles : Wikimedia Commons, auteur et licence indiqués sous chaque photo. Le code du site et des calculs a été écrit avec un agent d'IA (Claude Code) ; chaque chiffre de cette page est recalculé par le script ci-dessus à partir des données, et a été vérifié par le groupe<span class="a-valider">à faire</span>.`,
   ].map(t => `<li>${t}</li>`).join('');

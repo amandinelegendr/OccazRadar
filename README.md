@@ -2,9 +2,9 @@
 
 Aider une personne qui achète sa première voiture d'occasion à choisir le bon modèle, à savoir si le prix d'une annonce est juste et à ne pas se faire avoir. Projet Smart Data Marketing, M2 MAE, IAE Clermont Auvergne : Axel Gruet, Flavien Gaget, Jules Sharma, Amandine Legendre (contact : amandine.legendre@etu.uca.fr).
 
-Site : https://amandinelegendr.github.io/Projet/ (GitHub Pages, branche `main`, dossier `docs/`).
+Site : https://amandinelegendr.github.io/OccazRadar/ (GitHub Pages, branche `main`, dossier `docs/`).
 
-**Étude (rendu du module)** : https://amandinelegendr.github.io/Projet/etude.html. Elle est publiée par GitHub Pages mais n'apparaît pas dans la navigation du site, réservée à ce qui sert aux acheteurs.
+**Étude (rendu du module)** : https://amandinelegendr.github.io/OccazRadar/etude.html. Elle est publiée par GitHub Pages mais n'apparaît pas dans la navigation du site, réservée à ce qui sert aux acheteurs.
 
 ## Pages
 
