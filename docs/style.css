@@ -357,3 +357,9 @@ a.lbc:hover { filter: brightness(1.06); }
 .pied { border-top-color: var(--action); }
 .pied a:hover, .ruban a:hover { color: var(--action); }.onglets a:not(.marque) .emo { font-size: 18px; vertical-align: -1px; }
 @media (max-width: 720px) { .onglets a:not(.marque) .emo { font-size: 15px; } }
+/* mentions légales : équipe et contact */
+.fiche-equipe { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 16px 22px; box-shadow: var(--ombre); max-width: 520px; }
+.fiche-equipe .titre-fiche { font-family: var(--titres); font-weight: 600; font-size: 15px; color: var(--accent); margin: 6px 0 4px; }
+.fiche-equipe ul { list-style: none; padding: 0; margin: 0 0 10px; }
+.fiche-equipe li { padding: 3px 0; font-weight: 700; }
+.fiche-equipe p { margin: 0; }
