@@ -372,3 +372,7 @@ a.lbc:hover { filter: brightness(1.06); }
 .comparatif tr.premier td { background: color-mix(in srgb, var(--bas) 12%, transparent); }
 .comparatif tr.premier td b { color: var(--bas); }
 .comparatif > small { display: block; margin-top: 8px; color: var(--muted); font-size: 12.5px; }
+/* coups de cœur : cartes alignées ligne à ligne (photo, titre, année, prix, bonne affaire, étiquettes, coût, liens, bouton) */
+.props.grille-coeurs > .prop { display: grid; grid-row: span 9; grid-template-rows: subgrid; row-gap: 8px; align-items: start; }
+.props.grille-coeurs > .prop > .cout { align-self: stretch; }
+.prop.moins-chere .rang { background: var(--bas); color: #fff; }

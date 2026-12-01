@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202612012049">
+<link rel="stylesheet" href="style.css?v=202612012058">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -100,13 +100,13 @@
     <a href="mentions-legales.html"><span class="emo" aria-hidden="true">⚖️</span> Mentions légales</a>
     <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
   </nav>
-</div></div></footer><script src="modele-prix.js?v=202612012049"></script>
-<script src="lbc-modeles.js?v=202612012049"></script>
-<script src="photos.js?v=202612012049"></script>
-<script src="generations.js?v=202612012049"></script>
+</div></div></footer><script src="modele-prix.js?v=202612012058"></script>
+<script src="lbc-modeles.js?v=202612012058"></script>
+<script src="photos.js?v=202612012058"></script>
+<script src="generations.js?v=202612012058"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/couts.js"></script>
-<script src="commun.js?v=202612012049"></script>
+<script src="commun.js?v=202612012058"></script>
 <script>
 $('#chapo').innerHTML = `Les annonces ne montrent que le prix d'achat. Nous calculons aussi <b>ce que chaque modèle vous coûtera chaque mois</b>, carburant et revente compris, à partir de ${NF.format(arrondi(M.n, 1000))} annonces et des données publiques.`;
 
@@ -445,10 +445,9 @@ function afficherCoeurs() {
     <thead><tr><th>Modèle</th><th>Prix moyen</th><th>Par mois</th><th>Sur 3 ans, en plus</th></tr></thead>
     <tbody>${comp.map(({c, u}, j) => `<tr${j ? '' : ' class="premier"'}><td>${esc(c.marque + ' ' + c.modele)} ${c.y}${c.carb ? ' <small>' + esc(c.carb.toLowerCase()) + '</small>' : ''}</td><td>${eur(c.p.moyen)}</td><td>${euroMois(u.total)}${u.estime ? ' *' : ''}</td><td>${j ? '+ ' + eur(Math.round((u.total - comp[0].u.total) * 36 / 50) * 50) : '<b>la moins chère</b>'}</td></tr>`).join('')}</tbody></table>
     <small>Carburant et perte de valeur pour ${NF.format(arrondi(M.kmParAn, 100))} km par an, hors assurance et entretien.${comp.some(x => x.u.estime) ? ' * Consommation estimée : modèle sorti du catalogue de l\'ADEME.' : ''}${comp.length < COEURS.length ? ` ${COEURS.length - comp.length} coup${COEURS.length - comp.length > 1 ? 's' : ''} de cœur sans coût chiffré (électrique ou cote incomplète) n'${COEURS.length - comp.length > 1 ? 'y figurent' : 'y figure'} pas.` : ''}</small></div>` : '';
-  $('#coeurs').innerHTML = COEURS.length ? `<p class="coeurs-titre"><span class="emo" aria-hidden="true">❤️</span> ${COEURS.length} coup${COEURS.length > 1 ? 's' : ''} de cœur</p>${tableau}<div class="props">${COEURS.map((c, i) => `<article class="prop coeur${i === moinsChere ? ' moins-chere' : ''}"><span class="rang"><span class="emo" aria-hidden="true">❤️</span> Coup de cœur</span>
+  $('#coeurs').innerHTML = COEURS.length ? `<p class="coeurs-titre"><span class="emo" aria-hidden="true">❤️</span> ${COEURS.length} coup${COEURS.length > 1 ? 's' : ''} de cœur</p>${tableau}<div class="props grille-coeurs">${COEURS.map((c, i) => `<article class="prop coeur${i === moinsChere ? ' moins-chere' : ''}"><span class="rang">${i === moinsChere ? '<span class="emo" aria-hidden="true">💡</span> La moins chère à l’usage' :'<span class="emo" aria-hidden="true">❤️</span> Coup de cœur'}</span>
     <button type="button" class="retirer" data-i="${i}" title="Retirer des coups de cœur"><span class="emo" aria-hidden="true">✖️</span> Retirer</button>
     ${photo(c, true)}
-    ${i === moinsChere ? '<div class="moins-chere-titre"><span class="emo" aria-hidden="true">💡</span> La moins chère à l\'usage de vos coups de cœur</div>' : ''}
     ${entete(c)}${tags(c)}
     ${blocCout(couts[i])}
     <div class="liens-lbc">
