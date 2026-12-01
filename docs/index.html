@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202612012046">
+<link rel="stylesheet" href="style.css?v=202612012047">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -100,13 +100,13 @@
     <a href="mentions-legales.html"><span class="emo" aria-hidden="true">⚖️</span> Mentions légales</a>
     <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
   </nav>
-</div></div></footer><script src="modele-prix.js?v=202612012046"></script>
-<script src="lbc-modeles.js?v=202612012046"></script>
-<script src="photos.js?v=202612012046"></script>
-<script src="generations.js?v=202612012046"></script>
+</div></div></footer><script src="modele-prix.js?v=202612012047"></script>
+<script src="lbc-modeles.js?v=202612012047"></script>
+<script src="photos.js?v=202612012047"></script>
+<script src="generations.js?v=202612012047"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/couts.js"></script>
-<script src="commun.js?v=202612012046"></script>
+<script src="commun.js?v=202612012047"></script>
 <script>
 $('#chapo').innerHTML = `Les annonces ne montrent que le prix d'achat. Nous calculons aussi <b>ce que chaque modèle vous coûtera chaque mois</b>, carburant et revente compris, à partir de ${NF.format(arrondi(M.n, 1000))} annonces et des données publiques.`;
 
@@ -184,12 +184,10 @@ function proposer() {
   if (B) for (const seuil of [0.7, 0.5, 0]) { liste = cands.filter(c => c.p.moyen >= seuil * B); if (liste.length >= 12) break; }
   const {med: medD, q1} = repereDepr();
   // Coût mensuel pour classer : perte de valeur + carburant ; si la consommation du modèle est inconnue (hors catalogue ADEME),
-  // carburant médian des propositions du même carburant (sert seulement au classement, jamais affiché)
+  // consommation médiane des modèles du même carburant au catalogue ADEME (sert seulement au classement, jamais affiché)
   for (const c of liste) c.u = coutUsage(c);
-  const carbMed = {};
-  for (const c of liste) if (c.u?.carbMois != null) (carbMed[c.u.carb] ||= []).push(c.u.carbMois);
-  for (const k in carbMed) { const v = carbMed[k].sort((a, b) => a - b); carbMed[k] = v[v.length >> 1]; }
-  for (const c of liste) c.tri = c.u?.perteMois != null ? c.u.perteMois + (c.u.carbMois ?? carbMed[c.u.carb] ?? 0) : null;
+  const carbMed = carburantMedian();
+  for (const c of liste) { const f = c.u?.carbMois ?? carbMed[c.u?.carb]; c.tri = c.u?.perteMois != null && f != null ? c.u.perteMois + f : null; }
   const tris = liste.map(c => c.tri).filter(t => t != null).sort((a, b) => a - b), medT = tris[tris.length >> 1], q1T = tris[Math.floor(tris.length / 4)];
   for (const c of liste) {
     let s = -(AREF - c.y) * 0.2;                                    // plus récente = mieux
@@ -416,7 +414,16 @@ function coutUsage(c) {
   const perteMois = dans3 != null ? Math.max(0, c.p.moyen - dans3) / 36 : null;
   return {carb, conso, pompe, prixL, carbMois, dans3, perteMois, total: carbMois != null && perteMois != null ? carbMois + perteMois : null};
 }
-const euroMois = v => NF.format(Math.round(v / 5) * 5) + ' €/mois';
+// Carburant par mois d'un modèle « médian » de chaque carburant (consommations ADEME de tous les modèles), mis en cache
+let carbMedCache = null;
+function carburantMedian() {
+  if (carbMedCache) return carbMedCache;
+  const C = window.COUTS, par = {}; carbMedCache = {}; if (!C) return carbMedCache;
+  for (const k in C.conso) for (const [carb, l] of Object.entries(C.conso[k])) (par[carb] ||= []).push(l);
+  for (const [carb, v] of Object.entries(par)) { const prixL = C.prix[C.pompe[carb]]; if (!prixL || v.length < 10) continue; v.sort((a, b) => a - b); carbMedCache[carb] = v[v.length >> 1] / 100 * M.kmParAn / 12 * prixL; }
+  return carbMedCache;
+}
+const euroMois = v =>NF.format(Math.round(v / 5) * 5) + ' €/mois';
 function blocCout(u) {
   if (!u) return '';
   const carbu = u.carbMois != null
