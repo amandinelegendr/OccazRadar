@@ -362,4 +362,13 @@ a.lbc:hover { filter: brightness(1.06); }
 .fiche-equipe .titre-fiche { font-family: var(--titres); font-weight: 600; font-size: 15px; color: var(--accent); margin: 6px 0 4px; }
 .fiche-equipe ul { list-style: none; padding: 0; margin: 0 0 10px; }
 .fiche-equipe li { padding: 3px 0; font-weight: 700; }
-.fiche-equipe p { margin: 0; }
+.fiche-equipe p { margin: 0; }/* comparatif des coups de cœur (étape 3) */
+.comparatif { max-width: 760px; margin: 0 auto 22px; background: var(--surface); border-radius: 20px; box-shadow: var(--ombre); padding: 14px 16px; overflow-x: auto; }
+.comparatif table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+.comparatif caption { text-align: left; font-family: var(--titres); font-weight: 700; color: var(--accent); padding-bottom: 8px; }
+.comparatif th { text-align: left; font-size: 12.5px; color: var(--muted); font-weight: 600; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+.comparatif td { padding: 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.comparatif td small { color: var(--muted); }
+.comparatif tr.premier td { background: color-mix(in srgb, var(--bas) 12%, transparent); }
+.comparatif tr.premier td b { color: var(--bas); }
+.comparatif > small { display: block; margin-top: 8px; color: var(--muted); font-size: 12.5px; }

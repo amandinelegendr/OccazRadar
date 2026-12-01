@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202612012040">
+<link rel="stylesheet" href="style.css?v=202612012046">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -100,13 +100,13 @@
     <a href="mentions-legales.html"><span class="emo" aria-hidden="true">⚖️</span> Mentions légales</a>
     <a href="https://github.com/amandinelegendr/Projet" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
   </nav>
-</div></div></footer><script src="modele-prix.js?v=202612012040"></script>
-<script src="lbc-modeles.js?v=202612012040"></script>
-<script src="photos.js?v=202612012040"></script>
-<script src="generations.js?v=202612012040"></script>
+</div></div></footer><script src="modele-prix.js?v=202612012046"></script>
+<script src="lbc-modeles.js?v=202612012046"></script>
+<script src="photos.js?v=202612012046"></script>
+<script src="generations.js?v=202612012046"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/couts.js"></script>
-<script src="commun.js?v=202612012040"></script>
+<script src="commun.js?v=202612012046"></script>
 <script>
 $('#chapo').innerHTML = `Les annonces ne montrent que le prix d'achat. Nous calculons aussi <b>ce que chaque modèle vous coûtera chaque mois</b>, carburant et revente compris, à partir de ${NF.format(arrondi(M.n, 1000))} annonces et des données publiques.`;
 
@@ -183,9 +183,19 @@ function proposer() {
   let liste = cands;
   if (B) for (const seuil of [0.7, 0.5, 0]) { liste = cands.filter(c => c.p.moyen >= seuil * B); if (liste.length >= 12) break; }
   const {med: medD, q1} = repereDepr();
+  // Coût mensuel pour classer : perte de valeur + carburant ; si la consommation du modèle est inconnue (hors catalogue ADEME),
+  // carburant médian des propositions du même carburant (sert seulement au classement, jamais affiché)
+  for (const c of liste) c.u = coutUsage(c);
+  const carbMed = {};
+  for (const c of liste) if (c.u?.carbMois != null) (carbMed[c.u.carb] ||= []).push(c.u.carbMois);
+  for (const k in carbMed) { const v = carbMed[k].sort((a, b) => a - b); carbMed[k] = v[v.length >> 1]; }
+  for (const c of liste) c.tri = c.u?.perteMois != null ? c.u.perteMois + (c.u.carbMois ?? carbMed[c.u.carb] ?? 0) : null;
+  const tris = liste.map(c => c.tri).filter(t => t != null).sort((a, b) => a - b), medT = tris[tris.length >> 1], q1T = tris[Math.floor(tris.length / 4)];
   for (const c of liste) {
     let s = -(AREF - c.y) * 0.2;                                    // plus récente = mieux
     if (c.d != null) s += Math.max(-3, Math.min(3, (medD - c.d) * 100)) * 0.2;   // garde mieux sa valeur = mieux (effet plafonné)
+    if (c.tri != null && medT) s += Math.max(-1, Math.min(1, Math.log(medT / c.tri) * 3));   // moins chère à l'usage = mieux (effet plafonné)
+    c.econome = c.u?.total != null && c.tri <= q1T;
     s += Math.log10(c.n) * 0.6;                                     // beaucoup d'annonces = plus de choix
     if (B) s -= (1 - c.p.moyen / B) * 4;                            // proche du budget = mieux
     if (usage?.types) s += Math.max(0, ...Object.keys(usage.types).map(t => estDuType(c.g, t) ? 0.5 : 0));
@@ -194,7 +204,23 @@ function proposer() {
     if (usage?.prix) s -= c.p.moyen / (B || 10000) * 0.6;           // usage occasionnel : moins cher = mieux
     c.score = s; c.garde = c.d != null && c.d <= q1;
   }
-  return liste.sort((a, b) => b.score - a.score).slice(0, 40);
+  return liste.sort((a, b) => b.score - a.score).slice(0, 120);
+}
+// Varier les cartes qui se suivent : parmi les mieux classées, on évite d'enchaîner la même marque ou le même type
+// (pénalité selon les 4 cartes précédentes) ; « avant » = cartes déjà vues, pour la continuité
+function diversifier(l, avant = []) {
+  const out = [], reste = [...l], vues = [...avant];
+  while (reste.length) {
+    let bi = 0, bv = -Infinity;
+    const rec = vues.slice(-4);
+    for (let i = 0; i < Math.min(reste.length, 30); i++) {
+      const c = reste[i];
+      const v = c.score + 0.8 * (c.aff?.s || 0) - 1.2 * rec.filter(o => o.marque === c.marque).length - 0.4 * rec.filter(o => typePrincipal(o.g) === typePrincipal(c.g)).length;
+      if (v > bv) { bv = v; bi = i; }
+    }
+    const c = reste.splice(bi, 1)[0]; out.push(c); vues.push(c);
+  }
+  return out;
 }
 
 // Pourquoi ce modèle correspond aux réponses (3 raisons au plus, les plus parlantes d'abord)
@@ -204,6 +230,7 @@ function raisons(c) {
   const r = [];
   if (c.aff?.motif) r.push(`Proche de la ${esc(c.aff.motif.marque + ' ' + c.aff.motif.modele)} que vous aimez`);
   if (Q.budget) r.push(c.p.moyen >= 0.9 * Q.budget ? `Au plus près de votre budget (${eur(c.p.moyen)})` : `Dans votre budget, avec ${eur(Q.budget - c.p.moyen)} de marge`);
+  if (c.econome) r.push('Parmi les moins chères à l\'usage');
   const t = [...Q.types].find(t => estDuType(c.g, t)); if (t) r.push(`${t}, comme demandé`);
   const u = [...Q.usages].find(u => c.carb && USAGES[u].carbs[0] === c.carb) || [...Q.usages].find(u => c.carb && USAGES[u].carbs.includes(c.carb));
   if (u) r.push(`${c.carb} : le carburant conseillé pour ${POUR_USAGE[u]}`);
@@ -221,7 +248,8 @@ function affinite(c) {
   for (const {c: k, aime} of avis) {
     if (k.marque === c.marque && k.modele === c.modele) continue;
     const sim = (k.marque === c.marque ? 1 : 0) + (typePrincipal(k.g) === typePrincipal(c.g) ? 0.7 : 0) + ((k.carb || '') === (c.carb || '') ? 0.2 : 0)
-      + (Math.abs(Math.log(k.g.pMed / c.g.pMed)) < 0.2 ? 0.5 : 0) + (Math.abs(Math.log(k.p.moyen / c.p.moyen)) < 0.15 ? 0.3 : 0);
+      + (Math.abs(Math.log(k.g.pMed / c.g.pMed)) < 0.2 ? 0.5 : 0) + (Math.abs(Math.log(k.p.moyen / c.p.moyen)) < 0.15 ? 0.3 : 0)
+      + (Math.abs(k.y - c.y) <= 2 ? 0.2 : 0);
     s += aime ? sim : -0.6 * sim;
     if (aime && sim > best) { best = sim; motif = k; }
   }
@@ -232,7 +260,7 @@ function personnaliser() {
   const reste = D.liste.slice(D.pos);
   for (const c of reste) c.aff = affinite(c);
   reste.sort((a, b) => (b.score + 0.8 * b.aff.s) - (a.score + 0.8 * a.aff.s));
-  D.liste.splice(D.pos, reste.length, ...reste);
+  D.liste.splice(D.pos, reste.length, ...diversifier(reste, D.liste.slice(Math.max(0, D.pos - 4), D.pos)));
 }
 
 // ============ Choisir parmi les modèles proposés : glisser à droite (j'aime) ou à gauche (passer) ============
@@ -404,7 +432,14 @@ function blocCout(u) {
 function afficherCoeurs() {
   const couts = COEURS.map(coutUsage), totaux = couts.map(u => u?.total).filter(t => t != null);
   const moinsChere = totaux.length >= 2 ? couts.findIndex(u => u?.total === Math.min(...totaux)) : -1;
-  $('#coeurs').innerHTML = COEURS.length ? `<p class="coeurs-titre"><span class="emo" aria-hidden="true">❤️</span> ${COEURS.length} coup${COEURS.length > 1 ? 's' : ''} de cœur</p><div class="props">${COEURS.map((c, i) => `<article class="prop coeur${i === moinsChere ? ' moins-chere' : ''}"><span class="rang"><span class="emo" aria-hidden="true">❤️</span> Coup de cœur</span>
+  // Comparatif : coût sur 3 ans (prix d'achat aux 36 mois près : carburant + perte de valeur), du moins cher au plus cher
+  const comp = COEURS.map((c, i) => ({c, u: couts[i]})).filter(x => x.u?.total != null).sort((a, b) => a.u.total - b.u.total);
+  const tableau = comp.length >= 2 ? `<div class="comparatif"><table>
+    <caption>Vos coups de cœur, du moins cher au plus cher à l'usage</caption>
+    <thead><tr><th>Modèle</th><th>Prix moyen</th><th>Par mois</th><th>Sur 3 ans, en plus</th></tr></thead>
+    <tbody>${comp.map(({c, u}, j) => `<tr${j ? '' : ' class="premier"'}><td>${esc(c.marque + ' ' + c.modele)} ${c.y}${c.carb ? ' <small>' + esc(c.carb.toLowerCase()) + '</small>' : ''}</td><td>${eur(c.p.moyen)}</td><td>${euroMois(u.total)}</td><td>${j ? '+ ' + eur(Math.round((u.total - comp[0].u.total) * 36 / 50) * 50) : '<b>la moins chère</b>'}</td></tr>`).join('')}</tbody></table>
+    <small>Carburant et perte de valeur pour ${NF.format(arrondi(M.kmParAn, 100))} km par an, hors assurance et entretien.${comp.length < COEURS.length ? ` ${COEURS.length - comp.length} coup${COEURS.length - comp.length > 1 ? 's' : ''} de cœur sans consommation officielle connue n'${COEURS.length - comp.length > 1 ? 'y figurent' : 'y figure'} pas.` : ''}</small></div>` : '';
+  $('#coeurs').innerHTML = COEURS.length ? `<p class="coeurs-titre"><span class="emo" aria-hidden="true">❤️</span> ${COEURS.length} coup${COEURS.length > 1 ? 's' : ''} de cœur</p>${tableau}<div class="props">${COEURS.map((c, i) => `<article class="prop coeur${i === moinsChere ? ' moins-chere' : ''}"><span class="rang"><span class="emo" aria-hidden="true">❤️</span> Coup de cœur</span>
     <button type="button" class="retirer" data-i="${i}" title="Retirer des coups de cœur"><span class="emo" aria-hidden="true">✖️</span> Retirer</button>
     ${photo(c, true)}
     ${i === moinsChere ? '<div class="moins-chere-titre"><span class="emo" aria-hidden="true">💡</span> La moins chère à l\'usage de vos coups de cœur</div>' : ''}
