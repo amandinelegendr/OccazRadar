@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202612012139">
+<link rel="stylesheet" href="style.css?v=202612012142">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -39,7 +39,7 @@
 <section class="comment-lire">
   <h2>Comment lire cette page ?</h2>
   <ul>
-    <li><span class="etiq chiffre"><span class="emo" aria-hidden="true">📊</span> Chiffre de nos annonces</span> : calculé sur les annonces leboncoin collectées <span id="periode"></span>, à partir des titres où les vendeurs parlent de la distribution, de l'embrayage ou d'un problème. Un titre qui parle de la distribution dit souvent « distribution faite », parfois « à prévoir ».</li>
+    <li><span class="etiq chiffre"><span class="emo" aria-hidden="true">📊</span> Chiffre de nos annonces</span> : calculé sur les annonces leboncoin collectées <span id="periode"></span>, à partir des titres où les vendeurs mentionnent la distribution, l'embrayage ou un problème. Quand un vendeur écrit « distribution faite » ou « embrayage à changer », la pièce vient d'être changée ou doit l'être bientôt : le kilométrage de ces annonces montre donc à quel moment ces pièces s'usent en pratique.</li>
     <li><span class="etiq conseil"><span class="emo" aria-hidden="true">💡</span> Conseil</span> : bonne pratique générale, qui ne vient pas de nos données. Les échéances exactes dépendent du moteur : c'est le carnet du constructeur qui fait foi.</li>
   </ul>
 </section>
@@ -144,19 +144,19 @@ fetch('data/entretien.json').then(r => r.json()).then(E => {
   const cle = (val, lib, det) => `<div class="cle-chiffre"><span class="etiq chiffre">📊 Chiffre de nos annonces</span><b>${val}</b><span>${lib}</span><small>${det}</small></div>`;
 
   $('#cles-factures').innerHTML =
-    cle(km(D.q1), 'à partir de ce kilométrage, un quart des vendeurs parlent déjà de la distribution', `Sur ${NF.format(D.n)} annonces qui en parlent dans le titre ; la moitié ont entre ${km(D.q1)} et ${km(D.q3)}.`) +
-    cle(km(Em.q1), 'à partir de ce kilométrage, un quart des vendeurs parlent déjà de l\'embrayage', `Sur ${NF.format(Em.n)} annonces qui en parlent dans le titre.`) +
+    cle(km(D.q1), 'à partir de là, la distribution est souvent déjà faite ou à prévoir', `Sur ${NF.format(D.n)} annonces qui mentionnent la distribution (« distribution faite », « à prévoir »), un quart ont moins de ${km(D.q1)} ; la moitié ont entre ${km(D.q1)} et ${km(D.q3)}.`) +
+    cle(km(Em.q1), 'à partir de là, l\'embrayage est souvent déjà changé ou à changer', `Sur ${NF.format(Em.n)} annonces qui mentionnent l'embrayage (« embrayage neuf », « à changer »), un quart ont moins de ${km(Em.q1)}.`) +
     `<p class="lecture">Lecture : au-delà d'environ <b>${km(D.q1)}</b>, demandez systématiquement la facture de distribution ; au-delà d'environ <b>${km(Em.q1)}</b>, celle de l'embrayage.</p>`;
 
   // Distribution : kilométrage médian des annonces qui en parlent, par modèle
   const M = C.modeles, max = Math.max(...M.map(m => m[4]));
   $('#graphe-distribution').innerHTML = `<figure class="graphe-guide"><h3>Les vendeurs d'essence parlent de la distribution plus tôt (vers ${km(De.mediane)}) que ceux de diesel (vers ${km(Dd.mediane)})</h3>
     <div class="barres-modeles">${M.map(m => `<div class="ligne-modele"><span class="nom">${esc(m[0])}</span><span class="piste"><i style="left:${m[2] / max * 100}%;width:${(m[4] - m[2]) / max * 100}%"></i><b style="left:${m[3] / max * 100}%"></b></span><span class="val">${km(m[3])}</span></div>`).join('')}</div>
-    <p class="lecture">Lecture : pour une Renault Clio, la moitié des annonces qui parlent de la distribution affichent entre ${km(M[0][2])} et ${km(M[0][4])} (trait : kilométrage médian, ${km(M[0][3])}). Comparez avec le kilométrage de l'annonce qui vous intéresse.</p>
-    <figcaption>Source : ${NF.format(D.n)} annonces leboncoin dont le titre parle de la distribution (${NF.format(De.n)} essence, ${NF.format(Dd.n)} diesel), collectées ${esc(E.collecte)} ; 12 modèles les plus représentés (au moins 25 annonces chacun).</figcaption>
+    <p class="lecture">Lecture : pour une Renault Clio, la moitié des annonces qui mentionnent la distribution affichent entre ${km(M[0][2])} et ${km(M[0][4])} (trait : kilométrage médian, ${km(M[0][3])}). Comparez avec le kilométrage de l'annonce qui vous intéresse.</p>
+    <figcaption>Source : ${NF.format(D.n)} annonces leboncoin qui mentionnent la distribution dans leur titre (${NF.format(De.n)} essence, ${NF.format(Dd.n)} diesel), collectées ${esc(E.collecte)} ; 12 modèles les plus représentés (au moins 25 annonces chacun).</figcaption>
     <span class="limite">Limite : un titre peut dire « distribution faite » comme « distribution à prévoir » ; ces chiffres disent quand la question se pose, pas l'échéance exacte de votre moteur.</span></figure>`;
 
-  $('#cles-embrayage').innerHTML = cle(km(Em.mediane), 'kilométrage médian des annonces dont le titre parle de l\'embrayage', `La moitié ont entre ${km(Em.q1)} et ${km(Em.q3)} (${NF.format(Em.n)} annonces).`);
+  $('#cles-embrayage').innerHTML = cle(km(Em.mediane), 'le kilométrage typique où l\'embrayage a été changé ou est à changer', `D'après ${NF.format(Em.n)} annonces qui mentionnent l'embrayage (« embrayage neuf », « à changer ») : la moitié ont entre ${km(Em.q1)} et ${km(Em.q3)}.`);
 
   // Problèmes signalés selon le kilométrage
   const T = C.parTranche, mx = Math.max(...T.map(t => t[2])), avant = T.filter(t => t[0] < 120000), apres = T.filter(t => t[0] >= 200000 && t[0] < 260000);
