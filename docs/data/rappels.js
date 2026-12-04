@@ -3,9 +3,21 @@ window.RAPPELS = {
  "source": "RappelConso (DGCCRF), jeu « RappelConso V2 - Rappels de produits », sous-catégorie « automobiles, motos, scooters »",
  "jeu_de_donnees": "https://data.economie.gouv.fr/explore/dataset/rappelconso-v2-gtin-espaces/",
  "licence": "Licence Ouverte 2.0",
- "mise_a_jour": "2026-12-03",
+ "mise_a_jour": "2026-12-04",
  "fiches_lues": 1838,
  "rappels": [
+  {
+   "fiche": "sr/03273/26",
+   "date": "2026-12-01",
+   "modeles": "911, gt4, spyder voiture particulière.",
+   "fabrication": [
+    2024,
+    2024
+   ],
+   "motif": "des boulons défectueux sur les roues peuvent provoquer la rupture de l'écrou de roue à verrouillage central. en conséquence, la roue pourrait se détacher, augmentant le risque d'accidents et de blessures.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50109/rapex"
+  },
   {
    "fiche": "sr/03073/26",
    "date": "2026-11-27",
@@ -89,18 +101,6 @@ window.RAPPELS = {
    "motif": "les deux goupilles de retenue situées sur la pédale de frein des véhicules transformés en véhicules d'école de conduite peuvent ne pas être installées correctement. si l'une de ces broches n'est pas correctement alignée, la liaison de frein peut devenir mal alignée et empêcher la pédale de revenir complètement à sa position initiale après le freinage, ce qui augmente le risque de blessures.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50116/rapex"
-  },
-  {
-   "fiche": "sr/03273/26",
-   "date": "2026-11-26",
-   "modeles": "911, gt4, spyder voiture particulière.",
-   "fabrication": [
-    2024,
-    2024
-   ],
-   "motif": "des boulons défectueux sur les roues peuvent provoquer la rupture de l'écrou de roue à verrouillage central. en conséquence, la roue pourrait se détacher, augmentant le risque d'accidents et de blessures.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50109/rapex"
   },
   {
    "fiche": "sr/02938/26",
@@ -2449,6 +2449,18 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47621/rapex"
   },
   {
+   "fiche": "sr/00557/26",
+   "date": "2026-02-20",
+   "modeles": "jumper ng véhicule utilitaire léger. niv : vf7ycf6f0rmb44590 - vf7yet6f8tmb73805",
+   "fabrication": [
+    2025,
+    2025
+   ],
+   "motif": "la connexion entre le tuyau de retour du carburant et la vanne est insuffisante, ce qui pourrait entraîner une fuite de carburant. la possibilité que du carburant entre en contact avec des pièces chaudes ne peut être exclue, ce qui pourrait provoquer l'incendie du véhicule.",
+   "risque": "incendie",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49939/rapex"
+  },
+  {
    "fiche": "sr/00569/26",
    "date": "2026-02-20",
    "modeles": "série 2 (g42) - série 3 (g20  g21  g28) voiture de tourisme.",
@@ -2471,18 +2483,6 @@ window.RAPPELS = {
    "motif": "la défaillance concerne le démarreur rsw22, type rwt (renforcé pour l'étanchéité). une abrasion accrue du contact magnétique peut entraîner la formation de dépôts au point le plus bas de l'intérieur du relais. cela peut à son tour augmenter la résistance du contact du relais, provoquant un allumage accidentel ou même des courts-circuits, entraînant éventuellement une réaction thermique et un incen",
    "risque": "incendie",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47626/rapex"
-  },
-  {
-   "fiche": "sr/00557/26",
-   "date": "2026-02-20",
-   "modeles": "jumper ng véhicule utilitaire léger. niv : vf7ycf6f0rmb44590 - vf7yet6f8tmb73805",
-   "fabrication": [
-    2025,
-    2025
-   ],
-   "motif": "la connexion entre le tuyau de retour du carburant et la vanne est insuffisante, ce qui pourrait entraîner une fuite de carburant. la possibilité que du carburant entre en contact avec des pièces chaudes ne peut être exclue, ce qui pourrait provoquer l'incendie du véhicule.",
-   "risque": "incendie",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49939/rapex"
   },
   {
    "fiche": "sr/00476/26",
@@ -3061,16 +3061,16 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47700/rapex"
   },
   {
-   "fiche": "sr/03583/25",
+   "fiche": "sr/03548/25",
    "date": "2025-10-17",
-   "modeles": "c5 aircross voiture particulière",
+   "modeles": "zafira, vivaro fourgonnette / véhicule utilitaire léger.",
    "fabrication": [
-    2023,
+    2025,
     2025
    ],
-   "motif": "en raison d'un codage incorrect dans l'interface des systèmes intégrés, la fonction stop&start est inopérante, ce qui peut entraîner une augmentation des émissions de co2.",
-   "risque": "environnement",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47705/rapex"
+   "motif": "les disques de frein arrière n'ont pas un contact suffisant avec le moyeu de la roue, ce qui entraîne une concentration anormale de contrainte sur eux. cela peut provoquer des fissures et une transmission réduite du couple, entraînant le desserrage des boulons de roue, ce qui augmente le risque qu'une roue se détache du véhicule. de plus, une fissure qui forme une rainure à la surface d'un disque ",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47710/rapex"
   },
   {
    "fiche": "sr/03549/25",
@@ -3085,16 +3085,16 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47707/rapex"
   },
   {
-   "fiche": "sr/03548/25",
+   "fiche": "sr/03583/25",
    "date": "2025-10-17",
-   "modeles": "zafira, vivaro fourgonnette / véhicule utilitaire léger.",
+   "modeles": "c5 aircross voiture particulière",
    "fabrication": [
-    2025,
+    2023,
     2025
    ],
-   "motif": "les disques de frein arrière n'ont pas un contact suffisant avec le moyeu de la roue, ce qui entraîne une concentration anormale de contrainte sur eux. cela peut provoquer des fissures et une transmission réduite du couple, entraînant le desserrage des boulons de roue, ce qui augmente le risque qu'une roue se détache du véhicule. de plus, une fissure qui forme une rainure à la surface d'un disque ",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47710/rapex"
+   "motif": "en raison d'un codage incorrect dans l'interface des systèmes intégrés, la fonction stop&start est inopérante, ce qui peut entraîner une augmentation des émissions de co2.",
+   "risque": "environnement",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47705/rapex"
   },
   {
    "fiche": "a12/03530/24",
@@ -3109,18 +3109,6 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47897/rapex"
   },
   {
-   "fiche": "or/00152/25",
-   "date": "2025-10-10",
-   "modeles": "duster voiture de tourisme.",
-   "fabrication": [
-    2024,
-    2025
-   ],
-   "motif": "le capteur de position de l’actionneur de frein de stationnement se trouve à un mauvais angle, ce qui entraîne une mauvaise position de la goupille d’arrêt dans la position «p lock» et un blocage du frein de stationnement lorsque le bouton p est pressé sur le sélecteur de transmission, lorsque le moteur est éteint, lorsque la ceinture de sécurité du conducteur est relâchée ou lorsque la porte du c",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47715/rapex"
-  },
-  {
    "fiche": "sr/03496/25",
    "date": "2025-10-10",
    "modeles": "2series, ix2, x2, ix1, x1 voiture de tourisme.",
@@ -3131,6 +3119,18 @@ window.RAPPELS = {
    "motif": "les ceintures de sécurité de la voiture n'ont pas été fabriquées correctement. en cas de collision ou d'accident, la fonction de retenue des ceintures de sécurité peut être réduite et ne pas fournir la protection nécessaire. en conséquence, il peut y avoir un risque accru de blessure.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47713/rapex"
+  },
+  {
+   "fiche": "or/00152/25",
+   "date": "2025-10-10",
+   "modeles": "duster voiture de tourisme.",
+   "fabrication": [
+    2024,
+    2025
+   ],
+   "motif": "le capteur de position de l’actionneur de frein de stationnement se trouve à un mauvais angle, ce qui entraîne une mauvaise position de la goupille d’arrêt dans la position «p lock» et un blocage du frein de stationnement lorsque le bouton p est pressé sur le sélecteur de transmission, lorsque le moteur est éteint, lorsque la ceinture de sécurité du conducteur est relâchée ou lorsque la porte du c",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47715/rapex"
   },
   {
    "fiche": "sr/03497/25",
@@ -3610,18 +3610,6 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47815/rapex"
   },
   {
-   "fiche": "sr/02844/25",
-   "date": "2025-08-01",
-   "modeles": "a5, a6, a6 e-tron, q6 e-tron voiture de tourisme.",
-   "fabrication": [
-    2025,
-    2025
-   ],
-   "motif": "si l'airbag passager avant est déployé à la suite d'un accident, le boîtier de la génératrice à gaz peut éclater ou des composants du boîtier de la génératrice à gaz peuvent se détacher et causer des blessures graves ou mortelles aux occupants du véhicule.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47780/rapex"
-  },
-  {
    "fiche": "sr/02845/25",
    "date": "2025-08-01",
    "modeles": "arona, ibiza voiture de tourisme.",
@@ -3632,6 +3620,18 @@ window.RAPPELS = {
    "motif": "si l'airbag passager avant est déployé à la suite d'un accident, le boîtier de la génératrice à gaz peut éclater ou des composants du boîtier de la génératrice à gaz peuvent se détacher et causer des blessures graves ou mortelles aux occupants du véhicule.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49941/rapex"
+  },
+  {
+   "fiche": "sr/02844/25",
+   "date": "2025-08-01",
+   "modeles": "a5, a6, a6 e-tron, q6 e-tron voiture de tourisme.",
+   "fabrication": [
+    2025,
+    2025
+   ],
+   "motif": "si l'airbag passager avant est déployé à la suite d'un accident, le boîtier de la génératrice à gaz peut éclater ou des composants du boîtier de la génératrice à gaz peuvent se détacher et causer des blessures graves ou mortelles aux occupants du véhicule.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47780/rapex"
   },
   {
    "fiche": "a12/02682/24",
@@ -4030,6 +4030,18 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49950/rapex"
   },
   {
+   "fiche": "sr/01455/25",
+   "date": "2025-04-18",
+   "modeles": "doblo, scudo voiture particulière / véhicule utilitaire léger.",
+   "fabrication": [
+    2022,
+    2023
+   ],
+   "motif": "le logiciel censé empêcher le moteur de s'arrêter soudainement et de transmettre des données au service client ne fonctionne pas correctement. cela peut entraîner l’indisponibilité du mode «prêt» après le démarrage du véhicule, une perte de propulsion et une coupure soudaine du moteur pendant la conduite. cela augmente le risque d'accidents et de blessures.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47823/rapex"
+  },
+  {
    "fiche": "sr/01462/25",
    "date": "2025-04-18",
    "modeles": "i10 voiture particulière. modèle (type): i10 (ac3). année du modèle: 2024. niv: de nlhdr51cxrz279017 à nlhdn51c5rz291104.",
@@ -4052,18 +4064,6 @@ window.RAPPELS = {
    "motif": "en raison de plusieurs facteurs, le liquide de frein peut entrer dans l'unité de contrôle électronique hybride / contrôle électronique de stabilité (hecu / esc) et provoquer un court-circuit. cela crée un risque que le véhicule prenne feu.",
    "risque": "incendie",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49952/rapex"
-  },
-  {
-   "fiche": "sr/01455/25",
-   "date": "2025-04-18",
-   "modeles": "doblo, scudo voiture particulière / véhicule utilitaire léger.",
-   "fabrication": [
-    2022,
-    2023
-   ],
-   "motif": "le logiciel censé empêcher le moteur de s'arrêter soudainement et de transmettre des données au service client ne fonctionne pas correctement. cela peut entraîner l’indisponibilité du mode «prêt» après le démarrage du véhicule, une perte de propulsion et une coupure soudaine du moteur pendant la conduite. cela augmente le risque d'accidents et de blessures.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47823/rapex"
   },
   {
    "fiche": "sr/00882/25",
@@ -4186,18 +4186,6 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47842/rapex"
   },
   {
-   "fiche": "sr/00498/25",
-   "date": "2025-02-07",
-   "modeles": "ds3 crossback voiture particulière.",
-   "fabrication": [
-    2024,
-    2024
-   ],
-   "motif": "les pneumatiques peuvent avoir été endommagés lors de l'inspection finale des freins. cela peut réduire la surface du pneu en contact avec la route ou provoquer une défaillance du pneu lors de son utilisation. cela peut entraîner une perte soudaine de pression des pneus et/ou un éclatement des pneus, ce qui augmente le risque d'accidents et de blessures.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47849/rapex"
-  },
-  {
    "fiche": "sr/00560/25",
    "date": "2025-02-07",
    "modeles": "ds4 ii - mhev/phev voiture particulière.",
@@ -4208,6 +4196,18 @@ window.RAPPELS = {
    "motif": "en raison d'une faiblesse dans l'interface de sertissage du raccord d'accouplement rapide monté sur la pompe à carburant haute pression, une fuite peut se produire dans le tuyau de carburant à l'intérieur du compartiment moteur. cela peut entraîner l'incendie du véhicule.",
    "risque": "incendie",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47850/rapex"
+  },
+  {
+   "fiche": "sr/00498/25",
+   "date": "2025-02-07",
+   "modeles": "ds3 crossback voiture particulière.",
+   "fabrication": [
+    2024,
+    2024
+   ],
+   "motif": "les pneumatiques peuvent avoir été endommagés lors de l'inspection finale des freins. cela peut réduire la surface du pneu en contact avec la route ou provoquer une défaillance du pneu lors de son utilisation. cela peut entraîner une perte soudaine de pression des pneus et/ou un éclatement des pneus, ce qui augmente le risque d'accidents et de blessures.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47849/rapex"
   },
   {
    "fiche": "sr/00445/25",
@@ -4471,18 +4471,6 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47901/rapex"
   },
   {
-   "fiche": "a12/03323/24",
-   "date": "2024-11-29",
-   "modeles": "i40 voiture de tourisme.",
-   "fabrication": [
-    2010,
-    2014
-   ],
-   "motif": "les véhicules peuvent développer un court-circuit électrique dans le module de système de freinage antiblocage (abs), ce qui augmente le risque d'incendie du compartiment moteur.",
-   "risque": "blessures|incendie",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49968/rapex"
-  },
-  {
    "fiche": "a12/03352/24",
    "date": "2024-11-29",
    "modeles": "500 x voiture particulière.",
@@ -4493,6 +4481,18 @@ window.RAPPELS = {
    "motif": "un impact sur les pédales de frein peut entraîner le désengagement du bras de pédale et du levier de pédale de frein. de plus, le levier de déverrouillage a une faible rigidité due aux variations de force de serrage et de frottement. ces deux raisons peuvent entraîner l'effondrement des pédales de frein pendant le freinage, empêchant le conducteur d'activer les freins de service. cela pourrait alt",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47906/rapex"
+  },
+  {
+   "fiche": "a12/03323/24",
+   "date": "2024-11-29",
+   "modeles": "i40 voiture de tourisme.",
+   "fabrication": [
+    2010,
+    2014
+   ],
+   "motif": "les véhicules peuvent développer un court-circuit électrique dans le module de système de freinage antiblocage (abs), ce qui augmente le risque d'incendie du compartiment moteur.",
+   "risque": "blessures|incendie",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49968/rapex"
   },
   {
    "fiche": "a12/01769/23",
@@ -4525,6 +4525,30 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/48132/rapex"
   },
   {
+   "fiche": "a12/03181/24",
+   "date": "2024-11-22",
+   "modeles": "berlingo véhicule de tourisme / véhicule utilitaire léger.",
+   "fabrication": [
+    2023,
+    2024
+   ],
+   "motif": "lorsqu'il y a une erreur spécifique dans le circuit de vide et après 6 secondes avec le frein serré, l'unité de commande électronique envoie une «valeur invalide» à la compensation de frein hydraulique (hbc). cela peut entraîner l'arrêt du fonctionnement du hbc, ce qui entraîne une réduction de l'efficacité du freinage. cela augmente le risque d'accidents et de blessures.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47911/rapex"
+  },
+  {
+   "fiche": "a12/03179/24",
+   "date": "2024-11-22",
+   "modeles": "2008 ii, rifter, partner voiture particulière / véhicule utilitaire léger.",
+   "fabrication": [
+    2023,
+    2024
+   ],
+   "motif": "lorsqu'il y a une erreur spécifique dans le circuit de vide et après 6 secondes avec le frein serré, l'unité de commande électronique envoie une «valeur invalide» à la compensation de frein hydraulique (hbc). cela peut entraîner l'arrêt du fonctionnement du hbc, ce qui entraîne une réduction de l'efficacité du freinage. cela augmente le risque d'accidents et de blessures.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47920/rapex"
+  },
+  {
    "fiche": "a12/03137/24",
    "date": "2024-11-22",
    "modeles": "3008, 5008 - mhev voiture particulière",
@@ -4549,18 +4573,6 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47922/rapex"
   },
   {
-   "fiche": "a12/03223/24",
-   "date": "2024-11-22",
-   "modeles": "rifter voiture particulière.",
-   "fabrication": [
-    2024,
-    2024
-   ],
-   "motif": "en raison de contraintes excessives appliquées pendant le processus de fabrication, les disques de frein avant peuvent être défectueux. cela peut entraîner une rupture du disque, entraînant une perte de performance de freinage, augmentant le risque d'accidents et de blessures pour les occupants du véhicule et les passants.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47914/rapex"
-  },
-  {
    "fiche": "a12/03224/24",
    "date": "2024-11-22",
    "modeles": "compass phev, renegade phev voiture de tourisme électrique hybride rechargeable.",
@@ -4573,16 +4585,16 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47909/rapex"
   },
   {
-   "fiche": "a12/03179/24",
+   "fiche": "a12/03223/24",
    "date": "2024-11-22",
-   "modeles": "2008 ii, rifter, partner voiture particulière / véhicule utilitaire léger.",
+   "modeles": "rifter voiture particulière.",
    "fabrication": [
-    2023,
+    2024,
     2024
    ],
-   "motif": "lorsqu'il y a une erreur spécifique dans le circuit de vide et après 6 secondes avec le frein serré, l'unité de commande électronique envoie une «valeur invalide» à la compensation de frein hydraulique (hbc). cela peut entraîner l'arrêt du fonctionnement du hbc, ce qui entraîne une réduction de l'efficacité du freinage. cela augmente le risque d'accidents et de blessures.",
+   "motif": "en raison de contraintes excessives appliquées pendant le processus de fabrication, les disques de frein avant peuvent être défectueux. cela peut entraîner une rupture du disque, entraînant une perte de performance de freinage, augmentant le risque d'accidents et de blessures pour les occupants du véhicule et les passants.",
    "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47920/rapex"
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47914/rapex"
   },
   {
    "fiche": "a12/03180/24",
@@ -4595,18 +4607,6 @@ window.RAPPELS = {
    "motif": "lorsqu'il y a une erreur spécifique dans le circuit de vide et après 6 secondes avec le frein serré, l'unité de commande électronique envoie une «valeur invalide» à la compensation de frein hydraulique (hbc). cela peut entraîner l'arrêt du fonctionnement du hbc, ce qui entraîne une réduction de l'efficacité du freinage. cela augmente le risque d'accidents et de blessures.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47921/rapex"
-  },
-  {
-   "fiche": "a12/03181/24",
-   "date": "2024-11-22",
-   "modeles": "berlingo véhicule de tourisme / véhicule utilitaire léger.",
-   "fabrication": [
-    2023,
-    2024
-   ],
-   "motif": "lorsqu'il y a une erreur spécifique dans le circuit de vide et après 6 secondes avec le frein serré, l'unité de commande électronique envoie une «valeur invalide» à la compensation de frein hydraulique (hbc). cela peut entraîner l'arrêt du fonctionnement du hbc, ce qui entraîne une réduction de l'efficacité du freinage. cela augmente le risque d'accidents et de blessures.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47911/rapex"
   },
   {
    "fiche": "a12/03009/24",
@@ -4654,18 +4654,6 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49970/rapex"
   },
   {
-   "fiche": "a12/02830/24",
-   "date": "2024-10-11",
-   "modeles": "1 series, 3 series, x3, e91 with 8tp voitures particulières, équipées d'airbags takata.",
-   "fabrication": [
-    2006,
-    2008
-   ],
-   "motif": "le propergol dans l'airbag du conducteur peut se détériorer avec le temps. si les airbags se déploient, cela pourrait entraîner des fragments du gonfleur blessant les occupants du véhicule.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49971/rapex"
-  },
-  {
    "fiche": "a12/02824/24",
    "date": "2024-10-11",
    "modeles": "208, 2008, 301, 308, 3008, 5008, partner voiture particulière",
@@ -4688,6 +4676,18 @@ window.RAPPELS = {
    "motif": "les ressorts hélicoïdaux arrière peuvent être mal montés. cela pourrait entraîner une perte de manipulation du véhicule, ce qui augmenterait le risque d'accident. de plus, les ressorts peuvent se détacher de leur support et tomber sur la route en conduisant, ce qui pose un risque pour la circulation suivante.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47936/rapex"
+  },
+  {
+   "fiche": "a12/02830/24",
+   "date": "2024-10-11",
+   "modeles": "1 series, 3 series, x3, e91 with 8tp voitures particulières, équipées d'airbags takata.",
+   "fabrication": [
+    2006,
+    2008
+   ],
+   "motif": "le propergol dans l'airbag du conducteur peut se détériorer avec le temps. si les airbags se déploient, cela pourrait entraîner des fragments du gonfleur blessant les occupants du véhicule.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49971/rapex"
   },
   {
    "fiche": "a12/00429/23",
@@ -5272,16 +5272,13 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50005/rapex"
   },
   {
-   "fiche": "a12/00810/24",
+   "fiche": "a12/00815/24",
    "date": "2024-03-29",
-   "modeles": "megane iv sedan voiture de tourisme",
-   "fabrication": [
-    2023,
-    2023
-   ],
-   "motif": "un composant de carrosserie (déflecteur) peut ne pas avoir été correctement fixé. cela augmentera le risque de blessure pour les occupants du véhicule.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/48042/rapex"
+   "modeles": "zoe voiture de tourisme. véhicules fabriqués à l’usine flins.",
+   "fabrication": null,
+   "motif": "en raison d’un problème de fabrication, un court-circuit peut se produire dans la batterie haute tension. cela augmentera le risque d’incendie.",
+   "risque": "incendie",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/48038/rapex"
   },
   {
    "fiche": "a11/00039/24",
@@ -5308,13 +5305,16 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/48041/rapex"
   },
   {
-   "fiche": "a12/00815/24",
+   "fiche": "a12/00810/24",
    "date": "2024-03-29",
-   "modeles": "zoe voiture de tourisme. véhicules fabriqués à l’usine flins.",
-   "fabrication": null,
-   "motif": "en raison d’un problème de fabrication, un court-circuit peut se produire dans la batterie haute tension. cela augmentera le risque d’incendie.",
-   "risque": "incendie",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/48038/rapex"
+   "modeles": "megane iv sedan voiture de tourisme",
+   "fabrication": [
+    2023,
+    2023
+   ],
+   "motif": "un composant de carrosserie (déflecteur) peut ne pas avoir été correctement fixé. cela augmentera le risque de blessure pour les occupants du véhicule.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/48042/rapex"
   },
   {
    "fiche": "a12/01929/23",
@@ -5809,18 +5809,6 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/48143/rapex"
   },
   {
-   "fiche": "a12/01794/23",
-   "date": "2023-08-11",
-   "modeles": "focus voiture particulière équipée d’une batterie électrique hybride 48v.",
-   "fabrication": [
-    2023,
-    2023
-   ],
-   "motif": "en raison d’une mauvaise fixation, le câble de batterie 48v peut se détacher. cela peut entraîner une surchauffe et la formation d’arc électrique, augmentant le risque d’incendie.",
-   "risque": "incendie",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/48147/rapex"
-  },
-  {
    "fiche": "a12/01793/23",
    "date": "2023-08-11",
    "modeles": "tucson (tle)   i30 (pde) voiture de tourisme",
@@ -5840,6 +5828,18 @@ window.RAPPELS = {
    "motif": "en raison de l’instabilité de la tension lors du démarrage du véhicule, le tableau de bord peut ne pas s’allumer. il en résulte une défaillance du fonctionnement de l’écran, ce qui pourrait empêcher les conducteurs de voir des indicateurs importants du véhicule, ce qui augmente le risque d’accident.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/48149/rapex"
+  },
+  {
+   "fiche": "a12/01794/23",
+   "date": "2023-08-11",
+   "modeles": "focus voiture particulière équipée d’une batterie électrique hybride 48v.",
+   "fabrication": [
+    2023,
+    2023
+   ],
+   "motif": "en raison d’une mauvaise fixation, le câble de batterie 48v peut se détacher. cela peut entraîner une surchauffe et la formation d’arc électrique, augmentant le risque d’incendie.",
+   "risque": "incendie",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/48147/rapex"
   },
   {
    "fiche": "a12/01361/21",
@@ -6283,18 +6283,6 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/48170/rapex"
   },
   {
-   "fiche": "a12/01623/23",
-   "date": "2023-07-21",
-   "modeles": "jumpy, c5 aircross camionnette/véhicule utilitaire léger équipé d’un moteur hybride rechargeable",
-   "fabrication": [
-    2023,
-    2023
-   ],
-   "motif": "la fonction de sécurité (capteur de température de la broche de charge) du câble de charge peut échouer et ne pas empêcher le câble de surchauffer, ce qui crée un risque d’incendie.",
-   "risque": "incendie",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/48166/rapex"
-  },
-  {
    "fiche": "a12/01656/23",
    "date": "2023-07-21",
    "modeles": "megane iv sedan voiture de tourisme",
@@ -6305,6 +6293,18 @@ window.RAPPELS = {
    "motif": "les roues peuvent être insuffisamment serrées, les vis de roue peuvent être perdues, ce qui crée un risque d’accident.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/48168/rapex"
+  },
+  {
+   "fiche": "a12/01623/23",
+   "date": "2023-07-21",
+   "modeles": "jumpy, c5 aircross camionnette/véhicule utilitaire léger équipé d’un moteur hybride rechargeable",
+   "fabrication": [
+    2023,
+    2023
+   ],
+   "motif": "la fonction de sécurité (capteur de température de la broche de charge) du câble de charge peut échouer et ne pas empêcher le câble de surchauffer, ce qui crée un risque d’incendie.",
+   "risque": "incendie",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/48166/rapex"
   },
   {
    "fiche": "a12/01653/23",
@@ -11988,7 +11988,7 @@ window.RAPPELS = {
    181,
    193,
    213,
-   304,
+   305,
    337,
    615,
    642,
@@ -12006,7 +12006,7 @@ window.RAPPELS = {
    211,
    212,
    251,
-   304,
+   305,
    615,
    617,
    642,
@@ -12033,7 +12033,7 @@ window.RAPPELS = {
   "Audi|E-Tron": [
    181,
    268,
-   304,
+   305,
    311,
    317,
    322,
@@ -12056,7 +12056,7 @@ window.RAPPELS = {
    925
   ],
   "Audi|Q3": [
-   4,
+   5,
    13,
    25,
    160,
@@ -12163,17 +12163,17 @@ window.RAPPELS = {
   "Bmw|Serie 3": [
    42,
    203,
-   205,
-   206
+   206,
+   207
   ],
   "Bmw|Serie 5": [
    198,
    200,
    203,
-   206
+   207
   ],
   "Bmw|Serie 7": [
-   206
+   207
   ],
   "Bmw|X1": [
    122,
@@ -12182,7 +12182,7 @@ window.RAPPELS = {
    227,
    239,
    247,
-   263,
+   262,
    273,
    347,
    352,
@@ -12204,7 +12204,7 @@ window.RAPPELS = {
    122,
    135,
    247,
-   263,
+   262,
    273,
    391,
    511,
@@ -12220,7 +12220,7 @@ window.RAPPELS = {
    198,
    201,
    203,
-   206,
+   207,
    225,
    228,
    236,
@@ -12230,7 +12230,7 @@ window.RAPPELS = {
    347,
    352,
    391,
-   393,
+   395,
    415,
    425,
    432,
@@ -12252,7 +12252,7 @@ window.RAPPELS = {
    34,
    198,
    203,
-   206,
+   207,
    257,
    272,
    391,
@@ -12271,7 +12271,7 @@ window.RAPPELS = {
    149,
    200,
    203,
-   206,
+   207,
    228,
    235,
    256,
@@ -12297,7 +12297,7 @@ window.RAPPELS = {
    34,
    122,
    135,
-   206,
+   207,
    235,
    256,
    257,
@@ -12342,7 +12342,7 @@ window.RAPPELS = {
    223,
    276,
    279,
-   388,
+   382,
    601,
    606,
    705,
@@ -12373,7 +12373,7 @@ window.RAPPELS = {
    807
   ],
   "Citroen|C3": [
-   6,
+   7,
    57,
    58,
    77,
@@ -12462,13 +12462,13 @@ window.RAPPELS = {
    77,
    171,
    230,
-   258,
+   260,
    270,
    276,
    279,
    293,
    356,
-   535,
+   536,
    575,
    601,
    734,
@@ -12501,9 +12501,9 @@ window.RAPPELS = {
    767
   ],
   "Citroen|Jumper": [
-   1,
+   2,
    22,
-   207,
+   205,
    276,
    792
   ],
@@ -12525,7 +12525,7 @@ window.RAPPELS = {
    411,
    440,
    507,
-   535,
+   536,
    572,
    626,
    630,
@@ -12593,7 +12593,7 @@ window.RAPPELS = {
    129,
    130,
    131,
-   262,
+   263,
    280,
    884,
    940,
@@ -12628,7 +12628,7 @@ window.RAPPELS = {
    277,
    297,
    312,
-   353,
+   354,
    458,
    489,
    691,
@@ -12647,7 +12647,7 @@ window.RAPPELS = {
    209,
    297,
    313,
-   354,
+   353,
    489,
    527,
    528
@@ -12672,7 +12672,7 @@ window.RAPPELS = {
    959
   ],
   "Fiat|500": [
-   378,
+   377,
    522,
    787
   ],
@@ -12684,8 +12684,8 @@ window.RAPPELS = {
    176,
    186,
    307,
-   342,
-   383,
+   340,
+   385,
    828
   ],
   "Fiat|Panda": [
@@ -12739,7 +12739,7 @@ window.RAPPELS = {
    224,
    406,
    461,
-   493,
+   495,
    518,
    532,
    623,
@@ -12860,7 +12860,7 @@ window.RAPPELS = {
   "Hyundai|I10": [
    194,
    278,
-   340,
+   341,
    505
   ],
   "Hyundai|I20": [
@@ -12871,11 +12871,11 @@ window.RAPPELS = {
   ],
   "Hyundai|I30": [
    150,
-   494,
+   493,
    848
   ],
   "Hyundai|I40": [
-   377,
+   378,
    655
   ],
   "Hyundai|Ioniq": [
@@ -12888,7 +12888,7 @@ window.RAPPELS = {
    731
   ],
   "Hyundai|Ix35": [
-   341,
+   342,
    506,
    655
   ],
@@ -12912,7 +12912,7 @@ window.RAPPELS = {
    74,
    339,
    448,
-   494,
+   493,
    504,
    728,
    776,
@@ -12970,7 +12970,7 @@ window.RAPPELS = {
   ],
   "Jeep|Renegade": [
    146,
-   385
+   386
   ],
   "Jeep|Wrangler": [
    72,
@@ -12988,7 +12988,7 @@ window.RAPPELS = {
    136,
    158,
    336,
-   495,
+   494,
    745
   ],
   "Kia|Optima": [
@@ -13031,7 +13031,7 @@ window.RAPPELS = {
    349,
    398,
    490,
-   495,
+   494,
    671
   ],
   "Kia|Stonic": [
@@ -13116,7 +13116,7 @@ window.RAPPELS = {
    429
   ],
   "Lexus|Nx": [
-   2,
+   3,
    140,
    443
   ],
@@ -13410,7 +13410,7 @@ window.RAPPELS = {
   "Opel|Combo": [
    106,
    177,
-   387,
+   388,
    760,
    851,
    1036
@@ -13480,7 +13480,7 @@ window.RAPPELS = {
    106,
    107,
    166,
-   260,
+   258,
    298,
    366,
    579,
@@ -13509,8 +13509,8 @@ window.RAPPELS = {
    281,
    294,
    301,
-   386,
-   394,
+   383,
+   393,
    492,
    515,
    569,
@@ -13523,7 +13523,7 @@ window.RAPPELS = {
    1004
   ],
   "Peugeot|208": [
-   5,
+   6,
    61,
    70,
    76,
@@ -13537,7 +13537,7 @@ window.RAPPELS = {
    301,
    343,
    368,
-   394,
+   393,
    397,
    409,
    457,
@@ -13581,8 +13581,8 @@ window.RAPPELS = {
    319,
    345,
    355,
-   382,
-   394,
+   384,
+   393,
    492,
    538,
    555,
@@ -13618,7 +13618,7 @@ window.RAPPELS = {
    294,
    300,
    355,
-   394,
+   393,
    469,
    492,
    538,
@@ -13662,8 +13662,8 @@ window.RAPPELS = {
    294,
    345,
    355,
-   382,
-   394,
+   384,
+   393,
    492,
    600,
    751,
@@ -13699,7 +13699,7 @@ window.RAPPELS = {
    1085
   ],
   "Peugeot|Boxer": [
-   0,
+   1,
    23,
    204,
    281,
@@ -13720,8 +13720,8 @@ window.RAPPELS = {
    175,
    222,
    281,
-   386,
-   394,
+   383,
+   393,
    492,
    720,
    770,
@@ -13741,8 +13741,8 @@ window.RAPPELS = {
    175,
    222,
    281,
-   384,
-   386,
+   383,
+   387,
    492,
    720,
    852,
@@ -13786,7 +13786,7 @@ window.RAPPELS = {
    1093
   ],
   "Porsche|911": [
-   7,
+   0,
    43,
    47,
    261,
@@ -13890,8 +13890,8 @@ window.RAPPELS = {
   "Renault|Megane": [
    147,
    148,
-   446,
-   536,
+   449,
+   535,
    544,
    549,
    963,
@@ -13915,7 +13915,7 @@ window.RAPPELS = {
   ],
   "Renault|Zoe": [
    402,
-   449,
+   446,
    542,
    918,
    1013,
@@ -13933,7 +13933,7 @@ window.RAPPELS = {
    144
   ],
   "Seat|Arona": [
-   305,
+   304,
    743,
    978
   ],
@@ -13945,7 +13945,7 @@ window.RAPPELS = {
    214
   ],
   "Seat|Ibiza": [
-   305,
+   304,
    743,
    978,
    996
@@ -14128,7 +14128,7 @@ window.RAPPELS = {
    162,
    264,
    364,
-   395,
+   394,
    403,
    427,
    472,
@@ -14259,7 +14259,7 @@ window.RAPPELS = {
    1019
   ],
   "Volkswagen|Tiguan Allspace": [
-   3,
+   4,
    71,
    952
   ],
