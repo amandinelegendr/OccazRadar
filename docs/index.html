@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202612012142">
+<link rel="stylesheet" href="style.css?v=202612041755">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -17,14 +17,14 @@
   <a href="index.html" aria-current="page"><span class="emo" aria-hidden="true">🚗</span> Trouver<span class="long"> ma voiture</span></a>
   <a href="verifier.html"><span class="emo" aria-hidden="true">💶</span> Vérifier<span class="long"> une annonce</span></a>
   <a href="conseils.html"><span class="emo" aria-hidden="true">🧰</span> Conseils<span class="long"></span></a>
-  <a href="chiffres.html"><span class="emo" aria-hidden="true">📊</span> Chiffres<span class="long"></span></a>
+  <a href="chiffres.html"><span class="emo" aria-hidden="true">📊</span> Comprendre<span class="long"> les prix</span></a>
 </div></nav>
 <div class="wrap">
 
   <header class="hero accueil">
     <span class="sur-titre"><span class="emo" aria-hidden="true">🚗</span> Voiture d'occasion</span>
     <h1>Votre voiture d'occasion, <span>sans vous faire avoir.</span></h1>
-    <p class="chapo" id="chapo">Les annonces ne montrent que le prix d'achat. Nous calculons aussi <b>ce que chaque modèle vous coûtera chaque mois</b>, carburant et revente compris.</p>
+    <p class="chapo">Les cotes habituelles s'arrêtent au prix d'achat. Occaz'Radar vous montre aussi <b>ce que la voiture vous coûtera chaque mois</b>, carburant et revente compris.</p>
     <div class="hero-actions">
       <a class="cta" href="#besoins">C'est parti : 3 questions →</a>
       <a class="cta-lien" href="verifier.html">J'ai déjà une annonce : vérifier son prix</a>
@@ -32,10 +32,10 @@
     <div class="etapes3">
       <a href="#besoins"><span class="n">1</span><span><b>Vos besoins</b><small>Budget, type de voiture, usage : 30 secondes.</small></span></a>
       <a href="#etape2"><span class="n">2</span><span><b>Vos coups de cœur</b><small>Gardez les modèles qui vous plaisent, d'un geste.</small></span></a>
-      <a href="#etape3"><span class="n">3</span><span><b>Le vrai coût</b><small>Coût par mois, diesel ou essence, bon prix, annonces.</small></span></a>
+      <a href="#etape3"><span class="n">3</span><span><b>Le vrai coût</b><small>Ce que chaque modèle vous coûtera par mois.</small></span></a>
     </div>
   </header>
-  <p class="saviez" id="saviez" hidden></p>
+  <details class="saviez" id="saviez" hidden></details>
 
   <div class="etape"><span>Étape 1</span></div>
   <h2 id="besoins" style="margin-top:12px">Vos besoins</h2>
@@ -81,7 +81,7 @@
 <footer class="pied"><div>
   <div>
     <div class="marque"><img class="marque-icone" src="logo.svg?v=indigo" alt="" width="38" height="38"><span class="marque-nom">Occaz’Radar</span></div>
-    <p>Achetez votre voiture d'occasion sans vous faire avoir : la cote juste, calculée sur des centaines de milliers d'annonces et mise à jour chaque jour avec des données publiques.</p>
+    <p>Achetez votre voiture d'occasion sans vous faire avoir : la cote juste, et ce que la voiture vous coûtera chaque mois.</p>
     <p class="petit">Projet Smart Data Marketing · M2 MAE, IAE Clermont Auvergne. Données : annonces leboncoin (agrégées), Insee, SDES, ADEME, RappelConso. <a href="https://github.com/amandinelegendr/OccazRadar" target="_blank" rel="noopener">Code et sources</a> · <a href="https://github.com/amandinelegendr/OccazRadar/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">Données personnelles</a></p>
   </div>
   <nav aria-label="Pages du site (pied de page)">
@@ -100,15 +100,14 @@
     <a href="mentions-legales.html"><span class="emo" aria-hidden="true">⚖️</span> Mentions légales</a>
     <a href="https://github.com/amandinelegendr/OccazRadar" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
   </nav>
-</div></div></footer><script src="modele-prix.js?v=202612012142"></script>
-<script src="lbc-modeles.js?v=202612012142"></script>
-<script src="photos.js?v=202612012142"></script>
-<script src="generations.js?v=202612012142"></script>
+</div></div></footer><script src="modele-prix.js?v=202612041755"></script>
+<script src="lbc-modeles.js?v=202612041755"></script>
+<script src="photos.js?v=202612041755"></script>
+<script src="generations.js?v=202612041755"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/couts.js"></script>
-<script src="commun.js?v=202612012142"></script>
+<script src="commun.js?v=202612041755"></script>
 <script>
-$('#chapo').innerHTML = `Les annonces ne montrent que le prix d'achat. Nous calculons aussi <b>ce que chaque modèle vous coûtera chaque mois</b>, carburant et revente compris, à partir de ${NF.format(arrondi(M.n, 1000))} annonces et des données publiques.`;
 
 // ============ Questionnaire : proposer les voitures idéales ============
 const TYPES = [['Citadine', '🚗'], ['Berline', '🚘'], ['SUV / 4x4', '🚙'], ['Break', '🧳'], ['Monospace', '👨‍👩‍👧'], ['Utilitaire', '🚐'], ['Coupé / cabriolet', '🏎️'], ['Sans permis', '🛺']].map(([t, e]) => [t, '<span class="emo" aria-hidden="true">' + e + '</span>']);
@@ -325,7 +324,7 @@ function afficherPropositions() {
   const contexte = [Q.budget ? `budget ${eur(Q.budget)}` : 'budget non fixé', Q.types.size ? [...Q.types].join(', ').toLowerCase() : 'tous types', Q.usages.size ? [...Q.usages].map(u => LIB_USAGE[u]).join(' + ') : null].filter(Boolean).join(' · ');
   liste.forEach((c, i) => c.rang = i + 1);
   D.liste = liste.filter(c => !COEURS.some(k => cleC(k) === cleC(c))); D.pos = 0; D.hist = []; personnaliser();
-  $('#propositions').innerHTML = (liste.length ? `<p class="note" style="text-align:center;margin:0 0 14px">${esc(contexte)} — ${Q.budget ? 'pour chaque modèle, l\'année dont le prix s\'approche le plus de votre budget' : 'pour chaque modèle, l\'année la plus proposée entre 4 et 10 ans'}, au kilométrage habituel. Vos « j'aime » et « non » réordonnent la suite des cartes.</p>
+  $('#propositions').innerHTML = (liste.length ? `<p class="note" style="text-align:center;margin:0 0 14px">${esc(contexte)}</p>
     <div class="swipe">
       <div class="pile" id="pile"></div>
       <div class="swipe-btns"><button type="button" id="passer" title="Passer (flèche gauche)" aria-label="Passer"><span class="emo" aria-hidden="true">✖️</span></button><button type="button" id="retour" title="Revenir à la carte précédente" aria-label="Revenir"><span class="emo" aria-hidden="true">↩️</span></button><button type="button" id="aimer" title="J'aime (flèche droite)" aria-label="J'aime"><span class="emo" aria-hidden="true">❤️</span></button></div>
@@ -354,7 +353,7 @@ function afficherPile() {
     <span class="tampon oui">J'AIME</span><span class="tampon non">NON</span>
     ${photo(c)}
     ${entete(c)}
-    ${(u => u?.total != null ? `<div class="usage-mois">≈ <b>${euroMois(u.total)}</b> à l'usage<small>carburant + perte de valeur, ${NF.format(arrondi(M.kmParAn, 100))} km/an</small></div>` : '')(coutUsage(c))}
+    ${(u => u?.total != null ? `<div class="usage-mois">≈ <b>${euroMois(u.total)}</b> à l'usage<small>carburant et revente</small></div>` : '')(coutUsage(c))}
     <ul class="raisons">${raisons(c).map(t => `<li>${t}</li>`).join('')}</ul></article>`).reverse().join('');
   if (fini) { const r = $('#revoir'); if (r) r.onclick = () => { D.liste = D.hist.filter(h => !h.aime).map(h => h.c); D.pos = 0; D.hist = []; afficherPile(); }; return; }
   glisser($('#pile [data-top]'));
@@ -426,12 +425,12 @@ const euroMois = v =>NF.format(Math.round(v / 5) * 5) + ' €/mois';
 function blocCout(u) {
   if (!u) return '';
   const carbu = u.carbMois != null
-    ? `<div class="ligne"><span><span class="emo" aria-hidden="true">⛽</span> Carburant</span><b>${euroMois(u.carbMois)}</b></div><small>${u.estime ? `estimé : ${u.conso.toLocaleString('fr-FR')} L/100 km, consommation médiane des voitures ${esc(u.carb.toLowerCase())} (ce modèle n'est plus au catalogue de l'ADEME)` : `${u.conso.toLocaleString('fr-FR')} L/100 km (ADEME, catalogue actuel)`} ×${u.prixL.toLocaleString('fr-FR', {minimumFractionDigits: 2, maximumFractionDigits: 2})} €/L de ${POMPE_NOM[u.pompe] || u.pompe}</small>`
-    : `<div class="ligne"><span><span class="emo" aria-hidden="true">⛽</span> Carburant</span><b>non chiffré</b></div><small>${u.carb === 'Électrique' ? 'coût de recharge non calculé (pas de prix public moyen de la recharge)' : 'ce modèle n\'est plus au catalogue des voitures neuves de l\'ADEME : consommation officielle inconnue'}</small>`;
+    ? `<div class="ligne"><span><span class="emo" aria-hidden="true">⛽</span> Carburant</span><b>${euroMois(u.carbMois)}</b></div><small>${u.conso.toLocaleString('fr-FR')} L/100 km${u.estime ? ' (estimation)' : ''} × ${u.prixL.toLocaleString('fr-FR', {minimumFractionDigits: 2, maximumFractionDigits: 2})} €/L</small>`
+    : `<div class="ligne"><span><span class="emo" aria-hidden="true">⛽</span> Carburant</span><b>non chiffré</b></div><small>${u.carb === 'Électrique' ? 'recharge non chiffrée' : 'consommation inconnue'}</small>`;
   const perte = u.perteMois != null ? `<div class="ligne"><span><span class="emo" aria-hidden="true">📉</span> Perte de valeur</span><b>${euroMois(u.perteMois)}</b></div><small>elle vaudra environ ${eur(u.dans3)} dans 3 ans</small>` : '';
   return `<div class="cout"><div class="cout-titre"><span class="emo" aria-hidden="true">💸</span> Ce qu'elle vous coûtera vraiment</div>${carbu}${perte}
     ${u.total != null ? `<div class="ligne total"><span>Total</span><b>${euroMois(u.total)}</b></div>` : ''}
-    <small class="cout-note">Pour ${NF.format(arrondi(M.kmParAn, 100))} km par an, sur 3 ans. Consommation officielle : en conduite réelle, on consomme souvent plus. Hors assurance, entretien et carte grise (<a href="https://www.service-public.gouv.fr/simulateur/calcul/cout-certificat-immatriculation" target="_blank" rel="noopener">calculer la carte grise</a>).</small></div>`;
+    <small class="cout-note">Pour ${NF.format(arrondi(M.kmParAn, 100))} km par an. Hors assurance, entretien et carte grise.</small></div>`;
 }
 
 // Coups de cœur : la fiche complète, avec les recherches leboncoin pré-remplies
@@ -444,7 +443,7 @@ function afficherCoeurs() {
     <caption>Vos coups de cœur, du moins cher au plus cher à l'usage</caption>
     <thead><tr><th>Modèle</th><th>Prix moyen</th><th>Par mois</th><th>Sur 3 ans, en plus</th></tr></thead>
     <tbody>${comp.map(({c, u}, j) => `<tr${j ? '' : ' class="premier"'}><td>${esc(c.marque + ' ' + c.modele)} ${c.y}${c.carb ? ' <small>' + esc(c.carb.toLowerCase()) + '</small>' : ''}</td><td>${eur(c.p.moyen)}</td><td>${euroMois(u.total)}${u.estime ? ' *' : ''}</td><td>${j ? '+ ' + eur(Math.round((u.total - comp[0].u.total) * 36 / 50) * 50) : '<b>la moins chère</b>'}</td></tr>`).join('')}</tbody></table>
-    <small>Carburant et perte de valeur pour ${NF.format(arrondi(M.kmParAn, 100))} km par an, hors assurance et entretien.${comp.some(x => x.u.estime) ? ' * Consommation estimée : modèle sorti du catalogue de l\'ADEME.' : ''}${comp.length < COEURS.length ? ` ${COEURS.length - comp.length} coup${COEURS.length - comp.length > 1 ? 's' : ''} de cœur sans coût chiffré (électrique ou cote incomplète) n'${COEURS.length - comp.length > 1 ? 'y figurent' : 'y figure'} pas.` : ''}</small></div>` : '';
+    <small>Carburant et revente, hors assurance et entretien.${comp.some(x => x.u.estime) ? ' * Consommation estimée.' : ''}</small></div>` : '';
   $('#coeurs').innerHTML = COEURS.length ? `<p class="coeurs-titre"><span class="emo" aria-hidden="true">❤️</span> ${COEURS.length} coup${COEURS.length > 1 ? 's' : ''} de cœur</p>${tableau}<div class="props grille-coeurs">${COEURS.map((c, i) => `<article class="prop coeur${i === moinsChere ? ' moins-chere' : ''}"><span class="rang">${i === moinsChere ? '<span class="emo" aria-hidden="true">💡</span> La moins chère à l’usage' :'<span class="emo" aria-hidden="true">❤️</span> Coup de cœur'}</span>
     <button type="button" class="retirer" data-i="${i}" title="Retirer des coups de cœur"><span class="emo" aria-hidden="true">✖️</span> Retirer</button>
     ${photo(c, true)}
@@ -482,8 +481,9 @@ function saviezVous() {
   const tot = l.map(c => coutUsage(c)?.total).filter(t => t != null).sort((a, b) => a - b);
   if (tot.length < 5) return;
   const choix = (tot[tot.length >> 1] - tot[0]) * 36, nego = l.map(c => c.p.moyen - c.p.bon).sort((a, b) => a - b)[l.length >> 1], r = choix / nego;
-  const compare = r >= 1.5 ? `${(Math.floor(r * 10) / 10).toLocaleString('fr-FR')} fois ce que rapporte une` : r >= 0.9 ? "autant qu'une" : "presque autant qu'une";
-  $('#saviez').innerHTML = `<span class="emo" aria-hidden="true">💡</span> <b>Le saviez-vous ?</b> Avec 10 000 €, bien choisir son modèle fait économiser environ ${eur(choix)} en 3 ans (carburant et revente, entre le modèle le moins coûteux à l'usage et le modèle médian des ${tot.length} proposés) : ${compare} bonne négociation (environ ${eur(nego)}). <a href="#etape3">Comparez vous-même à l'étape 3 ↓</a>`;
+  if (r < 1.5) return;
+  $('#saviez').innerHTML = `<summary><span class="emo" aria-hidden="true">💡</span> <b>Bien choisir son modèle fait économiser ${Math.round(r)} fois plus que bien négocier.</b> <span class="lien-detail">Le détail</span></summary>
+    <p>Avec 10 000 €, le modèle le moins coûteux à l'usage revient environ ${eur(choix)} moins cher en 3 ans que le modèle moyen (carburant et revente). Une bonne négociation fait gagner environ ${eur(nego)}. <a href="#etape3">Comparez vous-même à l'étape 3 ↓</a></p>`;
   $('#saviez').hidden = false;
 }
 saviezVous();

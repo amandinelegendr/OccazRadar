@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Occaz'Radar · Ce que disent les chiffres</title>
+<title>Occaz'Radar · Comprendre les prix</title>
 <link rel="icon" href="logo.svg?v=indigo" type="image/svg+xml">
 <meta name="description" content="Ce que nous apprennent 490 000 annonces de voitures d'occasion : ce qui fait le prix, à quel prix une annonce est une bonne affaire, et nos conseils.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202612012142">
+<link rel="stylesheet" href="style.css?v=202612041755">
 <style>
 .etude { max-width: 1000px; margin: 0 auto; }
 .etude h2 { text-align: left; margin-top: 48px; scroll-margin-top: 72px; }
@@ -74,7 +74,7 @@ table.sources th { font-size: 12.5px; color: var(--muted); font-weight: 600; }
   <a href="index.html"><span class="emo" aria-hidden="true">🚗</span> Trouver<span class="long"> ma voiture</span></a>
   <a href="verifier.html"><span class="emo" aria-hidden="true">💶</span> Vérifier<span class="long"> une annonce</span></a>
   <a href="conseils.html"><span class="emo" aria-hidden="true">🧰</span> Conseils<span class="long"></span></a>
-  <a href="chiffres.html" aria-current="page"><span class="emo" aria-hidden="true">📊</span> Chiffres<span class="long"></span></a>
+  <a href="chiffres.html" aria-current="page"><span class="emo" aria-hidden="true">📊</span> Comprendre<span class="long"> les prix</span></a>
 </div></nav>
 <div class="wrap etude-cadre">
 <nav class="sommaire" id="sommaire" aria-label="Sommaire de l'étude">
@@ -90,7 +90,7 @@ table.sources th { font-size: 12.5px; color: var(--muted); font-weight: 600; }
 <article class="etude">
 
 <header class="bandeau-guide">
-  <h1>Choisir une voiture : <span>ce que disent les chiffres</span></h1>
+  <h1>Comprendre <span>les prix de l'occasion</span></h1>
   <p class="chapeau" id="chapeau">Étude du marché à partir des annonces leboncoin et des immatriculations publiées par l'État.</p>
   <nav class="puces-guide" aria-label="Parties de la page">
     <a href="#s4">Ce qui fait le prix ?</a>
@@ -122,7 +122,7 @@ table.sources th { font-size: 12.5px; color: var(--muted); font-weight: 600; }
 <footer class="pied"><div>
   <div>
     <div class="marque"><img class="marque-icone" src="logo.svg?v=indigo" alt="" width="38" height="38"><span class="marque-nom">Occaz’Radar</span></div>
-    <p>Achetez votre voiture d'occasion sans vous faire avoir : la cote juste, calculée sur des centaines de milliers d'annonces et mise à jour chaque jour avec des données publiques.</p>
+    <p>Achetez votre voiture d'occasion sans vous faire avoir : la cote juste, et ce que la voiture vous coûtera chaque mois.</p>
     <p class="petit">Projet Smart Data Marketing · M2 MAE, IAE Clermont Auvergne. Données : annonces leboncoin (agrégées), Insee, SDES, ADEME, RappelConso. <a href="https://github.com/amandinelegendr/OccazRadar" target="_blank" rel="noopener">Code et sources</a> · <a href="https://github.com/amandinelegendr/OccazRadar/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">Données personnelles</a></p>
   </div>
   <nav aria-label="Pages du site (pied de page)">
@@ -156,7 +156,7 @@ function rediger(E, L, S, I) {
   const lbcSrc = `annonces leboncoin collectées ${E.collecte}`;
   const legende = n => `Source : ${lbcSrc} · effectif : ${nb(n)} annonces`;
 
-  $('#chapeau').textContent = `Ce que nous apprennent ${nb(L.n)} annonces de voitures d'occasion et les immatriculations publiées par l'État : ce qui fait le prix, et à quel prix une annonce devient une bonne affaire.`;
+  $('#chapeau').textContent = `Ce qui fait le prix d'une voiture d'occasion, d'après ${nb(L.n)} annonces.`;
 
   // L'essentiel en 30 secondes : trois chiffres, chacun avec sa limite
   {
@@ -295,7 +295,7 @@ function barres(d, fmt, axe) {
   let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(axe)}">`;
   for (let v = 0; v <= max; v += pas) s += `<line x1="${g}" x2="${W - 8}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--grid)"/><text x="${g - 6}" y="${Y(v) + 4}" text-anchor="end">${fmt(v)}</text>`;
   const saut = Math.ceil(d.length / 14);
-  d.forEach(([l, v], i) => { const x = g + i * w; s += `<rect x="${x + w * .15}" y="${Y(v)}" width="${w * .7}" height="${H - b - Y(v)}" rx="3" fill="var(--s1)"><title>Occaz'Radar · Ce que disent les chiffres</title></rect>`;
+  d.forEach(([l, v], i) => { const x = g + i * w; s += `<rect x="${x + w * .15}" y="${Y(v)}" width="${w * .7}" height="${H - b - Y(v)}" rx="3" fill="var(--s1)"><title>${esc(l)} : ${fmt(v)}</title></rect>`;
     if (i % saut === 0) s += `<text x="${x + w / 2}" y="${H - b + 15}" text-anchor="middle">${esc(l)}</text>`; });
   return s + `<text x="${(W + g) / 2}" y="${H - 4}" text-anchor="middle">${esc(axe)}</text></svg>`;
 }

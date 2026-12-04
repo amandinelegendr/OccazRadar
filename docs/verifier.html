@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202612012142">
+<link rel="stylesheet" href="style.css?v=202612041755">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -17,7 +17,7 @@
   <a href="index.html"><span class="emo" aria-hidden="true">🚗</span> Trouver<span class="long"> ma voiture</span></a>
   <a href="verifier.html" aria-current="page"><span class="emo" aria-hidden="true">💶</span> Vérifier<span class="long"> une annonce</span></a>
   <a href="conseils.html"><span class="emo" aria-hidden="true">🧰</span> Conseils<span class="long"></span></a>
-  <a href="chiffres.html"><span class="emo" aria-hidden="true">📊</span> Chiffres<span class="long"></span></a>
+  <a href="chiffres.html"><span class="emo" aria-hidden="true">📊</span> Comprendre<span class="long"> les prix</span></a>
 </div></nav>
 <div class="wrap">
 
@@ -55,7 +55,7 @@
   <div class="cartes" id="cartes"></div>
 
   <h2 id="rappel">Le prix ne dit pas tout</h2>
-  <p class="sous-h2">Un bon prix ne suffit pas : avant d'acheter, vérifiez aussi ces points, que l'outil ne peut pas voir.</p>
+  <p class="sous-h2">Ce que l'outil ne voit pas : à vérifier vous-même avant d'acheter.</p>
   <ul class="rappel" id="rappel-liste"></ul>
 
   <p class="note maj" id="maj"></p>
@@ -65,7 +65,7 @@
 <footer class="pied"><div>
   <div>
     <div class="marque"><img class="marque-icone" src="logo.svg?v=indigo" alt="" width="38" height="38"><span class="marque-nom">Occaz’Radar</span></div>
-    <p>Achetez votre voiture d'occasion sans vous faire avoir : la cote juste, calculée sur des centaines de milliers d'annonces et mise à jour chaque jour avec des données publiques.</p>
+    <p>Achetez votre voiture d'occasion sans vous faire avoir : la cote juste, et ce que la voiture vous coûtera chaque mois.</p>
     <p class="petit">Projet Smart Data Marketing · M2 MAE, IAE Clermont Auvergne. Données : annonces leboncoin (agrégées), Insee, SDES, ADEME, RappelConso. <a href="https://github.com/amandinelegendr/OccazRadar" target="_blank" rel="noopener">Code et sources</a> · <a href="https://github.com/amandinelegendr/OccazRadar/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">Données personnelles</a></p>
   </div>
   <nav aria-label="Pages du site (pied de page)">
@@ -84,13 +84,13 @@
     <a href="mentions-legales.html"><span class="emo" aria-hidden="true">⚖️</span> Mentions légales</a>
     <a href="https://github.com/amandinelegendr/OccazRadar" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
   </nav>
-</div></div></footer><script src="modele-prix.js?v=202612012142"></script>
-<script src="lbc-modeles.js?v=202612012142"></script>
+</div></div></footer><script src="modele-prix.js?v=202612041755"></script>
+<script src="lbc-modeles.js?v=202612041755"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/rappels.js"></script>
-<script src="commun.js?v=202612012142"></script>
+<script src="commun.js?v=202612041755"></script>
 <script>
-$('#chapo').textContent = `Renseignez ce que vous savez de la voiture : nous comparons son prix à ${NF.format(arrondi(M.n, 1000))} annonces de voitures d'occasion. Plus vous précisez, plus la réponse est juste.`;
+$('#chapo').textContent = `Nous comparons son prix à ${NF.format(arrondi(M.n, 1000))} annonces de voitures d'occasion.`;
 
 // ============ Estimation du prix (même méthode que l'outil de construction) ============
 const marques = [...new Set(Object.keys(G).filter(k => k !== '*').map(k => k.split('|')[0]))].sort((a, b) => a.localeCompare(b, 'fr'));
@@ -255,8 +255,8 @@ function savoir(g, niveau, nom, kmS) {
   cartes.push({
     visuel: barres([{l: 'ce modèle', v: kmMed}, {l: 'toutes voitures', v: M.kmParAn * age}, ...(kmS != null ? [{l: 'la vôtre', v: kmS, on: true}] : [])], kmTxt),
     titre: `Une ${esc(voiture)} affiche en général ${kmTxt(kmMed)}`,
-    texte: `Soit environ ${kmTxt(kmAn)} par an, ${kmAn > 1.15 * M.kmParAn ? 'plus que' : kmAn < 0.85 * M.kmParAn ? 'moins que' : 'autant que'} la moyenne des voitures (${kmTxt(M.kmParAn)} par an).${r != null ? ` La vôtre en a ${pc(Math.abs(r))} de ${r >= 0 ? 'plus' : 'moins'}.` : ''}`,
-    conseil: r == null ? `Indiquez le kilométrage de l'annonce pour la situer.` : r > 0.25 ? `<b>Plus de kilomètres que d'habitude :</b> le prix doit être plus bas et l'entretien irréprochable.` : r < -0.4 ? `<b>Très peu de kilomètres :</b> vérifiez qu'ils sont cohérents avec les contrôles techniques et les factures.` : `<b>Kilométrage dans la norme</b> pour une ${esc(voiture)}.`
+    texte: r != null ? `La vôtre en a ${pc(Math.abs(r))} de ${r >= 0 ? 'plus' : 'moins'}.` : '',
+    conseil: r == null ? `Indiquez le kilométrage de l'annonce pour la situer.` : r > 0.25 ? `<b>Plus de kilomètres que d'habitude :</b> le prix doit être plus bas et l'entretien irréprochable.` : r < -0.4 ? `<b>Très peu de kilomètres :</b> vérifiez qu'ils sont cohérents avec les contrôles techniques et les factures.` : `<b>Kilométrage dans la norme.</b>`
   });
 
   // 2. Ce que coûtent 10 000 km de plus, à ce kilométrage
@@ -264,8 +264,8 @@ function savoir(g, niveau, nom, kmS) {
   if (paliers.length >= 2 && perte > 0) cartes.push({
     visuel: barres(paliers.map(k => ({l: k / 1000 + ' k km', v: P(k), on: Math.abs(k - km) <= 25000}))),
     titre: `Chaque 10 000 km de plus lui retire environ ${eur(perte)}`,
-    texte: `Une ${esc(voiture)} vaut environ ${eur(P(paliers[0]))} à ${kmTxt(paliers[0])} et ${eur(P(paliers.at(-1)))} à ${kmTxt(paliers.at(-1))}.`,
-    conseil: `Entre deux annonces, <b>un écart d'environ ${eur(perte)} par tranche de 10 000 km</b> est justifié ; au-delà, négociez.`
+    texte: '',
+    conseil: `Entre deux annonces, un écart plus grand que celui-ci se négocie.`
   });
 
   // 3. Une année de plus ou de moins, au même kilométrage
@@ -278,8 +278,8 @@ function savoir(g, niveau, nom, kmS) {
     cartes.push({
       visuel: barres(voisins.map(y => ({l: String(y), v: P(km, y), on: y === Y}))),
       titre: peu ? `Une année de plus ou de moins change peu son prix` : plus != null ? `Une ${Y + 1} coûte ${ecart(plus)}` : `Une ${Y - 1} coûte ${ecart(moins)}`,
-      texte: `Au même kilométrage (${kmTxt(km)}) qu'une ${Y} : ${[plus != null ? `une ${Y + 1} coûte ${ecart(plus)}` : null, moins != null ? `une ${Y - 1}, ${ecart(moins)}` : null].filter(Boolean).join(', ')}.`,
-      conseil: Math.max(Math.abs(plus ?? 0), Math.abs(moins ?? 0)) > 0.2 * prix ? `<b>Gros écart d'une année à l'autre :</b> sans doute un changement de génération ou de version ; comparez les équipements.` : `<b>Regardez aussi les années voisines</b> : une voiture un peu plus ancienne mais moins kilométrée peut être un meilleur choix.`
+      texte: '',
+      conseil: Math.max(Math.abs(plus ?? 0), Math.abs(moins ?? 0)) > 0.2 * prix ? `<b>Gros écart :</b> sans doute une autre génération ; comparez les équipements.` : `<b>Regardez aussi les années voisines.</b>`
     });
   }
 
@@ -293,8 +293,8 @@ function savoir(g, niveau, nom, kmS) {
   cartes.push({
     visuel: ecarts(opts),
     titre: `${opts.length > 2 ? 'Boîte, vendeur, carburant' : 'Boîte et vendeur'} : jusqu'à ${eur(maxO)} d'écart`,
-    texte: `Pour une ${esc(voiture)} : ${opts.map(([l, v]) => `${esc(l.toLowerCase())} ${signe(v)}`).join(', ')}${opts.length > 2 ? ' (carburant : par rapport au prix moyen de l\'année)' : ''}.`,
-    conseil: `Comparez des annonces <b>à équipement égal</b> ; chez un pro, le surcoût doit correspondre à une vraie garantie.`
+    texte: '',
+    conseil: `Chez un pro, le surcoût doit payer <b>une vraie garantie</b>.`
   });
 
   // 5. Ce qu'elle vaudra dans un an (même voiture : un an et un an de kilomètres de plus)
@@ -302,8 +302,8 @@ function savoir(g, niveau, nom, kmS) {
   if (dans1 && d != null) cartes.push({
     visuel: barres([{l: 'aujourd\'hui', v: prix, on: true}, {l: 'dans 1 an', v: dans1}, ...(dans3 ? [{l: 'dans 3 ans', v: dans3}] : [])]),
     titre: `Dans un an, elle vaudra environ ${eur(dans1)}`,
-    texte: `Avec ${kmTxt(kmAn)} de plus. Une ${esc(nom)} perd environ ${pc(d)} de sa valeur par an, quand un modèle courant typique en perd ${pc(rep.med)}.`,
-    conseil: d <= rep.q1 ? `<b>Ce modèle garde bien sa valeur :</b> il se revendra bien.` : d <= rep.med ? `<b>Perte de valeur plutôt modérée</b> pour ce modèle.` : `<b>Ce modèle perd vite sa valeur :</b> intéressant si vous le gardez longtemps, moins si vous comptez revendre vite.`
+    texte: '',
+    conseil: d <= rep.q1 ? `<b>Ce modèle garde bien sa valeur.</b>` : d <= rep.med ? `<b>Perte de valeur modérée.</b>` : `<b>Ce modèle perd vite sa valeur</b> : mieux vaut le garder longtemps.`
   });
 
   // 6. Rappels officiels du constructeur (RappelConso, mis à jour chaque jour) : ceux dont la période de fabrication couvre l'année
@@ -322,7 +322,7 @@ function savoir(g, niveau, nom, kmS) {
         : `Les rappels publiés avant mars 2021 n'y figurent pas : pour une voiture plus ancienne, demandez quand même au vendeur.`
     });
   }
-  $('#cartes').innerHTML = cartes.map(c => `<article class="carte"><div class="visuel">${c.visuel}</div><h3>${c.titre}</h3><p>${c.texte}</p><div class="conseil">${c.conseil}</div></article>`).join('');
+  $('#cartes').innerHTML = cartes.map(c => `<article class="carte"><div class="visuel">${c.visuel}</div><h3>${c.titre}</h3>${c.texte ? `<p>${c.texte}</p>` : ''}<div class="conseil">${c.conseil}</div></article>`).join('');
 }
 
 // ============ Rappel : ce que le prix ne vérifie pas ============
