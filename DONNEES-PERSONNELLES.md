@@ -43,7 +43,7 @@ Conséquences assumées : plus de lien vers des annonces précises (le site renv
 
 ## Conservation, sécurité, information
 
-- **Conservation** : fichiers bruts supprimés le 28/11/2026 ; fichier minimisé conservé jusqu'à la fin de l'évaluation du module, puis supprimé (*date à fixer par le groupe*).
+- **Conservation** : fichiers bruts supprimés le 28/11/2026 ; fichier minimisé conservé jusqu'à la fin de l'évaluation du module, puis supprimé le 31/01/2027 au plus tard.
 - **Sécurité** : fichier minimisé stocké sur un poste du groupe, hors du dépôt public.
 - **Information des personnes** : informer individuellement les quelque 490 000 vendeurs demanderait un effort disproportionné au regard d'une étude statistique dont les résultats sont agrégés (article 14.5.b) ; cette fiche, publique, tient lieu d'information.
 - **Visiteurs du site** : pas de mesure d'audience ni de cookie ; les coups de cœur restent dans le navigateur du visiteur (stockage local). Les photos sont chargées depuis Wikimedia Commons, qui reçoit donc l'adresse IP du visiteur.
