@@ -383,7 +383,7 @@ details.saviez > summary::-webkit-details-marker { display: none; }
 details.saviez[open] .lien-detail { display: none; }
 .saviez > p { margin: 8px 0 0; }
 /* Icônes SVG à la place des emojis (icones.js) */
-.ic { width: 1em; height: 1em; vertical-align: -0.14em; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.ic { overflow: visible; width: 1em; height: 1em; vertical-align: -0.14em; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 .ic[fill] { fill: currentColor; stroke: none; }
 .a-icone { font-family: inherit; display: inline-flex; align-items: center; justify-content: center; vertical-align: -0.14em; }
 .a-icone .ic { vertical-align: 0; }
@@ -394,7 +394,7 @@ details.saviez[open] .lien-detail { display: none; }
 .ic-ampoule { color: var(--action-texte); }
 .ic-alerte { color: var(--haut); }
 /* Choix de l'étape 1 : l'icône dans une pastille ronde, pleine quand le choix est sélectionné */
-.choix .em { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: color-mix(in srgb, var(--accent) 10%, var(--surface)); font-size: 26px; margin-bottom: 4px; transition: background .12s, color .12s; }
+.choix .em { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: color-mix(in srgb, var(--accent) 10%, var(--surface)); font-size: 30px; margin-bottom: 4px; transition: background .12s, color .12s; }
 .choix .em .a-icone, .choix .em.a-icone { color: var(--accent); }
 .choix button.on .em { background: var(--accent); }
 .choix button.on .em .a-icone, .choix button.on .em.a-icone { color: var(--sur-accent, #fff); }

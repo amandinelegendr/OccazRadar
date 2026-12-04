@@ -59,8 +59,8 @@
     '🚦': 'volant', '🗣': 'bulle', '📜': 'document', '📅': 'calendrier', '💸': 'portefeuille', '💳': 'carte', '🏙': 'immeuble',
     '⭐': 'etoile', '⚠': 'alerte', '↩': 'retour', '✅': 'valide', '🔧': 'cle'
   };
-  const PLEIN = new Set(['coeur', 'etoile']);
-  const svg = n => `<svg class="ic ic-${n}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"${PLEIN.has(n) ? ' fill="currentColor"' : ''}>${P[n]}</svg>`;
+  const PLEIN = new Set(['coeur', 'etoile']), VEHICULES = new Set(['citadine', 'berline', 'suv', 'break_', 'monospace', 'utilitaire', 'coupe', 'sanspermis']);
+  const svg = n => `<svg class="ic ic-${n}" viewBox="${VEHICULES.has(n) ? '1.5 3.5 21 17' : '0 0 24 24'}" aria-hidden="true" focusable="false"${PLEIN.has(n) ? ' fill="currentColor"' : ''}>${P[n]}</svg>`;
   const convertir = racine => {
     if (!racine.querySelectorAll) return;
     const els = [...racine.querySelectorAll('.emo, .em')];
