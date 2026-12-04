@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202612041757">
+<link rel="stylesheet" href="style.css?v=202612041802">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -100,13 +100,13 @@
     <a href="mentions-legales.html"><span class="emo" aria-hidden="true">⚖️</span> Mentions légales</a>
     <a href="https://github.com/amandinelegendr/OccazRadar" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
   </nav>
-</div></div></footer><script src="modele-prix.js?v=202612041757"></script>
-<script src="lbc-modeles.js?v=202612041757"></script>
-<script src="photos.js?v=202612041757"></script>
-<script src="generations.js?v=202612041757"></script>
+</div></div></footer><script src="modele-prix.js?v=202612041802"></script>
+<script src="lbc-modeles.js?v=202612041802"></script>
+<script src="photos.js?v=202612041802"></script>
+<script src="generations.js?v=202612041802"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/couts.js"></script>
-<script src="commun.js?v=202612041757"></script>
+<script src="commun.js?v=202612041802"></script>
 <script>
 
 // ============ Questionnaire : proposer les voitures idéales ============
@@ -250,6 +250,8 @@ function affinite(c) {
   return {s, motif: best >= 1.5 ? motif : null};
 }
 // Réordonne les cartes restantes selon vos choix
+// Nombre de cartes montrées à l'étape 2 : au-delà, la plupart des visiteurs décrochent
+const MAX_CARTES = 25;
 function personnaliser() {
   const reste = D.liste.slice(D.pos);
   for (const c of reste) c.aff = affinite(c);
@@ -343,18 +345,18 @@ function afficherPropositions() {
 }
 
 function afficherPile() {
-  const reste = D.liste.slice(D.pos, D.pos + 3), fini = !reste.length;
-  $('#compteur').textContent = fini ? 'tous les modèles vus' : `modèle ${D.pos + 1} sur ${D.liste.length}`;
+  const N = Math.min(D.liste.length, MAX_CARTES), reste = D.liste.slice(D.pos, Math.min(D.pos + 3, N)), fini = !reste.length;
+  $('#compteur').textContent = fini ? 'tous les modèles vus' : `modèle ${D.pos + 1} sur ${N}`;
   $('#retour').disabled = !D.hist.length; $('#passer').disabled = $('#aimer').disabled = fini;
   $('#pile').innerHTML = fini
-    ? `<div class="pile-fin"><div><div class="em-type"><span class="emo" aria-hidden="true">🏁</span></div><p>Vous avez vu les ${D.liste.length} modèles proposés.</p>${D.hist.some(h => !h.aime) ? '<button type="button" id="revoir">Revoir les modèles passés</button>' : ''}</div></div>`
+    ? `<div class="pile-fin"><div><div class="em-type"><span class="emo" aria-hidden="true">🏁</span></div><p>Vous avez vu les ${N} modèles proposés.</p>${D.hist.some(h => !h.aime) ? '<button type="button" id="revoir">Revoir les modèles passés</button>' : ''}</div></div>`
     : reste.map((c, i) => `<article class="prop swipe-carte" style="--i:${i}"${i ? ' aria-hidden="true"' : ' data-top'}>
     ${c.aff?.motif ? '<span class="rang"><span class="emo" aria-hidden="true">❤️</span> Pour vous</span>' : c.rang === 1 ? '<span class="rang"><span class="emo" aria-hidden="true">⭐</span> Notre choix</span>' : ''}
     <span class="tampon oui">J'AIME</span><span class="tampon non">NON</span>
     ${photo(c)}
     ${entete(c)}
     ${(u => u?.total != null ? `<div class="usage-mois">≈ <b>${euroMois(u.total)}</b> à l'usage<small>carburant et revente</small></div>` : '')(coutUsage(c))}
-    <ul class="raisons">${raisons(c).map(t => `<li>${t}</li>`).join('')}</ul></article>`).reverse().join('');
+    <ul class="raisons">${raisons(c).slice(0, 2).map(t => `<li>${t}</li>`).join('')}</ul></article>`).reverse().join('');
   if (fini) { const r = $('#revoir'); if (r) r.onclick = () => { D.liste = D.hist.filter(h => !h.aime).map(h => h.c); D.pos = 0; D.hist = []; afficherPile(); }; return; }
   glisser($('#pile [data-top]'));
 }
