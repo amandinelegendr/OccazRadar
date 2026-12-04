@@ -44,7 +44,8 @@ function repereDepr() {
 
 // ---------- Liens vers les annonces leboncoin (recherche pré-remplie : toujours les annonces du moment) ----------
 // Codes des filtres leboncoin : par défaut MARQUE en majuscules et MARQUE_Modèle ; exceptions relevées sur le site (lbc-modeles.js)
-const LBC_CARBU = {'Essence': 1, 'Diesel': 2, 'GPL / GNV': 3, 'Électrique': 4, 'Autre': 5, 'Hybride': 6, 'Hybride rechargeable': 6};
+// Codes du filtre « Énergie » de leboncoin (paramètre fuel), vérifiés sur le site le 04/12/2026 : 3 = GPL, 8 = Hybride rechargeable
+const LBC_CARBU = {'Essence': 1, 'Diesel': 2, 'GPL / GNV': 3, 'Électrique': 4, 'Autre': 5, 'Hybride': 6, 'Hybride rechargeable': 8};
 function lienLeboncoin({marque, modele, annee, carb, prixMax, kmMax}) {
   const p = new URLSearchParams({category: '2'});
   if (marque) {
