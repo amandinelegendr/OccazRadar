@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202612041802">
+<link rel="stylesheet" href="style.css?v=202612041807">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -46,33 +46,33 @@
 
 <section class="bloc-guide" id="carnet">
   <h2><span class="emo" aria-hidden="true">📘</span> Le carnet d'entretien ?</h2>
-  <p><span class="etiq conseil">💡 Conseil</span> Demandez-le dès le premier appel. Un carnet tamponné à chaque révision (ou un historique d'entretien imprimé par le garage) montre que la voiture a été suivie. Comparez les dates et les kilométrages : ils doivent avancer régulièrement, sans trou de plusieurs années.</p>
+  <p><span class="etiq conseil"><span class="emo" aria-hidden="true">💡</span> Conseil</span> Demandez-le dès le premier appel. Un carnet tamponné à chaque révision (ou un historique d'entretien imprimé par le garage) montre que la voiture a été suivie. Comparez les dates et les kilométrages : ils doivent avancer régulièrement, sans trou de plusieurs années.</p>
   <p>Pas de carnet ? Ce n'est pas forcément rédhibitoire, mais les factures deviennent indispensables, et le prix doit en tenir compte.</p>
 </section>
 
 <section class="bloc-guide" id="factures">
   <h2><span class="emo" aria-hidden="true">🧾</span> Quelles factures, à partir de quel kilométrage ?</h2>
   <div class="chiffres-cles" id="cles-factures"></div>
-  <p><span class="etiq conseil">💡 Conseil</span> Demandez les factures des gros travaux : distribution, embrayage, freins, pneus, batterie. Une facture porte une date, un kilométrage et le nom du garage : c'est la meilleure preuve qu'une réparation a été faite.</p>
+  <p><span class="etiq conseil"><span class="emo" aria-hidden="true">💡</span> Conseil</span> Demandez les factures des gros travaux : distribution, embrayage, freins, pneus, batterie. Une facture porte une date, un kilométrage et le nom du garage : c'est la meilleure preuve qu'une réparation a été faite.</p>
 </section>
 
 <section class="bloc-guide" id="distribution">
   <h2><span class="emo" aria-hidden="true">⚙️</span> La distribution a-t-elle été faite ?</h2>
   <p>La distribution synchronise le moteur. Si sa courroie casse, le moteur peut être détruit : c'est la réparation la plus importante à vérifier.</p>
   <div id="graphe-distribution"></div>
-  <p><span class="etiq conseil">💡 Conseil</span> Demandez si la voiture a une courroie ou une chaîne, et la facture du dernier changement. L'échéance (en kilomètres et en années) est dans le carnet du constructeur : si elle est dépassée sans facture, comptez le prix de la réparation dans votre négociation.</p>
+  <p><span class="etiq conseil"><span class="emo" aria-hidden="true">💡</span> Conseil</span> Demandez si la voiture a une courroie ou une chaîne, et la facture du dernier changement. L'échéance (en kilomètres et en années) est dans le carnet du constructeur : si elle est dépassée sans facture, comptez le prix de la réparation dans votre négociation.</p>
 </section>
 
 <section class="bloc-guide" id="embrayage">
   <h2><span class="emo" aria-hidden="true">🦶</span> L'embrayage a-t-il été changé ?</h2>
   <div class="chiffres-cles" id="cles-embrayage"></div>
-  <p><span class="etiq conseil">💡 Conseil</span> À l'essai, un embrayage fatigué patine (le moteur monte dans les tours sans que la voiture accélère) ou « attrape » très haut sur la pédale. Pour une boîte manuelle très kilométrée, demandez s'il a déjà été changé.</p>
+  <p><span class="etiq conseil"><span class="emo" aria-hidden="true">💡</span> Conseil</span> À l'essai, un embrayage fatigué patine (le moteur monte dans les tours sans que la voiture accélère) ou « attrape » très haut sur la pédale. Pour une boîte manuelle très kilométrée, demandez s'il a déjà été changé.</p>
 </section>
 
 <section class="bloc-guide" id="problemes">
   <h2><span class="emo" aria-hidden="true">📈</span> À partir de quand les soucis arrivent-ils ?</h2>
   <div id="graphe-problemes"></div>
-  <p><span class="etiq conseil">💡 Conseil</span> Plus le kilométrage est élevé, plus l'historique compte. Au-delà de 200 000 km, n'achetez qu'avec des factures récentes et un essai complet.</p>
+  <p><span class="etiq conseil"><span class="emo" aria-hidden="true">💡</span> Conseil</span> Plus le kilométrage est élevé, plus l'historique compte. Au-delà de 200 000 km, n'achetez qu'avec des factures récentes et un essai complet.</p>
 </section>
 
 <section class="bloc-guide" id="questions">
@@ -141,7 +141,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 fetch('data/entretien.json').then(r => r.json()).then(E => {
   const C = E.chiffres, D = C.distribution, De = C.distributionEssence, Dd = C.distributionDiesel, Em = C.embrayage;
   $('#periode').textContent = E.collecte;
-  const cle = (val, lib, det) => `<div class="cle-chiffre"><span class="etiq chiffre">📊 Chiffre de nos annonces</span><b>${val}</b><span>${lib}</span><small>${det}</small></div>`;
+  const cle = (val, lib, det) => `<div class="cle-chiffre"><span class="etiq chiffre"><span class="emo" aria-hidden="true">📊</span> Chiffre de nos annonces</span><b>${val}</b><span>${lib}</span><small>${det}</small></div>`;
 
   $('#cles-factures').innerHTML =
     cle(km(D.q1), 'à partir de là, la distribution est souvent déjà faite ou à prévoir', `Sur ${NF.format(D.n)} annonces qui mentionnent la distribution (« distribution faite », « à prévoir »), un quart ont moins de ${km(D.q1)} ; la moitié ont entre ${km(D.q1)} et ${km(D.q3)}.`) +
@@ -182,5 +182,6 @@ fetch('data/entretien.json').then(r => r.json()).then(E => {
   $('#sources-guide').innerHTML = `Chiffres : ${NF.format(C.annonces)} annonces leboncoin collectées ${esc(E.collecte)} (agrégées, sans donnée personnelle), calculés par <a href="https://github.com/amandinelegendr/OccazRadar/blob/main/scripts/etude_entretien.ps1" target="_blank" rel="noopener">scripts/etude_entretien.ps1</a>. Conseils : bonnes pratiques générales, à compléter par le carnet du constructeur. <a href="sources.html">Toutes nos sources</a> · <a href="confidentialite.html">Confidentialité</a>`;
 });
 </script>
+<script src="icones.js?v=202612041807"></script>
 </body>
 </html>
