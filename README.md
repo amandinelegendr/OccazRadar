@@ -1,6 +1,6 @@
 # Occaz'Radar
 
-Aider une personne qui achète sa première voiture d'occasion à choisir le bon modèle, à savoir si le prix d'une annonce est juste et à ne pas se faire avoir. Projet Smart Data Marketing, M2 MAE, IAE Clermont Auvergne : Axel Gruet, Flavien Gaget, Jules Sharma, Amandine Legendre (contact : amandine.legendre@etu.uca.fr).
+Aider toute personne qui achète une voiture d'occasion, en particulier une première voiture, à choisir le bon modèle, à savoir si le prix d'une annonce est juste et à ne pas se faire avoir. Projet Smart Data Marketing, M2 MAE, IAE Clermont Auvergne : Axel Gruet, Flavien Gaget, Jules Sharma, Amandine Legendre (contact : amandine.legendre@etu.uca.fr).
 
 Site : https://amandinelegendr.github.io/OccazRadar/ (GitHub Pages, branche `main`, dossier `docs/`).
 
