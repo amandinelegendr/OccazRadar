@@ -420,4 +420,4 @@ details.saviez[open] .lien-detail { display: none; }
 .critair.cverif { background: var(--surface); color: var(--accent); border: 1px dashed var(--accent); text-decoration: none; }
 .critair.cverif:hover { background: var(--accent); color: var(--sur-accent); }
 /* L'icône des rappels garde sa taille d'icône (la règle des graphiques met les svg du visuel en pleine largeur) */
-.visuel-icone .ic { width: 1em; height: 1em; }
+.carte .visuel .visuel-icone .ic { width: 1em; height: 1em; }
