@@ -2,24 +2,28 @@
 window.COUTS = {
  "sources": {
   "consommation": "ADEME, Car Labelling (catalogue des voitures neuves), consommation mixte WLTP",
-  "carburants": "DGCCRF, prix des carburants en France, flux instantané v2 (moyenne des stations)"
+  "carburants": "DGCCRF, prix des carburants en France, flux instantané v2 (moyenne des stations)",
+  "electricite": "CRE, tarif réglementé de vente d'électricité, option Base 6 kVA, prix TTC du kWh en vigueur depuis le 01/08/2026"
  },
  "licence": "Licence Ouverte 2.0",
  "mise_a_jour": "2026-12-04",
  "versions_ademe": 3604,
  "prix": {
-  "gazole": 2.048,
-  "e10": 1.913,
+  "gazole": 2.047,
+  "e10": 1.917,
   "sp95": 1.986,
-  "sp98": 2.02
+  "sp98": 2.021,
+  "kwh": 0.2001
  },
+ "kwh_depuis": "01/08/2026",
  "prix_releve": "2026-12-04",
- "stations": 9834,
+ "stations": 9836,
  "pompe": {
   "Essence": "e10",
   "Diesel": "gazole",
   "Hybride": "e10",
-  "Hybride rechargeable": "e10"
+  "Hybride rechargeable": "e10",
+  "Électrique": "kwh"
  },
  "conso": {
   "Alfa Romeo|Giulia": {
@@ -38,11 +42,15 @@ window.COUTS = {
    "Hybride": 6.0,
    "Hybride rechargeable": 1.4
   },
+  "Audi|E-Tron": {
+   "Électrique": 21.7
+  },
   "Audi|Q3": {
    "Essence": 6.4
   },
   "Citroen|Berlingo": {
-   "Diesel": 5.4
+   "Diesel": 5.4,
+   "Électrique": 20.7
   },
   "Citroen|C3": {
    "Diesel": 4.4,
@@ -52,7 +60,8 @@ window.COUTS = {
    "Diesel": 5.1
   },
   "Citroen|C4": {
-   "Diesel": 4.4
+   "Diesel": 4.4,
+   "Électrique": 15.5
   },
   "Citroen|C5": {
    "Essence": 6.9,
@@ -65,7 +74,8 @@ window.COUTS = {
    "Essence": 5.7
   },
   "Fiat|500": {
-   "Hybride": 5.0
+   "Hybride": 5.0,
+   "Électrique": 14.4
   },
   "Fiat|Panda": {
    "Hybride": 5.0
@@ -115,7 +125,8 @@ window.COUTS = {
   },
   "Kia|Niro": {
    "Hybride": 4.7,
-   "Hybride rechargeable": 0.9
+   "Hybride rechargeable": 0.9,
+   "Électrique": 15.9
   },
   "Kia|Picanto": {
    "Essence": 5.3
@@ -126,6 +137,9 @@ window.COUTS = {
   },
   "Kia|Sorento": {
    "Hybride": 6.6
+  },
+  "Kia|Soul": {
+   "Électrique": 15.7
   },
   "Kia|Sportage": {
    "Hybride": 5.7
@@ -155,10 +169,14 @@ window.COUTS = {
    "Essence": 6.7
   },
   "Mini|Mini": {
-   "Essence": 5.9
+   "Essence": 5.9,
+   "Électrique": 16.6
   },
   "Nissan|Juke": {
    "Essence": 6.0
+  },
+  "Nissan|Leaf": {
+   "Électrique": 15.1
   },
   "Nissan|Micra": {
    "Essence": 5.5
@@ -167,22 +185,26 @@ window.COUTS = {
    "Hybride": 6.5
   },
   "Opel|Corsa": {
-   "Essence": 5.3
+   "Essence": 5.3,
+   "Électrique": 15.9
   },
   "Opel|Crossland X": {
    "Diesel": 4.6,
    "Essence": 6.0
   },
   "Opel|Mokka": {
-   "Essence": 5.7
+   "Essence": 5.7,
+   "Électrique": 15.6
   },
   "Peugeot|2008": {
    "Diesel": 4.8,
-   "Essence": 6.2
+   "Essence": 6.2,
+   "Électrique": 15.6
   },
   "Peugeot|208": {
    "Diesel": 4.1,
-   "Essence": 5.3
+   "Essence": 5.3,
+   "Électrique": 15.6
   },
   "Peugeot|3008": {
    "Hybride rechargeable": 1.5
@@ -197,7 +219,11 @@ window.COUTS = {
   },
   "Peugeot|Rifter": {
    "Diesel": 5.4,
-   "Essence": 6.8
+   "Essence": 6.8,
+   "Électrique": 20.7
+  },
+  "Peugeot|Traveller": {
+   "Électrique": 27.1
   },
   "Porsche|911": {
    "Essence": 11.0
@@ -207,6 +233,9 @@ window.COUTS = {
   },
   "Porsche|Panamera": {
    "Hybride rechargeable": 2.3
+  },
+  "Porsche|Taycan": {
+   "Électrique": 23.5
   },
   "Renault|Arkana": {
    "Hybride": 5.4
@@ -234,7 +263,8 @@ window.COUTS = {
   "Renault|Megane": {
    "Diesel": 4.8,
    "Essence": 6.1,
-   "Hybride rechargeable": 1.4
+   "Hybride rechargeable": 1.4,
+   "Électrique": 15.9
   },
   "Renault|Scenic": {
    "Essence": 6.6
@@ -244,7 +274,11 @@ window.COUTS = {
    "Essence": 6.3
   },
   "Renault|Twingo": {
-   "Essence": 5.2
+   "Essence": 5.2,
+   "Électrique": 15.3
+  },
+  "Renault|Zoe": {
+   "Électrique": 17.4
   },
   "Skoda|Kamiq": {
    "Essence": 6.1
@@ -270,6 +304,9 @@ window.COUTS = {
   },
   "Suzuki|Vitara": {
    "Hybride": 6.4
+  },
+  "Tesla|Model 3": {
+   "Électrique": 14.4
   },
   "Toyota|C-hr": {
    "Hybride": 5.1
