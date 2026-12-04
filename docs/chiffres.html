@@ -19,8 +19,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Occaz'Radar : votre voiture d'occasion, sans vous faire avoir">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="polices/polices.css?v=202612041913">
-<link rel="stylesheet" href="style.css?v=202612041913">
+<link rel="stylesheet" href="polices/polices.css?v=202612041919">
+<link rel="stylesheet" href="style.css?v=202612041919">
 <style>
 .etude { max-width: 1000px; margin: 0 auto; }
 .etude h2 { text-align: left; margin-top: 48px; scroll-margin-top: 72px; }
@@ -279,7 +279,7 @@ function rediger(E, L, S, I) {
     `Dépôt public : <a href="https://github.com/amandinelegendr/OccazRadar" target="_blank" rel="noopener">github.com/amandinelegendr/OccazRadar</a>. Les calculs de cette page : <code>scripts/etude_leboncoin.ps1</code>, qui produit <code>docs/data/etude.json</code> (chiffres agrégés seulement). Calculé le ${esc(E.calcule)}.`,
     `Annonces : <code>scripts/minimiser_annonces.ps1</code> retire les données personnelles des annonces collectées, puis <code>scripts/construire_modele_prix.ps1</code> calcule le modèle de prix des outils (<code>docs/modele-prix.js</code>). Les annonces elles-mêmes ne sont pas dans le dépôt ; cadre juridique (RGPD, droit des bases de données, AI Act) : <a href="https://github.com/amandinelegendr/OccazRadar/blob/main/DONNEES-PERSONNELLES.md" target="_blank" rel="noopener">DONNEES-PERSONNELLES.md</a>.`,
     `Données ouvertes : <code>scripts/extraction_immatriculations.py</code> (SDES) et <code>scripts/extraction_insee.py</code> (INSEE), avec la source et la date de chaque fichier dans <code>README.md</code>.`,
-    `Code repris : contours des régions et départements de <a href="https://github.com/gregoiredavid/france-geojson" target="_blank" rel="noopener">france-geojson</a> (données IGN/INSEE). Photos des modèles : Wikimedia Commons, auteur et licence indiqués sous chaque photo. Le code du site et des calculs a été écrit avec un agent d'IA (Claude Code) ; chaque chiffre de cette page est recalculé par le script ci-dessus à partir des données, et a été vérifié par le groupe<span class="a-valider">à faire</span>.`,
+    `Code repris : contours des régions et départements de <a href="https://github.com/gregoiredavid/france-geojson" target="_blank" rel="noopener">france-geojson</a> (données IGN/INSEE). Photos des modèles : Wikimedia Commons, auteur et licence indiqués sous chaque photo. Le code du site et des calculs a été écrit avec un agent d'IA (Claude Code) ; chaque chiffre de cette page est recalculé par le script ci-dessus à partir des données, et nous l’avons vérifié<span class="a-valider">à faire</span>.`,
   ].map(t => `<li>${t}</li>`).join('');
 }
 
@@ -328,6 +328,6 @@ function doubles(l) {
   return s + `<rect x="${g}" y="${H - 18}" width="12" height="12" fill="var(--s1)"/><text x="${g + 18}" y="${H - 8}">annonces leboncoin</text><rect x="${g + 170}" y="${H - 18}" width="12" height="12" fill="var(--s2)"/><text x="${g + 188}" y="${H - 8}">voitures d'occasion immatriculées (SDES)</text></svg>`;
 }
 </script>
-<script src="icones.js?v=202612041913"></script>
+<script src="icones.js?v=202612041919"></script>
 </body>
 </html>

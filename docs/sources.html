@@ -19,8 +19,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Occaz'Radar : votre voiture d'occasion, sans vous faire avoir">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="polices/polices.css?v=202612041913">
-<link rel="stylesheet" href="style.css?v=202612041913">
+<link rel="stylesheet" href="polices/polices.css?v=202612041919">
+<link rel="stylesheet" href="style.css?v=202612041919">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -37,7 +37,7 @@
   <tbody id="liste-sources"></tbody>
 </table></div>
 <p class="note">Le code qui récupère et calcule ces données est public : <a href="https://github.com/amandinelegendr/OccazRadar" target="_blank" rel="noopener">dépôt du projet</a> (dossier <code>scripts</code>), avec la méthode dans le <a href="https://github.com/amandinelegendr/OccazRadar#readme" target="_blank" rel="noopener">README</a>.</p>
-<script src="modele-prix.js?v=202612041913"></script>
+<script src="modele-prix.js?v=202612041919"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/rappels.js"></script>
 <script src="data/couts.js"></script>
@@ -45,7 +45,7 @@
 const jour = d => d ? d.split('-').reverse().join('/') : '';
 const M = window.MODELE_PRIX, I = window.INDICE_PRIX, R = window.RAPPELS, C = window.COUTS, nb = n => new Intl.NumberFormat('fr-FR').format(n);
 const lignes = [
-  ['Annonces de voitures d\'occasion', '<a href="https://www.leboncoin.fr/c/voitures" target="_blank" rel="noopener">leboncoin</a>, collectées par le groupe', 'Données d\'un site privé : seuls des chiffres agrégés sont publiés', M ? 'Relevées ' + M.periode + ' (' + nb(M.n) + ' annonces)' : '', 'Cotes, propositions, étude'],
+  ['Annonces de voitures d\'occasion', '<a href="https://www.leboncoin.fr/c/voitures" target="_blank" rel="noopener">leboncoin</a>, collectées par nous', 'Données d\'un site privé : seuls des chiffres agrégés sont publiés', M ? 'Relevées ' + M.periode + ' (' + nb(M.n) + ' annonces)' : '', 'Cotes, propositions, étude'],
   ['Indice des prix des voitures d\'occasion', '<a href="https://www.insee.fr/fr/statistiques/serie/011816549" target="_blank" rel="noopener">Insee</a>, série 011816549', 'Licence Ouverte 2.0', I ? 'Chaque jour (dernier mois publié : ' + I.dernier.mois + ')' : 'Chaque jour', 'Actualisation des cotes'],
   ['Rappels de voitures', '<a href="https://rappel.conso.gouv.fr" target="_blank" rel="noopener">RappelConso</a> (DGCCRF)', 'Licence Ouverte 2.0', R ? 'Chaque jour (le ' + jour(R.mise_a_jour) + ')' : 'Chaque jour', 'Rappels sur la page Vérifier'],
   ['Consommation des voitures neuves', '<a href="https://data.ademe.fr/datasets/ademe-car-labelling" target="_blank" rel="noopener">ADEME</a>, Car Labelling', 'Licence Ouverte 2.0', C ? 'Chaque jour (' + nb(C.versions_ademe) + ' versions)' : 'Chaque jour', 'Coût d\'usage'],
@@ -82,6 +82,6 @@ document.getElementById('liste-sources').innerHTML = lignes.map(l => '<tr>' + l.
     <a href="https://github.com/amandinelegendr/OccazRadar" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
   </nav>
 </div></div></footer>
-<script src="icones.js?v=202612041913"></script>
+<script src="icones.js?v=202612041919"></script>
 </body>
 </html>
