@@ -406,3 +406,12 @@ details.saviez[open] .lien-detail { display: none; }
 .confiance .a-icone { color: var(--bas); margin-right: 2px; }
 .confiance a, .coeurs-note a { color: var(--accent); }
 .coeurs-note { text-align: center; font-size: 14px; color: var(--muted); margin: -8px auto 16px; max-width: 640px; }
+/* Écrans tactiles : boutons et liens isolés d'au moins 44 px de haut (les liens dans le texte restent dans la ligne) */
+@media (pointer: coarse), (max-width: 720px) {
+  button, select, input:not([type="range"]), .cta, .lbc, .onglets a { min-height: 44px; box-sizing: border-box; }
+  .cta-lien, .retirer, .pied nav a, .ruban a, .puces-guide a, .onglets a.marque { min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; }
+  .retirer { padding-inline: 12px; }
+  .ruban a { padding-inline: 6px; }
+  details > summary { padding-block: 11px; }
+  input[type="range"] { height: 44px; }
+}
