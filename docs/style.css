@@ -394,7 +394,7 @@ details.saviez[open] .lien-detail { display: none; }
 .ic-ampoule { color: var(--action-texte); }
 .ic-alerte { color: var(--haut); }
 /* Choix de l'étape 1 : l'icône dans une pastille ronde, pleine quand le choix est sélectionné */
-.choix .em { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: color-mix(in srgb, var(--accent) 10%, var(--surface)); font-size: 30px; margin-bottom: 4px; transition: background .12s, color .12s; }
+.choix .em { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--surface); box-shadow: 0 1px 3px rgb(55 48 163 / .12); font-size: 30px; margin-bottom: 4px; transition: background .12s, color .12s; }
 .choix .em .a-icone, .choix .em.a-icone { color: var(--accent); }
 .choix button.on .em { background: var(--accent); }
 .choix button.on .em .a-icone, .choix button.on .em.a-icone { color: var(--sur-accent, #fff); }
