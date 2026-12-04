@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202612041825">
+<link rel="stylesheet" href="style.css?v=202612041829">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -84,11 +84,11 @@
     <a href="mentions-legales.html"><span class="emo" aria-hidden="true">⚖️</span> Mentions légales</a>
     <a href="https://github.com/amandinelegendr/OccazRadar" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
   </nav>
-</div></div></footer><script src="modele-prix.js?v=202612041825"></script>
-<script src="lbc-modeles.js?v=202612041825"></script>
+</div></div></footer><script src="modele-prix.js?v=202612041829"></script>
+<script src="lbc-modeles.js?v=202612041829"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/rappels.js"></script>
-<script src="commun.js?v=202612041825"></script>
+<script src="commun.js?v=202612041829"></script>
 <script>
 $('#chapo').textContent = `Nous comparons son prix à ${NF.format(arrondi(M.n, 1000))} annonces de voitures d'occasion.`;
 
@@ -130,11 +130,16 @@ function estime(g, km, annee = +$('#annee').value) {
   const k = km / 10000;
   return {lp: AJUST + g.bk[0] + g.bk[1] * k + g.bk[2] * k * k / 10, s: g.sigmaK, n: 0, sansAnnee: true};
 }
-const seuils = e => ({moyen: Math.exp(e.lp), s5: Math.exp(e.lp - Z5 * e.s), s25: Math.exp(e.lp - Z25 * e.s), s75: Math.exp(e.lp + Z25 * e.s), s95: Math.exp(e.lp + Z5 * e.s)});
+// Seuil unique du « prix anormalement bas » : 20 % sous la cote, sans descendre au-dessus du seuil de bonne affaire
+// (pour un modèle aux prix très dispersés, on garde les 5 % les moins chers)
+const seuils = e => {
+  const moyen = Math.exp(e.lp), s5 = Math.exp(e.lp - Z5 * e.s), s25 = Math.exp(e.lp - Z25 * e.s);
+  return {moyen, s5: 0.8 * moyen < s25 ? Math.max(s5, 0.8 * moyen) : s5, s25, s75: Math.exp(e.lp + Z25 * e.s), s95: Math.exp(e.lp + Z5 * e.s)};
+};
 
 // ============ Outil : vérifier un prix ============
 const NIV = [
-  {cl: 'v-tbas', ic: '⚠', t: 'Prix anormalement bas', d: 'Méfiance : défaut caché ou arnaque possibles. Voyez la voiture et ses papiers avant de payer.'},
+  {cl: 'v-tbas', ic: '⚠', t: 'Prix anormalement bas', d: 'Défaut caché ou arnaque possible. Avant de payer : voyez la voiture, demandez le carnet et le contrôle technique, consultez son historique gratuit sur <a href="https://histovec.interieur.gouv.fr" target="_blank" rel="noopener">HistoVec</a>. Jamais d’acompte à distance.'},
   {cl: 'v-bas', ic: '✓', t: 'Bonne affaire', d: 'Moins cher que la plupart des voitures comparables.'},
   {cl: 'v-ok', ic: '=', t: 'Prix normal', d: 'Dans la moyenne du marché pour cette voiture.'},
   {cl: 'v-haut', ic: '!', t: 'Un peu cher', d: 'Négociez vers le prix moyen.'},
@@ -185,9 +190,7 @@ function calcul() {
   if (niveau !== 'modele') av.push(`Choisissez une marque et un modèle pour une réponse plus précise.`);
   else if (!annee) av.push(`Ajoutez l'année : selon la génération, le même modèle ne vaut pas le même prix.`);
   if (M.plafondCollecte && S.s75 > 0.85 * M.plafondCollecte) av.push(`Au-delà de ${NF.format(M.plafondCollecte)} €, nos données sont encore incomplètes : ces montants sont probablement un peu sous-estimés.`);
-  // Prix très en dessous de la cote : signal d'arnaque possible ou de défaut caché
-  const tropBeau = prix > 0 && prix < 0.8 * S.moyen ? `<div class="trop-beau"><span class="emo" aria-hidden="true">⚠️</span> <b>${pc(1 - prix / S.moyen)} sous la cote : trop beau pour être vrai ?</b> Avant de payer, voyez la voiture, demandez le carnet d'entretien et le contrôle technique, et consultez son historique gratuit sur <a href="https://histovec.interieur.gouv.fr" target="_blank" rel="noopener">HistoVec</a> (site officiel de l'État). Ne versez jamais d'acompte à distance.</div>` : '';
-  $('#avert').innerHTML = tropBeau + av.map(a => `<p class="avert">ℹ ${a}</p>`).join('');
+  $("#avert").innerHTML = av.map(a => `<p class="avert">ℹ ${a}</p>`).join('');
   savoir(g, niveau, nom, kmS);
   if ($('#detail').open) graphes(g, nom, km, annee);
 }
@@ -359,6 +362,6 @@ remplirMarques();
 preRemplir();
 rappel();
 </script>
-<script src="icones.js?v=202612041825"></script>
+<script src="icones.js?v=202612041829"></script>
 </body>
 </html>
