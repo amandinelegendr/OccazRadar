@@ -111,26 +111,37 @@ def main():
     params = {"select": "avg(gazole_prix) as gazole, avg(e10_prix) as e10, avg(sp95_prix) as sp95, avg(sp98_prix) as sp98, max(gazole_maj) as maj, count(*) as stations", "limit": 1}
     p = lire_json(CARBURANTS + "?" + urllib.parse.urlencode(params))["results"][0]
 
-    # Prix TTC du kWh au tarif réglementé (option Base, 6 kVA) en vigueur : la ligne la plus récente
-    with urllib.request.urlopen(ELECTRICITE, timeout=120) as reponse:
-        csv = reponse.read().decode("utf-8-sig").splitlines()
-    tete = csv[0].split(";")
-    tarifs = [dict(zip(tete, l.split(";"))) for l in csv[1:] if l.strip()]
-    jour = lambda t: tuple(reversed(t["DATE_DEBUT"].split("/")))
-    kwh = max((t for t in tarifs if t["P_SOUSCRITE"] == "6"), key=jour)
-    prix_kwh = float(kwh["PART_VARIABLE_TTC"].replace(",", "."))
+    # Prix TTC du kWh au tarif réglementé (option Base, 6 kVA) en vigueur : la ligne la plus récente.
+    # Le site de la CRE refuse l'identifiant par défaut de Python : on se présente sous le nom du projet.
+    # En cas d'échec, on garde le prix précédent plutôt que d'arrêter toute la mise à jour.
+    try:
+        requete = urllib.request.Request(ELECTRICITE, headers={"User-Agent": "OccazRadar/1.0 (projet universitaire)"})
+        with urllib.request.urlopen(requete, timeout=120) as reponse:
+            csv = reponse.read().decode("utf-8-sig").splitlines()
+        tete = csv[0].split(";")
+        tarifs = [dict(zip(tete, l.split(";"))) for l in csv[1:] if l.strip()]
+        jour = lambda t: tuple(reversed(t["DATE_DEBUT"].split("/")))
+        kwh = max((t for t in tarifs if t["P_SOUSCRITE"] == "6"), key=jour)
+        prix_kwh, kwh_depuis = float(kwh["PART_VARIABLE_TTC"].replace(",", ".")), kwh["DATE_DEBUT"]
+    except Exception as erreur:
+        print(f"Tarif de l'électricité indisponible ({erreur}) : prix précédent conservé")
+        try:
+            avant = json.loads(SORTIE.read_text(encoding="utf-8").split("window.COUTS = ", 1)[1].rstrip().rstrip(";"))
+            prix_kwh, kwh_depuis = avant["prix"].get("kwh"), avant.get("kwh_depuis")
+        except Exception:
+            prix_kwh, kwh_depuis = None, None
 
     sortie = {
         "sources": {
             "consommation": "ADEME, Car Labelling (catalogue des voitures neuves), consommation mixte WLTP",
             "carburants": "DGCCRF, prix des carburants en France, flux instantané v2 (moyenne des stations)",
-            "electricite": f"CRE, tarif réglementé de vente d'électricité, option Base 6 kVA, prix TTC du kWh en vigueur depuis le {kwh['DATE_DEBUT']}",
+            "electricite": f"CRE, tarif réglementé de vente d'électricité, option Base 6 kVA, prix TTC du kWh en vigueur depuis le {kwh_depuis}",
         },
         "licence": "Licence Ouverte 2.0",
         "mise_a_jour": date.today().isoformat(),
         "versions_ademe": len(lignes),
-        "prix": {**{k: round(p[k], 3) for k in ("gazole", "e10", "sp95", "sp98") if p.get(k)}, "kwh": prix_kwh},
-        "kwh_depuis": kwh["DATE_DEBUT"],
+        "prix": {**{k: round(p[k], 3) for k in ("gazole", "e10", "sp95", "sp98") if p.get(k)}, **({"kwh": prix_kwh} if prix_kwh else {})},
+        "kwh_depuis": kwh_depuis,
         "prix_releve": (p.get("maj") or "")[:10],
         "stations": p.get("stations"),
         "pompe": POMPE,

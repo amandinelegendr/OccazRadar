@@ -21,7 +21,7 @@ Site : https://amandinelegendr.github.io/OccazRadar/ (GitHub Pages, branche `mai
 
 | Donnée | Producteur | Licence | Mise à jour |
 | --- | --- | --- | --- |
-| Annonces de voitures d'occasion | [leboncoin](https://www.leboncoin.fr/c/voitures), collectées par le groupe du 23/10/2026 au 05/11/2026 (489 753 annonces) | Site privé : annonces hors du dépôt, minimisées, seuls des agrégats sont publiés | Collecte unique |
+| Annonces de voitures d'occasion | [leboncoin](https://www.leboncoin.fr/c/voitures), collectées par le groupe du 23/10/2026 au 05/11/2026 (environ 490 000 annonces) | Site privé : annonces hors du dépôt, minimisées, seuls des agrégats sont publiés | Collecte unique |
 | Immatriculations de voitures | [SDES](https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=dataset&datasetId=682c30aad455a8571c7d00fe), répertoire statistique des véhicules routiers | Licence Ouverte 2.0 | Chaque semaine |
 | Population, revenu médian, ménages motorisés | Insee, [API Melodi](https://catalogue-donnees.insee.fr/fr/catalogue/recherche) (millésime 2023) | Licence Ouverte 2.0 | Chaque semaine |
 | Indice des prix des voitures d'occasion | Insee, série [011816549](https://www.insee.fr/fr/statistiques/serie/011816549) | Licence Ouverte 2.0 | Chaque jour |
