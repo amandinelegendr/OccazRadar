@@ -40,7 +40,7 @@ public static class Etude {
     var tous = new List<double>(prix);
     int[] h = new int[51]; foreach (var p in prix) h[Math.Min(50, (int)(p / 1000))]++;
     o.Append("\"prix\":{\"mediane\":" + J(Med(new List<double>(prix))) + ",\"q1\":" + J(Q(tous, .25)) + ",\"q3\":" + J(Q(tous, .75)) +
-      ",\"sous10k\":" + J(prix.Count(p => p <= 10000) / (double)N) + ",\"sous15k\":" + J(prix.Count(p => p <= 15000) / (double)N) +
+      ",\"sous10k\":" + J(prix.Count(p => p <= 10000) / (double)N) + ",\"sous13k\":" + J(prix.Count(p => p <= 13000) / (double)N) + ",\"sous15k\":" + J(prix.Count(p => p <= 15000) / (double)N) +
       ",\"tranches\":[" + string.Join(",", h) + "]},");
 
     // 2. Prix médian par âge (0 à 25 ans) et perte de valeur annuelle (régression du log du prix médian, de 3 à 15 ans)
