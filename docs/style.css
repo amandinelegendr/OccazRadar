@@ -409,7 +409,8 @@ details.saviez[open] .lien-detail { display: none; }
 /* Écrans tactiles : boutons et liens isolés d'au moins 44 px de haut (les liens dans le texte restent dans la ligne) */
 @media (pointer: coarse), (max-width: 720px) {
   button, select, input:not([type="range"]), .cta, .lbc, .onglets a { min-height: 44px; box-sizing: border-box; }
-  .cta-lien, .retirer, .pied nav a, .ruban a, .puces-guide a, .onglets a.marque { min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; }
+  .cta-lien, .pied nav a, .ruban a, .puces-guide a { display: inline-block; box-sizing: border-box; min-height: 44px; padding-block: 10px; line-height: 24px; }
+  .retirer, .onglets a.marque { min-height: 44px; box-sizing: border-box; }
   .retirer { padding-inline: 12px; }
   .ruban a { padding-inline: 6px; }
   details > summary { padding-block: 11px; }
