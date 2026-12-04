@@ -10,6 +10,10 @@
     utilitaire: '<path d="M5 17H2.5a.5.5 0 0 1-.5-.5V6a1 1 0 0 1 1-1h12.3a1 1 0 0 1 .8.4l3.3 4.6 2 .8a1 1 0 0 1 .6.9v4.8a.5.5 0 0 1-.5.5H19M9 17h6M15 5v6h5M5.5 9h6"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/>',
     coupe: '<path d="M5 17H2.5a.5.5 0 0 1-.5-.5v-2a1 1 0 0 1 .7-1l2.6-.8 3.8-3.2a2 2 0 0 1 1.3-.5h4.4a2 2 0 0 1 1.5.7l2.7 3.1 2.2.5a1 1 0 0 1 .8 1v2.2a.5.5 0 0 1-.5.5H19M9 17h6M6.5 12.6h12"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/>',
     sanspermis: '<path d="M7 17H5.5a.5.5 0 0 1-.5-.5V9.5A2.5 2.5 0 0 1 7.5 7h5.3a1 1 0 0 1 .8.4l3.6 5 1.2.4a1 1 0 0 1 .6.9v2.8a.5.5 0 0 1-.5.5H17M11 17h3M5 12h12.2M10.5 7v5"/><circle cx="9" cy="17" r="2"/><circle cx="15.5" cy="17" r="1.5"/>',
+    piece: '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.6a4.6 4.6 0 1 0 0 6.8M7 10.5h6.5M7 13.5h6.5"/>',
+    etiquette: '<path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"/><circle cx="7.5" cy="7.5" r="1.5"/>',
+    ville: '<path d="M3 21h18M5 21V10l4-2v13M9 21V4l6 3v14M15 21v-9l4 2v7"/><path d="M12 10v.01M12 13v.01M12 16v.01M17 17v.01"/>',
+    autoroute: '<path d="M8 3 4 21M16 3l4 18M12 4v2M12 10v3M12 17v3"/>',
     voiture: '<path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/>',
     billet: '<rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/>',
     bouclier: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',
@@ -53,14 +57,14 @@
   };
   const E = {
     '🚗': 'citadine', '🚘': 'berline', '🚙': 'suv', '🧳': 'break_', '👨‍👩‍👧': 'monospace', '🚐': 'utilitaire', '🏎': 'coupe', '🛺': 'sanspermis',
-    '💶': 'billet', '🧰': 'bouclier', '📊': 'graphique', '🔒': 'cadenas', '📚': 'livre', '📘': 'livre', '📖': 'livre', '💻': 'code',
+    '💶': 'etiquette', '💰': 'piece', '😎': 'volant', '🧰': 'bouclier', '📊': 'graphique', '🔒': 'cadenas', '📚': 'livre', '📘': 'livre', '📖': 'livre', '💻': 'code',
     '❓': 'aide', '🤷': 'aide', '⚖': 'balance', '❤': 'coeur', '✖': 'croix', '🔎': 'loupe', '💡': 'ampoule', '🏁': 'drapeau',
-    '🧾': 'facture', '🛣': 'route', '📉': 'baisse', '📈': 'hausse', '⛽': 'pompe', '⏱': 'chrono', '🦶': 'disque', '⚙': 'engrenage',
-    '🚦': 'volant', '🗣': 'bulle', '📜': 'document', '📅': 'calendrier', '💸': 'portefeuille', '💳': 'carte', '🏙': 'immeuble',
+    '🧾': 'facture', '🛣': 'autoroute', '📉': 'baisse', '📈': 'hausse', '⛽': 'pompe', '⏱': 'chrono', '🦶': 'disque', '⚙': 'engrenage',
+    '🚦': 'volant', '🗣': 'bulle', '📜': 'document', '📅': 'calendrier', '💸': 'portefeuille', '💳': 'carte', '🏙': 'ville',
     '⭐': 'etoile', '⚠': 'alerte', '↩': 'retour', '✅': 'valide', '🔧': 'cle'
   };
-  const PLEIN = new Set(['coeur', 'etoile']), VEHICULES = new Set(['citadine', 'berline', 'suv', 'break_', 'monospace', 'utilitaire', 'coupe', 'sanspermis']);
-  const svg = n => `<svg class="ic ic-${n}" viewBox="${VEHICULES.has(n) ? '1.5 3.5 21 17' : '0 0 24 24'}" aria-hidden="true" focusable="false"${PLEIN.has(n) ? ' fill="currentColor"' : ''}>${P[n]}</svg>`;
+  const PLEIN = new Set(['coeur', 'etoile']), VEHICULES = {citadine: 13.4, berline: 14, suv: 12.5, break_: 13, monospace: 12.5, utilitaire: 12, coupe: 14.3, sanspermis: 13}; // centre vertical du dessin
+  const svg = n => `<svg class="ic ic-${n}" viewBox="${n in VEHICULES ? `1.5 ${VEHICULES[n] - 10.5} 21 21` : '0 0 24 24'}" aria-hidden="true" focusable="false"${PLEIN.has(n) ? ' fill="currentColor"' : ''}>${P[n]}</svg>`;
   const convertir = racine => {
     if (!racine.querySelectorAll) return;
     const els = [...racine.querySelectorAll('.emo, .em')];

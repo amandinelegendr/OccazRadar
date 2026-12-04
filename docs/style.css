@@ -398,3 +398,6 @@ details.saviez[open] .lien-detail { display: none; }
 .choix .em .a-icone, .choix .em.a-icone { color: var(--accent); }
 .choix button.on .em { background: var(--accent); }
 .choix button.on .em .a-icone, .choix button.on .em.a-icone { color: var(--sur-accent, #fff); }
+/* Menu : icône un peu plus grande, centrée sur le texte */
+.onglets a:not(.marque) .a-icone { font-size: 19px; vertical-align: -4px; margin-right: 2px; }
+.onglets a:not(.marque) .a-icone .ic { stroke-width: 2; }
