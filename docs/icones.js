@@ -2,6 +2,14 @@
 // reçoit l'icône correspondante, y compris dans le contenu ajouté plus tard par les scripts de la page.
 (() => {
   const P = {
+    citadine: '<path d="M5 17H3.5a.5.5 0 0 1-.5-.5V13l2-4.6a1 1 0 0 1 .9-.6H13a1 1 0 0 1 .8.4l3.4 4.3 2.9.7a1 1 0 0 1 .9 1v2.3a.5.5 0 0 1-.5.5H19M9 17h6M3 12.5h14.5M10.5 7.8v4.7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/>',
+    berline: '<path d="M5 17H2.5a.5.5 0 0 1-.5-.5v-2.6a1 1 0 0 1 .7-1l1.8-.5 2.8-3.4a1 1 0 0 1 .8-.4h7.1a1 1 0 0 1 .8.4l2.9 3.4 2.4.5a1 1 0 0 1 .7 1v2.6a.5.5 0 0 1-.5.5H19M9 17h6M4.5 12.4h14M12 9v3.4"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/>',
+    suv: '<path d="M5 17H2.5a.5.5 0 0 1-.5-.5V12l1.6-5.3a1 1 0 0 1 1-.7H15a1 1 0 0 1 .8.4l3 4.6 2.4.6a1 1 0 0 1 .8 1v3.9a.5.5 0 0 1-.5.5H19M9 17h6M2.4 11h16.1M10 6v5"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/>',
+    break_: '<path d="M5 17H2.5a.5.5 0 0 1-.5-.5v-3.8l1-4.9a1 1 0 0 1 1-.8h10.6a1 1 0 0 1 .8.4l3.4 4.6 2.5.6a1 1 0 0 1 .7 1v2.9a.5.5 0 0 1-.5.5H19M9 17h6M2.6 12.5h16M8.5 7v5.5M13 7v5.5"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/>',
+    monospace: '<path d="M5 17H2.5a.5.5 0 0 1-.5-.5V8a2 2 0 0 1 2-2h8.6a2 2 0 0 1 1.4.6l5.5 5.4 1.8.6a1 1 0 0 1 .7 1v2.9a.5.5 0 0 1-.5.5H19M9 17h6M2 12h17.5M8 6v6M13 6v6"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/>',
+    utilitaire: '<path d="M5 17H2.5a.5.5 0 0 1-.5-.5V6a1 1 0 0 1 1-1h12.3a1 1 0 0 1 .8.4l3.3 4.6 2 .8a1 1 0 0 1 .6.9v4.8a.5.5 0 0 1-.5.5H19M9 17h6M15 5v6h5M5.5 9h6"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/>',
+    coupe: '<path d="M5 17H2.5a.5.5 0 0 1-.5-.5v-2a1 1 0 0 1 .7-1l2.6-.8 3.8-3.2a2 2 0 0 1 1.3-.5h4.4a2 2 0 0 1 1.5.7l2.7 3.1 2.2.5a1 1 0 0 1 .8 1v2.2a.5.5 0 0 1-.5.5H19M9 17h6M6.5 12.6h12"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/>',
+    sanspermis: '<path d="M7 17H5.5a.5.5 0 0 1-.5-.5V9.5A2.5 2.5 0 0 1 7.5 7h5.3a1 1 0 0 1 .8.4l3.6 5 1.2.4a1 1 0 0 1 .6.9v2.8a.5.5 0 0 1-.5.5H17M11 17h3M5 12h12.2M10.5 7v5"/><circle cx="9" cy="17" r="2"/><circle cx="15.5" cy="17" r="1.5"/>',
     voiture: '<path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/>',
     billet: '<rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/>',
     bouclier: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',
@@ -22,8 +30,9 @@
     hausse: '<path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/>',
     pompe: '<path d="M3 22h12M4 9h10M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 4 0V9.8a2 2 0 0 0-.6-1.4L18 5"/>',
     chrono: '<path d="M10 2h4M12 14l3-3"/><circle cx="12" cy="14" r="8"/>',
-    disque: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/>',
-    engrenage: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/>',
+    disque: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>',
+    engrenage: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 2v2M12 22v-2M17 20.7l-1-1.7M11 10.3 7 3.3M20.7 17l-1.7-1M3.3 7l1.7 1M14 12h8M2 12h2M20.7 7 19 8M3.3 17 5 16M17 3.3l-1 1.7M11 13.7l-4 6.9"/>',
+    cle: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/>',
     volant: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="2"/><path d="M12 14v8M10 12 2.5 10M14 12l7.5-2"/>',
     bulle: '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',
     document: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/>',
@@ -43,12 +52,12 @@
     parking: '<rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/>'
   };
   const E = {
-    '🚗': 'voiture', '🚘': 'voiture', '🚙': 'montagne', '🧳': 'valise', '👨‍👩‍👧': 'famille', '🚐': 'camion', '🏎': 'compteur', '🛺': 'parking',
+    '🚗': 'citadine', '🚘': 'berline', '🚙': 'suv', '🧳': 'break_', '👨‍👩‍👧': 'monospace', '🚐': 'utilitaire', '🏎': 'coupe', '🛺': 'sanspermis',
     '💶': 'billet', '🧰': 'bouclier', '📊': 'graphique', '🔒': 'cadenas', '📚': 'livre', '📘': 'livre', '📖': 'livre', '💻': 'code',
     '❓': 'aide', '🤷': 'aide', '⚖': 'balance', '❤': 'coeur', '✖': 'croix', '🔎': 'loupe', '💡': 'ampoule', '🏁': 'drapeau',
     '🧾': 'facture', '🛣': 'route', '📉': 'baisse', '📈': 'hausse', '⛽': 'pompe', '⏱': 'chrono', '🦶': 'disque', '⚙': 'engrenage',
     '🚦': 'volant', '🗣': 'bulle', '📜': 'document', '📅': 'calendrier', '💸': 'portefeuille', '💳': 'carte', '🏙': 'immeuble',
-    '⭐': 'etoile', '⚠': 'alerte', '↩': 'retour', '✅': 'valide', '🔧': 'engrenage'
+    '⭐': 'etoile', '⚠': 'alerte', '↩': 'retour', '✅': 'valide', '🔧': 'cle'
   };
   const PLEIN = new Set(['coeur', 'etoile']);
   const svg = n => `<svg class="ic ic-${n}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"${PLEIN.has(n) ? ' fill="currentColor"' : ''}>${P[n]}</svg>`;
