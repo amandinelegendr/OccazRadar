@@ -401,3 +401,8 @@ details.saviez[open] .lien-detail { display: none; }
 /* Menu : icône un peu plus grande, centrée sur le texte */
 .onglets a:not(.marque) .a-icone { font-size: 19px; vertical-align: -4px; margin-right: 2px; }
 .onglets a:not(.marque) .a-icone .ic { stroke-width: 2; }
+/* Phrase de confiance sous le verdict, note sous les coups de cœur */
+.confiance { font-size: 14px; color: var(--muted); margin: 6px 0 0; }
+.confiance .a-icone { color: var(--bas); margin-right: 2px; }
+.confiance a, .coeurs-note a { color: var(--accent); }
+.coeurs-note { text-align: center; font-size: 14px; color: var(--muted); margin: -8px auto 16px; max-width: 640px; }
