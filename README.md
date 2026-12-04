@@ -50,3 +50,5 @@ Code repris : contours des régions et départements de [france-geojson](https:/
 ## Données personnelles
 
 Voir [`DONNEES-PERSONNELLES.md`](DONNEES-PERSONNELLES.md) : ce qui est gardé, ce qui a été supprimé et pourquoi, droit des bases de données, AI Act, Data Act.
+
+**Référencement :** le temps de l'évaluation, toutes les pages portent `<meta name="robots" content="noindex">` : les moteurs de recherche ne les référencent pas, le site reste accessible par son lien. Motif : les annonces leboncoin relèvent du droit des bases de données ; l'exception d'enseignement et de recherche (CPI, art. L.342-3) suppose un public d'étudiants et d'enseignants, pas un site trouvable par tous. Après l'évaluation, retirer cette ligne de chaque page de `docs/`.
