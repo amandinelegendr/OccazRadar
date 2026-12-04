@@ -8,8 +8,10 @@ Sources, sans clé d'API, Licence Ouverte 2.0 :
 
 Pour chaque modèle du site (docs/modele-prix.js) et chaque carburant, consommation médiane des versions
 du catalogue ADEME portant ce nom de modèle. Les modèles qui ne sont plus vendus neufs n'y figurent pas :
-le site l'indique au lieu d'inventer une consommation. Les voitures électriques ne sont pas chiffrées
-(pas de prix public moyen de la recharge dans ces sources).
+le site l'indique au lieu d'inventer une consommation.
+- CRE, historique des tarifs réglementés de vente d'électricité (data.gouv.fr) : prix TTC du kWh, option Base,
+  6 kVA, en vigueur. Les voitures électriques sont chiffrées avec ce prix et leur consommation électrique
+  officielle (ADEME, Wh/km, convertie en kWh/100 km) : une recharge à domicile au tarif réglementé.
 
 Écrit docs/data/couts.js (window.COUTS), lu par le site.
 Utilisation : python scripts/extraction_couts.py
@@ -31,7 +33,8 @@ CARBURANTS = "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/pr
 # Énergie ADEME -> carburant des annonces ; carburant des annonces -> carburant à la pompe
 ENERGIES = {"ESSENCE": "Essence", "GAZOLE": "Diesel", "ESS+ELEC HNR": "Hybride", "GAZ+ELEC HNR": "Hybride",
             "ELEC+ESSENC HR": "Hybride rechargeable", "ELEC+GAZOLE HR": "Hybride rechargeable"}
-POMPE = {"Essence": "e10", "Diesel": "gazole", "Hybride": "e10", "Hybride rechargeable": "e10"}
+POMPE = {"Essence": "e10", "Diesel": "gazole", "Hybride": "e10", "Hybride rechargeable": "e10", "Électrique": "kwh"}
+ELECTRICITE = "https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Base.csv"
 MARQUES = {"mercedes benz": "mercedes", "land rover": "land rover", "ds": "ds", "alfa romeo": "alfa romeo"}
 
 
@@ -83,7 +86,7 @@ def main():
     par_marque = modeles_du_site()
 
     # Consommation ADEME
-    champs = "Marque,Modèle,Energie,Conso_vitesse_mixte_Min,Conso_vitesse_mixte_Max"
+    champs = "Marque,Modèle,Energie,Conso_vitesse_mixte_Min,Conso_vitesse_mixte_Max,Conso_elec_Min,Conso_elec_Max"
     url = ADEME + "?" + urllib.parse.urlencode({"size": 10000, "select": champs})
     lignes = []
     while url:
@@ -94,6 +97,10 @@ def main():
     for l in lignes:
         carb = ENERGIES.get(l.get("Energie"))
         bas, haut = l.get("Conso_vitesse_mixte_Min"), l.get("Conso_vitesse_mixte_Max")
+        if l.get("Energie") == "ELECTRIC":
+            # consommation électrique officielle en Wh/km -> kWh/100 km
+            carb, bas, haut = "Électrique", l.get("Conso_elec_Min") or l.get("Conso_elec_Max"), l.get("Conso_elec_Max")
+            bas, haut = bas and bas / 10, haut and haut / 10
         cle = rattacher(l.get("Marque"), l.get("Modèle"), par_marque)
         if not carb or not cle or not bas:
             continue
@@ -104,15 +111,26 @@ def main():
     params = {"select": "avg(gazole_prix) as gazole, avg(e10_prix) as e10, avg(sp95_prix) as sp95, avg(sp98_prix) as sp98, max(gazole_maj) as maj, count(*) as stations", "limit": 1}
     p = lire_json(CARBURANTS + "?" + urllib.parse.urlencode(params))["results"][0]
 
+    # Prix TTC du kWh au tarif réglementé (option Base, 6 kVA) en vigueur : la ligne la plus récente
+    with urllib.request.urlopen(ELECTRICITE, timeout=120) as reponse:
+        csv = reponse.read().decode("utf-8-sig").splitlines()
+    tete = csv[0].split(";")
+    tarifs = [dict(zip(tete, l.split(";"))) for l in csv[1:] if l.strip()]
+    jour = lambda t: tuple(reversed(t["DATE_DEBUT"].split("/")))
+    kwh = max((t for t in tarifs if t["P_SOUSCRITE"] == "6"), key=jour)
+    prix_kwh = float(kwh["PART_VARIABLE_TTC"].replace(",", "."))
+
     sortie = {
         "sources": {
             "consommation": "ADEME, Car Labelling (catalogue des voitures neuves), consommation mixte WLTP",
             "carburants": "DGCCRF, prix des carburants en France, flux instantané v2 (moyenne des stations)",
+            "electricite": f"CRE, tarif réglementé de vente d'électricité, option Base 6 kVA, prix TTC du kWh en vigueur depuis le {kwh['DATE_DEBUT']}",
         },
         "licence": "Licence Ouverte 2.0",
         "mise_a_jour": date.today().isoformat(),
         "versions_ademe": len(lignes),
-        "prix": {k: round(p[k], 3) for k in ("gazole", "e10", "sp95", "sp98") if p.get(k)},
+        "prix": {**{k: round(p[k], 3) for k in ("gazole", "e10", "sp95", "sp98") if p.get(k)}, "kwh": prix_kwh},
+        "kwh_depuis": kwh["DATE_DEBUT"],
         "prix_releve": (p.get("maj") or "")[:10],
         "stations": p.get("stations"),
         "pompe": POMPE,

@@ -416,3 +416,6 @@ details.saviez[open] .lien-detail { display: none; }
   details > summary { padding-block: 11px; }
   input[type="range"] { height: 44px; }
 }
+/* Crit'Air d'une hybride : à vérifier sur le site officiel */
+.critair.cverif { background: var(--surface); color: var(--accent); border: 1px dashed var(--accent); text-decoration: none; }
+.critair.cverif:hover { background: var(--accent); color: var(--sur-accent); }

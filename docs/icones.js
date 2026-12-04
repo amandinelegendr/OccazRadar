@@ -32,6 +32,7 @@
     route: '<circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/>',
     baisse: '<path d="m22 17-8.5-8.5-5 5L2 7"/><path d="M16 17h6v-6"/>',
     hausse: '<path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/>',
+    eclair: '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
     pompe: '<path d="M3 22h12M4 9h10M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 4 0V9.8a2 2 0 0 0-.6-1.4L18 5"/>',
     chrono: '<path d="M10 2h4M12 14l3-3"/><circle cx="12" cy="14" r="8"/>',
     disque: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>',
@@ -59,7 +60,7 @@
     '🚗': 'citadine', '🚘': 'berline', '🚙': 'suv', '🧳': 'break_', '👨‍👩‍👧': 'monospace', '🚐': 'utilitaire', '🏎': 'coupe', '🛺': 'sanspermis',
     '💶': 'etiquette', '💰': 'piece', '😎': 'volant', '🧰': 'bouclier', '📊': 'graphique', '🔒': 'cadenas', '📚': 'livre', '📘': 'livre', '📖': 'livre', '💻': 'code',
     '❓': 'aide', '🤷': 'aide', '⚖': 'balance', '❤': 'coeur', '✖': 'croix', '🔎': 'loupe', '💡': 'ampoule', '🏁': 'drapeau',
-    '🧾': 'facture', '🛣': 'autoroute', '📉': 'baisse', '📈': 'hausse', '⛽': 'pompe', '⏱': 'chrono', '🦶': 'disque', '⚙': 'engrenage',
+    '🧾': 'facture', '🛣': 'autoroute', '📉': 'baisse', '📈': 'hausse', '⛽': 'pompe', '⚡': 'eclair', '⏱': 'chrono', '🦶': 'disque', '⚙': 'engrenage',
     '🚦': 'volant', '🗣': 'bulle', '📜': 'document', '📅': 'calendrier', '💸': 'portefeuille', '💳': 'carte', '🏙': 'ville',
     '⭐': 'etoile', '⚠': 'alerte', '↩': 'retour', '✅': 'valide', '🔧': 'cle'
   };

@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400..800&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="style.css?v=202612041837">
+<link rel="stylesheet" href="style.css?v=202612041840">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -100,13 +100,13 @@
     <a href="mentions-legales.html"><span class="emo" aria-hidden="true">⚖️</span> Mentions légales</a>
     <a href="https://github.com/amandinelegendr/OccazRadar" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
   </nav>
-</div></div></footer><script src="modele-prix.js?v=202612041837"></script>
-<script src="lbc-modeles.js?v=202612041837"></script>
-<script src="photos.js?v=202612041837"></script>
-<script src="generations.js?v=202612041837"></script>
+</div></div></footer><script src="modele-prix.js?v=202612041840"></script>
+<script src="lbc-modeles.js?v=202612041840"></script>
+<script src="photos.js?v=202612041840"></script>
+<script src="generations.js?v=202612041840"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/couts.js"></script>
-<script src="commun.js?v=202612041837"></script>
+<script src="commun.js?v=202612041840"></script>
 <script>
 
 // ============ Questionnaire : proposer les voitures idéales ============
@@ -310,11 +310,14 @@ function critair(c) {
   if (c.g.sansPermis) return null;
   const carb = c.carb || Object.entries(c.g.carbus || {}).sort((a, b) => b[1] - a[1])[0]?.[0], y = c.y;
   if (carb === 'Électrique') return 0;
-  if (carb === 'Hybride rechargeable' || carb === 'GPL / GNV') return 1;
+  // hybride : essence ou diesel selon le moteur, que l'annonce ne précise pas → à vérifier sur le site officiel
+  if (carb === 'Hybride' || carb === 'Hybride rechargeable') return 'verif';
+  if (carb === 'GPL / GNV') return 1;
   if (carb === 'Diesel') return y >= 2011 ? 2 : y >= 2006 ? 3 : y >= 2001 ? 4 : y >= 1997 ? 5 : 'nc';
   return y >= 2011 ? 1 : y >= 2006 ? 2 : y >= 1997 ? 3 : 'nc';
 }
 const vignette = c => { const n = critair(c); if (n == null) return '';
+  if (n === 'verif') return `<a class="critair cverif" href="https://www.certificat-air.gouv.fr/" target="_blank" rel="noopener" title="Hybride essence ou diesel : la vignette dépend du moteur. Vérifiez-la sur le site officiel.">Crit'Air à vérifier</a>`;
   return `<span class="critair c${n}" title="Vignette Crit'Air estimée d'après le carburant et l'année de première immatriculation">${n === 'nc' ? 'Non classée' : "Crit'Air " + n}</span>`; };
 const entete = c => `<h3>${esc(c.marque)} ${esc(c.modele)}</h3>
     <div class="an">${c.y}${c.carb ? ' · ' + esc(c.carb.toLowerCase()) : ''} · environ ${NF.format(c.km)} km ${vignette(c)}</div>
@@ -427,7 +430,7 @@ const euroMois = v =>NF.format(Math.round(v / 5) * 5) + ' €/mois';
 function blocCout(u) {
   if (!u) return '';
   const carbu = u.carbMois != null
-    ? `<div class="ligne"><span><span class="emo" aria-hidden="true">⛽</span> Carburant</span><b>${euroMois(u.carbMois)}</b></div><small>${u.conso.toLocaleString('fr-FR')} L/100 km${u.estime ? ' (estimation)' : ''} × ${u.prixL.toLocaleString('fr-FR', {minimumFractionDigits: 2, maximumFractionDigits: 2})} €/L</small>`
+    ? (el => `<div class="ligne"><span><span class="emo" aria-hidden="true">${el ? '⚡' : '⛽'}</span> ${el ? 'Recharge' : 'Carburant'}</span><b>${euroMois(u.carbMois)}</b></div><small>${u.conso.toLocaleString('fr-FR')} ${el ? 'kWh' : 'L'}/100 km${u.estime ? ' (estimation)' : ''} × ${u.prixL.toLocaleString('fr-FR', {minimumFractionDigits: 2, maximumFractionDigits: el ? 4 : 2})} €/${el ? 'kWh, tarif réglementé' : 'L'}</small>`)(u.carb === 'Électrique')
     : `<div class="ligne"><span><span class="emo" aria-hidden="true">⛽</span> Carburant</span><b>non chiffré</b></div><small>${u.carb === 'Électrique' ? 'recharge non chiffrée' : 'consommation inconnue'}</small>`;
   const perte = u.perteMois != null ? `<div class="ligne"><span><span class="emo" aria-hidden="true">📉</span> Perte de valeur</span><b>${euroMois(u.perteMois)}</b></div><small>elle vaudra environ ${eur(u.dans3)} dans 3 ans</small>` : '';
   return `<div class="cout"><div class="cout-titre"><span class="emo" aria-hidden="true">💸</span> Ce qu'elle vous coûtera vraiment</div>${carbu}${perte}
@@ -490,6 +493,6 @@ function saviezVous() {
 }
 saviezVous();
 </script>
-<script src="icones.js?v=202612041837"></script>
+<script src="icones.js?v=202612041840"></script>
 </body>
 </html>

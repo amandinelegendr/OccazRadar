@@ -68,7 +68,7 @@ function afficherMaj() {
   el.innerHTML = [
     `Cotes calculées sur ${NF.format(M.n)} annonces leboncoin collectées ${esc(M.periode)}` + (I ? `, actualisées avec l'<a href="https://www.insee.fr/fr/statistiques/serie/${I.source.match(/\d{9}/)?.[0] || ''}" target="_blank" rel="noopener">indice Insee des prix des voitures d'occasion</a> (dernier mois publié : ${mois(I.dernier.mois)}, ${ev >= 0 ? '+' : '−'}${pc(Math.abs(ev), 1)} depuis ${mois(I.reference.mois)})` : '') + '.',
     R ? `Rappels constructeurs : <a href="https://rappel.conso.gouv.fr" target="_blank" rel="noopener">RappelConso</a>, mis à jour le ${jour(R.mise_a_jour)}.` : null,
-    window.COUTS ? `Coût d'usage : consommation officielle <a href="https://data.ademe.fr/datasets/ademe-car-labelling" target="_blank" rel="noopener">ADEME</a> et prix moyen des carburants de ${NF.format(window.COUTS.stations)} stations (<a href="https://www.prix-carburants.gouv.fr" target="_blank" rel="noopener">prix-carburants.gouv.fr</a>) au ${jour(window.COUTS.prix_releve)}.` : null,
+    window.COUTS ? `Coût d'usage : consommation officielle <a href="https://data.ademe.fr/datasets/ademe-car-labelling" target="_blank" rel="noopener">ADEME</a> et prix moyen des carburants de ${NF.format(window.COUTS.stations)} stations (<a href="https://www.prix-carburants.gouv.fr" target="_blank" rel="noopener">prix-carburants.gouv.fr</a>) au ${jour(window.COUTS.prix_releve)}${window.COUTS.prix.kwh ? ' ; recharge au tarif réglementé d’électricité (<a href="https://www.data.gouv.fr/datasets/historique-des-tarifs-reglementes-de-vente-delectricite-pour-les-consommateurs-residentiels" target="_blank" rel="noopener">CRE</a>)' : ''}.` : null,
   ].filter(Boolean).join(' ');
 }
 afficherMaj();
