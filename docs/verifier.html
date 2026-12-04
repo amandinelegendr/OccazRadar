@@ -7,8 +7,20 @@
 <title>Occaz'Radar · Vérifier le prix d'une annonce</title>
 <link rel="icon" href="logo.svg?v=indigo" type="image/svg+xml">
 <meta name="description" content="Le prix de cette voiture d'occasion est-il bon ? Comparez-le en quelques secondes à des centaines de milliers d'annonces leboncoin : prix moyen, bonne affaire, trop cher.">
-<link rel="stylesheet" href="polices/polices.css?v=202612041908">
-<link rel="stylesheet" href="style.css?v=202612041908">
+<link rel="canonical" href="https://amandinelegendr.github.io/OccazRadar/verifier.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Occaz'Radar">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://amandinelegendr.github.io/OccazRadar/verifier.html">
+<meta property="og:title" content="Occaz'Radar · Vérifier le prix d'une annonce">
+<meta property="og:description" content="Le prix de cette voiture d'occasion est-il bon ? Comparez-le en quelques secondes à des centaines de milliers d'annonces leboncoin : prix moyen, bonne affaire, trop cher.">
+<meta property="og:image" content="https://amandinelegendr.github.io/OccazRadar/partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Occaz'Radar : votre voiture d'occasion, sans vous faire avoir">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="polices/polices.css?v=202612041913">
+<link rel="stylesheet" href="style.css?v=202612041913">
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><div>
@@ -22,7 +34,7 @@
 
   <header class="hero">
     <h1>Ce prix est-il <span>bon</span> ?</h1>
-    <p id="chapo"></p>
+    <p id="chapo">Nous comparons son prix à environ 490 000 annonces de voitures d'occasion.</p>
   </header>
 
   <section class="outil" aria-label="Vérifier un prix">
@@ -83,13 +95,12 @@
     <a href="mentions-legales.html"><span class="emo" aria-hidden="true">⚖️</span> Mentions légales</a>
     <a href="https://github.com/amandinelegendr/OccazRadar" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">💻</span> Code</a>
   </nav>
-</div></div></footer><script src="modele-prix.js?v=202612041908"></script>
-<script src="lbc-modeles.js?v=202612041908"></script>
+</div></div></footer><script src="modele-prix.js?v=202612041913"></script>
+<script src="lbc-modeles.js?v=202612041913"></script>
 <script src="data/indice_prix.js"></script>
 <script src="data/rappels.js"></script>
-<script src="commun.js?v=202612041908"></script>
+<script src="commun.js?v=202612041913"></script>
 <script>
-$('#chapo').textContent = `Nous comparons son prix à ${NF.format(arrondi(M.n, 1000))} annonces de voitures d'occasion.`;
 
 // ============ Estimation du prix (même méthode que l'outil de construction) ============
 const marques = [...new Set(Object.keys(G).filter(k => k !== '*').map(k => k.split('|')[0]))].sort((a, b) => a.localeCompare(b, 'fr'));
@@ -361,6 +372,6 @@ remplirMarques();
 preRemplir();
 rappel();
 </script>
-<script src="icones.js?v=202612041908"></script>
+<script src="icones.js?v=202612041913"></script>
 </body>
 </html>
