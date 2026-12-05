@@ -3,8 +3,8 @@ window.RAPPELS = {
  "source": "RappelConso (DGCCRF), jeu « RappelConso V2 - Rappels de produits », sous-catégorie « automobiles, motos, scooters »",
  "jeu_de_donnees": "https://data.economie.gouv.fr/explore/dataset/rappelconso-v2-gtin-espaces/",
  "licence": "Licence Ouverte 2.0",
- "mise_a_jour": "2026-12-04",
- "fiches_lues": 1838,
+ "mise_a_jour": "2026-12-05",
+ "fiches_lues": 1841,
  "rappels": [
   {
    "fiche": "sr/03273/26",
@@ -17,30 +17,6 @@ window.RAPPELS = {
    "motif": "des boulons défectueux sur les roues peuvent provoquer la rupture de l'écrou de roue à verrouillage central. en conséquence, la roue pourrait se détacher, augmentant le risque d'accidents et de blessures.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50109/rapex"
-  },
-  {
-   "fiche": "sr/03073/26",
-   "date": "2026-11-27",
-   "modeles": "boxer ng véhicule utilitaire léger. niv : vf3ydg8f9tg054052 - vf3ydt6f7vmd45765.",
-   "fabrication": [
-    2025,
-    2026
-   ],
-   "motif": "sur les véhicules équipés d'un moteur diesel de 2,2 l, un serrage insuffisant de l'amortisseur de pression de carburant peut créer une lacune dans l'assemblage et provoquer une fuite de diesel du système de carburant. si le combustible qui fuit entre en contact avec une source d'allumage, il pourrait s'enflammer et provoquer un incendie.",
-   "risque": "incendie",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50096/rapex"
-  },
-  {
-   "fiche": "sr/03066/26",
-   "date": "2026-11-27",
-   "modeles": "jumper ng véhicule utilitaire léger. niv : vf7ycf6f5tg053561 - vf7ydt6fxvmd44074.",
-   "fabrication": [
-    2025,
-    2026
-   ],
-   "motif": "sur les véhicules équipés d'un moteur diesel de 2,2 l, un serrage insuffisant de l'amortisseur de pression de carburant peut créer une lacune dans l'assemblage et provoquer une fuite de diesel du système de carburant. si le combustible qui fuit entre en contact avec une source d'allumage, il pourrait s'enflammer et provoquer un incendie.",
-   "risque": "incendie",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50095/rapex"
   },
   {
    "fiche": "sr/03091/26",
@@ -77,18 +53,6 @@ window.RAPPELS = {
    "motif": "la pénétration d'humidité dans la zone du crémaillère de direction peut provoquer la corrosion d'un boulon du crémaillère de direction. en conséquence, le boulon pourrait se fracturer et entraîner une perte de la capacité de direction, augmentant ainsi le risque d'accident.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50099/rapex"
-  },
-  {
-   "fiche": "sr/03006/26",
-   "date": "2026-11-27",
-   "modeles": "208 v2 - ice, mhev voiture particulière. niv : vr3uphpy5s5133316 - vr3uphpx6t5049191.",
-   "fabrication": [
-    2026,
-    2026
-   ],
-   "motif": "le liquide de refroidissement utilisé peut ne pas être compatible avec le système de refroidissement du véhicule. au fil du temps, cela pourrait causer de la corrosion, des blocages, des dommages aux tuyaux et aux joints, ainsi que des fuites de liquide de refroidissement, ce qui réduirait les performances de refroidissement et pourrait provoquer une surchauffe du moteur ou des composants hybrides",
-   "risque": "incendie",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50090/rapex"
   },
   {
    "fiche": "sr/03450/26",
@@ -149,18 +113,6 @@ window.RAPPELS = {
    "motif": "l'ancrage de la ceinture de sécurité avant peut se désaligner ou se détacher. si un accident se produit, cela peut augmenter le risque de blessures.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49918/rapex"
-  },
-  {
-   "fiche": "or/00115/26",
-   "date": "2026-11-19",
-   "modeles": "3008 v3, 5008 v3 voiture particulière.",
-   "fabrication": [
-    2025,
-    2025
-   ],
-   "motif": "certains véhicules ont été immatriculés avec des pneumatiques de la classe a+, tandis que les pneumatiques effectivement montés sont de la classe b. par conséquent, les émissions de co2 déclarées dans le certificat de conformité, qui sont liées à la classe de pneumatique, sont incorrectes. la classe de pneumatique a un impact sur la résistance au roulement et affecte donc les émissions de co2. les",
-   "risque": "environnement",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50088/rapex"
   },
   {
    "fiche": "sr/02351/26",
@@ -307,6 +259,30 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49885/rapex"
   },
   {
+   "fiche": "sr/03073/26",
+   "date": "2026-10-30",
+   "modeles": "boxer ng véhicule utilitaire léger. niv : vf3ydg8f9tg054052 - vf3ydt6f7vmd45765.",
+   "fabrication": [
+    2025,
+    2026
+   ],
+   "motif": "sur les véhicules équipés d'un moteur diesel de 2,2 l, un serrage insuffisant de l'amortisseur de pression de carburant peut créer une lacune dans l'assemblage et provoquer une fuite de diesel du système de carburant. si le combustible qui fuit entre en contact avec une source d'allumage, il pourrait s'enflammer et provoquer un incendie.",
+   "risque": "incendie",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50096/rapex"
+  },
+  {
+   "fiche": "sr/03066/26",
+   "date": "2026-10-30",
+   "modeles": "jumper ng véhicule utilitaire léger. niv : vf7ycf6f5tg053561 - vf7ydt6fxvmd44074.",
+   "fabrication": [
+    2025,
+    2026
+   ],
+   "motif": "sur les véhicules équipés d'un moteur diesel de 2,2 l, un serrage insuffisant de l'amortisseur de pression de carburant peut créer une lacune dans l'assemblage et provoquer une fuite de diesel du système de carburant. si le combustible qui fuit entre en contact avec une source d'allumage, il pourrait s'enflammer et provoquer un incendie.",
+   "risque": "incendie",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50095/rapex"
+  },
+  {
    "fiche": "sr/02287/26",
    "date": "2026-10-26",
    "modeles": "q3 voiture de tourisme.",
@@ -389,6 +365,30 @@ window.RAPPELS = {
    "motif": "des fissures dans la conduite de carburant pourraient entraîner une fuite de carburant au-dessus des systèmes de post-traitement des gaz d'échappement. si le carburant qui fuit entre en contact avec des composants chauds, il pourrait s'enflammer et provoquer un incendie du véhicule.",
    "risque": "incendie",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49928/rapex"
+  },
+  {
+   "fiche": "sr/03006/26",
+   "date": "2026-10-23",
+   "modeles": "208 v2 - ice, mhev voiture particulière. niv : vr3uphpy5s5133316 - vr3uphpx6t5049191.",
+   "fabrication": [
+    2026,
+    2026
+   ],
+   "motif": "le liquide de refroidissement utilisé peut ne pas être compatible avec le système de refroidissement du véhicule. au fil du temps, cela pourrait causer de la corrosion, des blocages, des dommages aux tuyaux et aux joints, ainsi que des fuites de liquide de refroidissement, ce qui réduirait les performances de refroidissement et pourrait provoquer une surchauffe du moteur ou des composants hybrides",
+   "risque": "incendie",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50090/rapex"
+  },
+  {
+   "fiche": "or/00115/26",
+   "date": "2026-10-23",
+   "modeles": "3008 v3, 5008 v3 voiture particulière.",
+   "fabrication": [
+    2025,
+    2025
+   ],
+   "motif": "certains véhicules ont été immatriculés avec des pneumatiques de la classe a+, tandis que les pneumatiques effectivement montés sont de la classe b. par conséquent, les émissions de co2 déclarées dans le certificat de conformité, qui sont liées à la classe de pneumatique, sont incorrectes. la classe de pneumatique a un impact sur la résistance au roulement et affecte donc les émissions de co2. les",
+   "risque": "environnement",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50088/rapex"
   },
   {
    "fiche": "sr/01577/26",
@@ -602,18 +602,6 @@ window.RAPPELS = {
    "motif": "un module défectueux a été installé dans la batterie haute tension, ce qui peut provoquer une surchauffe et provoquer un incendie.",
    "risque": "incendie",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49895/rapex"
-  },
-  {
-   "fiche": "sr/01939/26",
-   "date": "2026-09-04",
-   "modeles": "duster iii, bigster voiture de tourisme.",
-   "fabrication": [
-    2026,
-    2026
-   ],
-   "motif": "les ressorts de suspension arrière peuvent ne pas avoir été fabriqués avec les dimensions requises, ce qui pourrait provoquer la rupture du ressort arrière gauche ou droit. si cela se produit, le véhicule peut s'affaisser et le ressort cassé peut tomber sur la route, ce qui augmente le risque d'accident pour les occupants du véhicule et les autres usagers de la route.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49888/rapex"
   },
   {
    "fiche": "sr/00586/25",
@@ -1424,6 +1412,18 @@ window.RAPPELS = {
    "motif": "le propulseur dans l'airbag du conducteur peut se détériorer avec le temps. si les airbags se déploient, des fragments du gonfleur pourraient blesser les occupants du véhicule.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49891/rapex"
+  },
+  {
+   "fiche": "sr/01939/26",
+   "date": "2026-07-03",
+   "modeles": "duster iii, bigster voiture de tourisme.",
+   "fabrication": [
+    2026,
+    2026
+   ],
+   "motif": "les ressorts de suspension arrière peuvent ne pas avoir été fabriqués avec les dimensions requises, ce qui pourrait provoquer la rupture du ressort arrière gauche ou droit. si cela se produit, le véhicule peut s'affaisser et le ressort cassé peut tomber sur la route, ce qui augmente le risque d'accident pour les occupants du véhicule et les autres usagers de la route.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49888/rapex"
   },
   {
    "fiche": "sr/00934/26",
@@ -11999,8 +11999,8 @@ window.RAPPELS = {
    993
   ],
   "Audi|A6": [
+   58,
    59,
-   60,
    126,
    181,
    211,
@@ -12052,13 +12052,13 @@ window.RAPPELS = {
    832
   ],
   "Audi|Q2": [
-   14,
+   10,
    925
   ],
   "Audi|Q3": [
-   5,
-   13,
-   25,
+   3,
+   9,
+   23,
    160,
    605,
    665,
@@ -12070,7 +12070,7 @@ window.RAPPELS = {
    981
   ],
   "Audi|Q5": [
-   100,
+   99,
    126,
    193,
    213,
@@ -12085,7 +12085,7 @@ window.RAPPELS = {
    1012
   ],
   "Audi|Q7": [
-   60,
+   59,
    160,
    253,
    332,
@@ -12100,7 +12100,7 @@ window.RAPPELS = {
    1006
   ],
   "Audi|Q8": [
-   60,
+   59,
    160,
    253,
    317,
@@ -12158,7 +12158,7 @@ window.RAPPELS = {
   ],
   "Bmw|Serie 1": [
    42,
-   118
+   117
   ],
   "Bmw|Serie 3": [
    42,
@@ -12215,8 +12215,8 @@ window.RAPPELS = {
   ],
   "Bmw|X3": [
    34,
-   82,
-   109,
+   81,
+   108,
    198,
    201,
    203,
@@ -12334,9 +12334,9 @@ window.RAPPELS = {
    218
   ],
   "Citroen|Berlingo": [
-   69,
-   77,
-   101,
+   68,
+   76,
+   100,
    178,
    182,
    223,
@@ -12373,10 +12373,10 @@ window.RAPPELS = {
    807
   ],
   "Citroen|C3": [
-   7,
+   4,
+   56,
    57,
-   58,
-   77,
+   76,
    238,
    276,
    279,
@@ -12399,9 +12399,9 @@ window.RAPPELS = {
    1081
   ],
   "Citroen|C3 Aircross": [
+   56,
    57,
-   58,
-   77,
+   76,
    171,
    238,
    240,
@@ -12414,10 +12414,10 @@ window.RAPPELS = {
    735
   ],
   "Citroen|C4": [
-   58,
-   77,
-   79,
-   101,
+   57,
+   76,
+   78,
+   100,
    221,
    240,
    244,
@@ -12446,7 +12446,7 @@ window.RAPPELS = {
    1090
   ],
   "Citroen|C4 Picasso": [
-   77,
+   76,
    276,
    279,
    575,
@@ -12458,8 +12458,8 @@ window.RAPPELS = {
    1082
   ],
   "Citroen|C5": [
-   69,
-   77,
+   68,
+   76,
    171,
    230,
    260,
@@ -12486,7 +12486,7 @@ window.RAPPELS = {
    1076
   ],
   "Citroen|Ds4": [
-   80,
+   79,
    498,
    682,
    735,
@@ -12495,21 +12495,21 @@ window.RAPPELS = {
    1082
   ],
   "Citroen|Ds5": [
-   80,
+   79,
    498,
    735,
    767
   ],
   "Citroen|Jumper": [
-   2,
+   18,
    22,
    205,
    276,
    792
   ],
   "Citroen|Jumpy": [
-   69,
-   101,
+   68,
+   100,
    163,
    182,
    231,
@@ -12551,7 +12551,7 @@ window.RAPPELS = {
    1092
   ],
   "Citroen|Spacetourer": [
-   101,
+   100,
    163,
    248,
    259,
@@ -12589,7 +12589,7 @@ window.RAPPELS = {
    1046
   ],
   "Dacia|Duster": [
-   50,
+   118,
    129,
    130,
    131,
@@ -12622,8 +12622,8 @@ window.RAPPELS = {
    1068
   ],
   "Ds|Ds3": [
-   78,
-   103,
+   77,
+   102,
    187,
    277,
    297,
@@ -12641,7 +12641,7 @@ window.RAPPELS = {
   ],
   "Ds|Ds4": [
    36,
-   78,
+   77,
    153,
    183,
    209,
@@ -12653,8 +12653,8 @@ window.RAPPELS = {
    528
   ],
   "Ds|Ds7": [
-   78,
-   108,
+   77,
+   107,
    124,
    173,
    183,
@@ -12689,7 +12689,7 @@ window.RAPPELS = {
    828
   ],
   "Fiat|Panda": [
-   89,
+   88,
    192,
    296
   ],
@@ -12698,13 +12698,13 @@ window.RAPPELS = {
    524
   ],
   "Fiat|Ulysse": [
-   93,
+   92,
    307,
    367,
    577
   ],
   "Ford|C-max": [
-   15,
+   11,
    902,
    1045
   ],
@@ -12715,11 +12715,11 @@ window.RAPPELS = {
    910
   ],
   "Ford|Explorer": [
-   16,
+   12,
    41,
+   53,
    54,
    55,
-   56,
    220,
    287,
    401,
@@ -12735,7 +12735,7 @@ window.RAPPELS = {
    1022
   ],
   "Ford|Focus": [
-   15,
+   11,
    224,
    406,
    461,
@@ -12758,7 +12758,7 @@ window.RAPPELS = {
    910
   ],
   "Ford|Galaxy": [
-   15,
+   11,
    662,
    838,
    900,
@@ -12770,8 +12770,8 @@ window.RAPPELS = {
    901
   ],
   "Ford|Kuga": [
-   15,
-   104,
+   11,
+   103,
    184,
    233,
    406,
@@ -12784,14 +12784,14 @@ window.RAPPELS = {
    1045
   ],
   "Ford|Mondeo": [
-   15,
+   11,
    900,
    904,
    1045
   ],
   "Ford|Puma": [
    40,
-   99,
+   98,
    406,
    660,
    838,
@@ -12799,7 +12799,7 @@ window.RAPPELS = {
    909
   ],
   "Ford|S-max": [
-   15,
+   11,
    662,
    838,
    904,
@@ -12807,10 +12807,10 @@ window.RAPPELS = {
    1045
   ],
   "Ford|Tourneo": [
-   31,
+   29,
    32,
    40,
-   99,
+   98,
    295,
    362
   ],
@@ -12819,7 +12819,7 @@ window.RAPPELS = {
    554
   ],
   "Honda|Civic": [
-   90,
+   89,
    125,
    132,
    245,
@@ -12831,7 +12831,7 @@ window.RAPPELS = {
    554
   ],
   "Honda|Cr-v": [
-   102,
+   101,
    125,
    245,
    328,
@@ -12842,7 +12842,7 @@ window.RAPPELS = {
    942
   ],
   "Honda|Hr-v": [
-   90,
+   89,
    245,
    428
   ],
@@ -12855,7 +12855,7 @@ window.RAPPELS = {
    552
   ],
   "Hyundai|Coupe": [
-   65
+   64
   ],
   "Hyundai|I10": [
    194,
@@ -12864,7 +12864,7 @@ window.RAPPELS = {
    505
   ],
   "Hyundai|I20": [
-   28,
+   26,
    265,
    325,
    655
@@ -12879,8 +12879,8 @@ window.RAPPELS = {
    655
   ],
   "Hyundai|Ioniq": [
-   29,
-   111,
+   27,
+   110,
    151,
    324,
    501,
@@ -12900,7 +12900,7 @@ window.RAPPELS = {
    731
   ],
   "Hyundai|Santa Fe": [
-   11,
+   8,
    127,
    392,
    435,
@@ -12909,7 +12909,7 @@ window.RAPPELS = {
    847
   ],
   "Hyundai|Tucson": [
-   74,
+   73,
    339,
    448,
    493,
@@ -12926,15 +12926,15 @@ window.RAPPELS = {
   ],
   "Jaguar|E-pace": [
    44,
-   94,
-   115,
+   93,
+   114,
    315,
    592,
    784
   ],
   "Jaguar|F-pace": [
    45,
-   115,
+   114,
    152,
    315,
    372,
@@ -12951,7 +12951,7 @@ window.RAPPELS = {
   ],
   "Jaguar|Xf": [
    45,
-   52,
+   51,
    152,
    315,
    372,
@@ -12961,7 +12961,7 @@ window.RAPPELS = {
    886
   ],
   "Jeep|Cherokee": [
-   114,
+   113,
    941
   ],
   "Jeep|Grand  Cherokee": [
@@ -12973,13 +12973,13 @@ window.RAPPELS = {
    386
   ],
   "Jeep|Wrangler": [
-   72,
+   71,
    195,
    473,
    663
   ],
   "Kia|Carens": [
-   63
+   62
   ],
   "Kia|Carnival": [
    687
@@ -12992,12 +12992,12 @@ window.RAPPELS = {
    745
   ],
   "Kia|Optima": [
-   51,
+   50,
    351,
    490
   ],
   "Kia|Picanto": [
-   62,
+   61,
    137,
    142
   ],
@@ -13026,8 +13026,8 @@ window.RAPPELS = {
    745
   ],
   "Kia|Sportage": [
-   64,
-   113,
+   63,
+   112,
    349,
    398,
    490,
@@ -13047,10 +13047,10 @@ window.RAPPELS = {
    237
   ],
   "Land Rover|Defender": [
-   30,
+   28,
    49,
-   73,
-   86,
+   72,
+   85,
    371,
    374,
    462,
@@ -13061,12 +13061,12 @@ window.RAPPELS = {
    747
   ],
   "Land Rover|Discovery": [
-   19,
-   20,
-   21,
-   30,
+   15,
+   16,
+   17,
+   28,
    49,
-   53,
+   52,
    371,
    478,
    485,
@@ -13078,13 +13078,13 @@ window.RAPPELS = {
    891
   ],
   "Land Rover|Range Rover": [
-   19,
-   20,
-   21,
-   27,
-   30,
+   15,
+   16,
+   17,
+   25,
+   28,
    49,
-   91,
+   90,
    180,
    306,
    330,
@@ -13116,7 +13116,7 @@ window.RAPPELS = {
    429
   ],
   "Lexus|Nx": [
-   3,
+   1,
    140,
    443
   ],
@@ -13275,7 +13275,7 @@ window.RAPPELS = {
    979
   ],
   "Mercedes|Sl": [
-   112,
+   111,
    326,
    464,
    467,
@@ -13338,20 +13338,20 @@ window.RAPPELS = {
    954
   ],
   "Mini|Countryman": [
-   75,
-   87,
-   92,
-   117,
+   74,
+   86,
+   91,
+   116,
    310,
    321,
    525
   ],
   "Mini|Mini": [
-   117,
+   116,
    525
   ],
   "Mitsubishi|Colt": [
-   17
+   13
   ],
   "Mitsubishi|Eclipse": [
    780
@@ -13384,7 +13384,7 @@ window.RAPPELS = {
    854
   ],
   "Nissan|Qashqai": [
-   26,
+   24,
    33,
    246,
    854
@@ -13408,7 +13408,7 @@ window.RAPPELS = {
    298
   ],
   "Opel|Combo": [
-   106,
+   105,
    177,
    388,
    760,
@@ -13416,7 +13416,7 @@ window.RAPPELS = {
    1036
   ],
   "Opel|Corsa": [
-   106,
+   105,
    291,
    482,
    610,
@@ -13427,14 +13427,14 @@ window.RAPPELS = {
    761
   ],
   "Opel|Crossland X": [
-   106,
+   105,
    1036
   ],
   "Opel|Frontera": [
    191
   ],
   "Opel|Grandland X": [
-   106,
+   105,
    156,
    159,
    234,
@@ -13477,8 +13477,8 @@ window.RAPPELS = {
    298
   ],
   "Opel|Zafira": [
+   105,
    106,
-   107,
    166,
    258,
    298,
@@ -13500,10 +13500,10 @@ window.RAPPELS = {
    774
   ],
   "Peugeot|2008": [
-   61,
-   76,
-   84,
-   105,
+   60,
+   75,
+   83,
+   104,
    170,
    241,
    281,
@@ -13523,12 +13523,12 @@ window.RAPPELS = {
    1004
   ],
   "Peugeot|208": [
-   6,
-   61,
-   70,
-   76,
-   84,
-   105,
+   30,
+   60,
+   69,
+   75,
+   83,
+   104,
    157,
    165,
    281,
@@ -13565,11 +13565,11 @@ window.RAPPELS = {
    1083
   ],
   "Peugeot|3008": [
-   12,
-   76,
-   81,
-   83,
-   110,
+   31,
+   75,
+   80,
+   82,
+   109,
    154,
    170,
    172,
@@ -13607,9 +13607,9 @@ window.RAPPELS = {
    1094
   ],
   "Peugeot|308": [
-   68,
-   70,
-   76,
+   67,
+   69,
+   75,
    154,
    170,
    226,
@@ -13647,11 +13647,11 @@ window.RAPPELS = {
    1091
   ],
   "Peugeot|5008": [
-   12,
-   76,
-   81,
-   83,
-   110,
+   31,
+   75,
+   80,
+   82,
+   109,
    154,
    170,
    172,
@@ -13679,7 +13679,7 @@ window.RAPPELS = {
    1087
   ],
   "Peugeot|508": [
-   76,
+   75,
    241,
    254,
    271,
@@ -13699,8 +13699,8 @@ window.RAPPELS = {
    1085
   ],
   "Peugeot|Boxer": [
-   1,
-   23,
+   19,
+   21,
    204,
    281,
    492,
@@ -13712,10 +13712,10 @@ window.RAPPELS = {
    1039
   ],
   "Peugeot|Partner": [
-   68,
-   70,
-   76,
-   105,
+   67,
+   69,
+   75,
+   104,
    174,
    175,
    222,
@@ -13733,10 +13733,10 @@ window.RAPPELS = {
    1071
   ],
   "Peugeot|Rifter": [
-   68,
-   70,
-   76,
-   105,
+   67,
+   69,
+   75,
+   104,
    174,
    175,
    222,
@@ -13751,9 +13751,9 @@ window.RAPPELS = {
    950
   ],
   "Peugeot|Traveller": [
-   18,
-   105,
-   116,
+   14,
+   104,
+   115,
    232,
    274,
    281,
@@ -13938,7 +13938,7 @@ window.RAPPELS = {
    978
   ],
   "Seat|Ateca": [
-   8,
+   5,
    661
   ],
   "Seat|Exeo": [
@@ -13965,15 +13965,15 @@ window.RAPPELS = {
    167
   ],
   "Skoda|Citigo": [
-   24,
+   20,
    46,
-   88,
+   87,
    196
   ],
   "Skoda|Fabia": [
-   24,
+   20,
    46,
-   88,
+   87,
    196,
    302,
    477,
@@ -13984,25 +13984,25 @@ window.RAPPELS = {
    1008
   ],
   "Skoda|Karoq": [
-   9,
+   6,
    46,
    923
   ],
   "Skoda|Kodiaq": [
-   9,
-   24,
+   6,
+   20,
    46,
-   85,
-   88,
+   84,
+   87,
    693,
    921,
    923
   ],
   "Skoda|Octavia": [
-   9,
-   24,
+   6,
+   20,
    46,
-   88,
+   87,
    196,
    471,
    583,
@@ -14011,15 +14011,15 @@ window.RAPPELS = {
    966
   ],
   "Skoda|Rapid": [
-   24,
+   20,
    46,
-   88,
+   87,
    196
   ],
   "Skoda|Roomster": [
-   24,
+   20,
    46,
-   88,
+   87,
    196
   ],
   "Skoda|Scala": [
@@ -14027,18 +14027,18 @@ window.RAPPELS = {
    1008
   ],
   "Skoda|Superb": [
-   9,
-   24,
+   6,
+   20,
    46,
-   88,
+   87,
    196,
    302,
    583,
    693
   ],
   "Skoda|Yeti": [
-   24,
-   88,
+   20,
+   87,
    196
   ],
   "Subaru|Forester": [
@@ -14075,7 +14075,7 @@ window.RAPPELS = {
    390
   ],
   "Tesla|Model 3": [
-   10,
+   7,
    420,
    453,
    499
@@ -14120,10 +14120,10 @@ window.RAPPELS = {
    576
   ],
   "Toyota|Verso": [
+   94,
    95,
    96,
    97,
-   98,
    138,
    162,
    264,
@@ -14152,7 +14152,7 @@ window.RAPPELS = {
    1017
   ],
   "Volkswagen|Caddy": [
-   66,
+   65,
    410,
    438,
    1015
@@ -14244,7 +14244,7 @@ window.RAPPELS = {
    929
   ],
   "Volkswagen|Tiguan": [
-   67,
+   66,
    335,
    357,
    584,
@@ -14259,8 +14259,8 @@ window.RAPPELS = {
    1019
   ],
   "Volkswagen|Tiguan Allspace": [
-   4,
-   71,
+   2,
+   70,
    952
   ],
   "Volkswagen|Touareg": [
@@ -14273,7 +14273,7 @@ window.RAPPELS = {
    1017
   ],
   "Volkswagen|Touran": [
-   67,
+   66,
    399,
    929,
    1019
