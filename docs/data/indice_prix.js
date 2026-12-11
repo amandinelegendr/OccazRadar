@@ -3,16 +3,16 @@ window.INDICE_PRIX = {
  "source": "Insee, indice des prix à la consommation, série 011816549",
  "titre": "Indice des prix à la consommation - Base 2025 - Ensemble des ménages - France - Nomenclature Coicop : 07.1.1.2 - Automobiles d’occasion (D)",
  "licence": "Licence Ouverte 2.0",
- "mise_a_jour": "2026-12-10",
+ "mise_a_jour": "2026-12-11",
  "reference": {
   "mois": "2026-10",
   "valeur": 100.17
  },
  "dernier": {
-  "mois": "2026-10",
-  "valeur": 100.17
+  "mois": "2026-11",
+  "valeur": 100.19
  },
- "coefficient": 1.0,
+ "coefficient": 1.0002,
  "serie": [
   {
    "mois": "2026-01",
@@ -53,6 +53,10 @@ window.INDICE_PRIX = {
   {
    "mois": "2026-10",
    "valeur": 100.17
+  },
+  {
+   "mois": "2026-11",
+   "valeur": 100.19
   }
  ]
 };
