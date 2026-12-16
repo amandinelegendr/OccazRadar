@@ -9,15 +9,15 @@ window.COUTS = {
  "mise_a_jour": "2026-12-16",
  "versions_ademe": 3604,
  "prix": {
-  "gazole": 1.971,
-  "e10": 1.9,
-  "sp95": 1.971,
-  "sp98": 2.006,
+  "gazole": 1.962,
+  "e10": 1.896,
+  "sp95": 1.969,
+  "sp98": 2.003,
   "kwh": 0.2001
  },
  "kwh_depuis": "01/08/2026",
  "prix_releve": "2026-12-16",
- "stations": 9841,
+ "stations": 9843,
  "pompe": {
   "Essence": "e10",
   "Diesel": "gazole",
