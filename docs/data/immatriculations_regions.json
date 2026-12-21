@@ -3,7 +3,7 @@
  "source": "SDES, répertoire statistique des véhicules routiers (API DiDo) ; découpage régional INSEE (COG)",
  "jeu_de_donnees": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=dataset&datasetId=682c30aad455a8571c7d00fe",
  "millesime": "2026-02",
- "mise_a_jour": "2026-10-16",
+ "mise_a_jour": "2026-12-21",
  "annees": [
   2024,
   2025

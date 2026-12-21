@@ -1,7 +1,7 @@
 {
  "source": "Insee, API Melodi : populations de référence, Filosofi, recensement de la population",
  "millesimes": {
-  "population": "2023",
+  "population": "2025",
   "revenu_median": "2023",
   "menages_motorises": "2023"
  },
@@ -10,9 +10,9 @@
   "revenu_median": "Revenu disponible médian annuel par unité de consommation (niveau de vie médian), en euros",
   "menages_motorises": "Part des ménages disposant d'au moins une voiture, en %"
  },
- "mise_a_jour": "2026-10-16",
+ "mise_a_jour": "2026-12-21",
  "france": {
-  "population": 68404843,
+  "population": 68993500,
   "revenu_median": 25920,
   "revenu_median_champ": "France métropolitaine",
   "menages_motorises": 81.2
@@ -22,7 +22,7 @@
    "code": "11",
    "abrev": "IDF",
    "nom": "Île-de-France",
-   "population": 12463067,
+   "population": 12617251,
    "revenu_median": 28210,
    "menages_motorises": 64.5
   },
@@ -30,7 +30,7 @@
    "code": "84",
    "abrev": "ARA",
    "nom": "Auvergne-Rhône-Alpes",
-   "population": 8205557,
+   "population": 8280599,
    "revenu_median": 26920,
    "menages_motorises": 84.6
   },
@@ -38,7 +38,7 @@
    "code": "32",
    "abrev": "HDF",
    "nom": "Hauts-de-France",
-   "population": 5992194,
+   "population": 5986808,
    "revenu_median": 23950,
    "menages_motorises": 82.2
   },
@@ -46,7 +46,7 @@
    "code": "75",
    "abrev": "NAQ",
    "nom": "Nouvelle-Aquitaine",
-   "population": 6150451,
+   "population": 6208615,
    "revenu_median": 25520,
    "menages_motorises": 87.5
   },
@@ -54,7 +54,7 @@
    "code": "76",
    "abrev": "OCC",
    "nom": "Occitanie",
-   "population": 6124653,
+   "population": 6204763,
    "revenu_median": 24650,
    "menages_motorises": 85.5
   },
@@ -62,7 +62,7 @@
    "code": "93",
    "abrev": "PACA",
    "nom": "Provence-Alpes-Côte d'Azur",
-   "population": 5218960,
+   "population": 5285736,
    "revenu_median": 25560,
    "menages_motorises": 81.7
   },
@@ -70,7 +70,7 @@
    "code": "44",
    "abrev": "GES",
    "nom": "Grand Est",
-   "population": 5563378,
+   "population": 5576256,
    "revenu_median": 25850,
    "menages_motorises": 84.5
   },
@@ -78,7 +78,7 @@
    "code": "52",
    "abrev": "PDL",
    "nom": "Pays de la Loire",
-   "population": 3907156,
+   "population": 3948631,
    "revenu_median": 26040,
    "menages_motorises": 87.4
   },
@@ -86,7 +86,7 @@
    "code": "28",
    "abrev": "NOR",
    "nom": "Normandie",
-   "population": 3345842,
+   "population": 3358719,
    "revenu_median": 25200,
    "menages_motorises": 84.9
   },
@@ -94,7 +94,7 @@
    "code": "53",
    "abrev": "BRE",
    "nom": "Bretagne",
-   "population": 3449370,
+   "population": 3498502,
    "revenu_median": 26240,
    "menages_motorises": 88.2
   },
@@ -102,7 +102,7 @@
    "code": "27",
    "abrev": "BFC",
    "nom": "Bourgogne-Franche-Comté",
-   "population": 2802670,
+   "population": 2798492,
    "revenu_median": 25640,
    "menages_motorises": 86.4
   },
@@ -110,7 +110,7 @@
    "code": "24",
    "abrev": "CVL",
    "nom": "Centre-Val de Loire",
-   "population": 2587031,
+   "population": 2590082,
    "revenu_median": 25490,
    "menages_motorises": 86.6
   },
@@ -118,7 +118,7 @@
    "code": "94",
    "abrev": "COR",
    "nom": "Corse",
-   "population": 355486,
+   "population": 361655,
    "revenu_median": 25020,
    "menages_motorises": 88.7
   },
@@ -126,7 +126,7 @@
    "code": "01",
    "abrev": "GUA",
    "nom": "Guadeloupe",
-   "population": 384160,
+   "population": 386754,
    "revenu_median": null,
    "menages_motorises": 72.2
   },
@@ -134,7 +134,7 @@
    "code": "02",
    "abrev": "MTQ",
    "nom": "Martinique",
-   "population": 360630,
+   "population": 359413,
    "revenu_median": null,
    "menages_motorises": 75.3
   },
@@ -142,7 +142,7 @@
    "code": "03",
    "abrev": "GUF",
    "nom": "Guyane",
-   "population": 293996,
+   "population": 300343,
    "revenu_median": null,
    "menages_motorises": 58.2
   },
@@ -150,7 +150,7 @@
    "code": "04",
    "abrev": "REU",
    "nom": "La Réunion",
-   "population": 889679,
+   "population": 901673,
    "revenu_median": 19110,
    "menages_motorises": 74.8
   },
@@ -158,10 +158,10 @@
    "code": "06",
    "abrev": "MAY",
    "nom": "Mayotte",
-   "population": 310563,
+   "population": 329208,
    "revenu_median": null,
    "menages_motorises": null,
-   "note_population": "Estimation de population au 1er janvier 2023 (pas de population légale publiée)"
+   "note_population": "Estimation de population au 1er janvier 2025 (pas de population légale publiée)"
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "source": "Insee, API Melodi : populations de référence, Filosofi, recensement de la population",
  "millesimes": {
-  "population": "2023",
+  "population": "2025",
   "revenu_median": "2023",
   "menages_motorises": "2023"
  },
@@ -10,14 +10,14 @@
   "revenu_median": "Revenu disponible médian annuel par unité de consommation (niveau de vie médian), en euros",
   "menages_motorises": "Part des ménages disposant d'au moins une voiture, en %"
  },
- "mise_a_jour": "2026-10-16",
+ "mise_a_jour": "2026-12-21",
  "source_villes": "API Découpage administratif (geo.api.gouv.fr) ; 4 communes les plus peuplées par région, une par département au plus",
  "departements": {
   "01": {
    "code": "01",
    "nom": "Ain",
    "region": "84",
-   "population": 679344,
+   "population": 692455,
    "revenu_median": 27990,
    "menages_motorises": 91.6
   },
@@ -25,7 +25,7 @@
    "code": "02",
    "nom": "Aisne",
    "region": "32",
-   "population": 523342,
+   "population": 518755,
    "revenu_median": 23360,
    "menages_motorises": 84.0
   },
@@ -33,7 +33,7 @@
    "code": "03",
    "nom": "Allier",
    "region": "84",
-   "population": 333298,
+   "population": 333181,
    "revenu_median": 24430,
    "menages_motorises": 85.8
   },
@@ -41,7 +41,7 @@
    "code": "04",
    "nom": "Alpes-de-Haute-Provence",
    "region": "93",
-   "population": 168054,
+   "population": 169036,
    "revenu_median": 24240,
    "menages_motorises": 88.8
   },
@@ -49,7 +49,7 @@
    "code": "05",
    "nom": "Hautes-Alpes",
    "region": "93",
-   "population": 143467,
+   "population": 145606,
    "revenu_median": 25060,
    "menages_motorises": 89.0
   },
@@ -57,7 +57,7 @@
    "code": "06",
    "nom": "Alpes-Maritimes",
    "region": "93",
-   "population": 1128418,
+   "population": 1149539,
    "revenu_median": 26380,
    "menages_motorises": 77.0
   },
@@ -65,7 +65,7 @@
    "code": "07",
    "nom": "Ardèche",
    "region": "84",
-   "population": 334231,
+   "population": 335541,
    "revenu_median": 24820,
    "menages_motorises": 90.9
   },
@@ -73,7 +73,7 @@
    "code": "08",
    "nom": "Ardennes",
    "region": "44",
-   "population": 265893,
+   "population": 262033,
    "revenu_median": 23500,
    "menages_motorises": 84.4
   },
@@ -81,7 +81,7 @@
    "code": "09",
    "nom": "Ariège",
    "region": "76",
-   "population": 155722,
+   "population": 156495,
    "revenu_median": 23360,
    "menages_motorises": 88.8
   },
@@ -89,7 +89,7 @@
    "code": "10",
    "nom": "Aube",
    "region": "44",
-   "population": 310447,
+   "population": 309046,
    "revenu_median": 24130,
    "menages_motorises": 83.5
   },
@@ -97,7 +97,7 @@
    "code": "11",
    "nom": "Aude",
    "region": "76",
-   "population": 379648,
+   "population": 383882,
    "revenu_median": 23060,
    "menages_motorises": 87.1
   },
@@ -105,7 +105,7 @@
    "code": "12",
    "nom": "Aveyron",
    "region": "76",
-   "population": 279609,
+   "population": 279080,
    "revenu_median": 24780,
    "menages_motorises": 90.0
   },
@@ -113,7 +113,7 @@
    "code": "13",
    "nom": "Bouches-du-Rhône",
    "region": "93",
-   "population": 2087658,
+   "population": 2106049,
    "revenu_median": 25610,
    "menages_motorises": 78.9
   },
@@ -121,7 +121,7 @@
    "code": "14",
    "nom": "Calvados",
    "region": "28",
-   "population": 709441,
+   "population": 715125,
    "revenu_median": 25600,
    "menages_motorises": 85.8
   },
@@ -129,7 +129,7 @@
    "code": "15",
    "nom": "Cantal",
    "region": "84",
-   "population": 144196,
+   "population": 143165,
    "revenu_median": 24820,
    "menages_motorises": 88.5
   },
@@ -137,7 +137,7 @@
    "code": "16",
    "nom": "Charente",
    "region": "75",
-   "population": 352683,
+   "population": 353198,
    "revenu_median": 24850,
    "menages_motorises": 88.7
   },
@@ -145,7 +145,7 @@
    "code": "17",
    "nom": "Charente-Maritime",
    "region": "75",
-   "population": 672279,
+   "population": 681230,
    "revenu_median": 25710,
    "menages_motorises": 88.8
   },
@@ -153,7 +153,7 @@
    "code": "18",
    "nom": "Cher",
    "region": "24",
-   "population": 298660,
+   "population": 296769,
    "revenu_median": 24730,
    "menages_motorises": 87.0
   },
@@ -161,7 +161,7 @@
    "code": "19",
    "nom": "Corrèze",
    "region": "75",
-   "population": 240826,
+   "population": 240619,
    "revenu_median": 24910,
    "menages_motorises": 89.2
   },
@@ -169,7 +169,7 @@
    "code": "21",
    "nom": "Côte-d'Or",
    "region": "27",
-   "population": 540100,
+   "population": 540142,
    "revenu_median": 26560,
    "menages_motorises": 83.0
   },
@@ -177,7 +177,7 @@
    "code": "22",
    "nom": "Côtes-d'Armor",
    "region": "53",
-   "population": 611859,
+   "population": 617559,
    "revenu_median": 25590,
    "menages_motorises": 90.5
   },
@@ -185,7 +185,7 @@
    "code": "23",
    "nom": "Creuse",
    "region": "75",
-   "population": 115527,
+   "population": 114876,
    "revenu_median": 23210,
    "menages_motorises": 88.2
   },
@@ -193,7 +193,7 @@
    "code": "24",
    "nom": "Dordogne",
    "region": "75",
-   "population": 417614,
+   "population": 421714,
    "revenu_median": 24150,
    "menages_motorises": 89.8
   },
@@ -201,7 +201,7 @@
    "code": "25",
    "nom": "Doubs",
    "region": "27",
-   "population": 547163,
+   "population": 547802,
    "revenu_median": 27190,
    "menages_motorises": 86.2
   },
@@ -209,7 +209,7 @@
    "code": "26",
    "nom": "Drôme",
    "region": "84",
-   "population": 524207,
+   "population": 527026,
    "revenu_median": 25210,
    "menages_motorises": 88.6
   },
@@ -217,7 +217,7 @@
    "code": "27",
    "nom": "Eure",
    "region": "28",
-   "population": 602714,
+   "population": 604512,
    "revenu_median": 25520,
    "menages_motorises": 89.0
   },
@@ -225,7 +225,7 @@
    "code": "28",
    "nom": "Eure-et-Loir",
    "region": "24",
-   "population": 433129,
+   "population": 433360,
    "revenu_median": 25980,
    "menages_motorises": 88.3
   },
@@ -233,7 +233,7 @@
    "code": "29",
    "nom": "Finistère",
    "region": "53",
-   "population": 933455,
+   "population": 943736,
    "revenu_median": 26210,
    "menages_motorises": 88.3
   },
@@ -241,7 +241,7 @@
    "code": "2A",
    "nom": "Corse-du-Sud",
    "region": "94",
-   "population": 168306,
+   "population": 172170,
    "revenu_median": 26050,
    "menages_motorises": 90.0
   },
@@ -249,7 +249,7 @@
    "code": "2B",
    "nom": "Haute-Corse",
    "region": "94",
-   "population": 187180,
+   "population": 189485,
    "revenu_median": 24200,
    "menages_motorises": 87.7
   },
@@ -257,7 +257,7 @@
    "code": "30",
    "nom": "Gard",
    "region": "76",
-   "population": 770940,
+   "population": 777278,
    "revenu_median": 23930,
    "menages_motorises": 87.0
   },
@@ -265,7 +265,7 @@
    "code": "31",
    "nom": "Haute-Garonne",
    "region": "76",
-   "population": 1471468,
+   "population": 1499933,
    "revenu_median": 27040,
    "menages_motorises": 81.9
   },
@@ -273,7 +273,7 @@
    "code": "32",
    "nom": "Gers",
    "region": "76",
-   "population": 192645,
+   "population": 192688,
    "revenu_median": 24770,
    "menages_motorises": 91.4
   },
@@ -281,7 +281,7 @@
    "code": "33",
    "nom": "Gironde",
    "region": "75",
-   "population": 1690493,
+   "population": 1714852,
    "revenu_median": 26820,
    "menages_motorises": 84.2
   },
@@ -289,7 +289,7 @@
    "code": "34",
    "nom": "Hérault",
    "region": "76",
-   "population": 1230289,
+   "population": 1254401,
    "revenu_median": 24280,
    "menages_motorises": 82.6
   },
@@ -297,7 +297,7 @@
    "code": "35",
    "nom": "Ille-et-Vilaine",
    "region": "53",
-   "population": 1120666,
+   "population": 1140182,
    "revenu_median": 26670,
    "menages_motorises": 85.8
   },
@@ -305,7 +305,7 @@
    "code": "36",
    "nom": "Indre",
    "region": "24",
-   "population": 216069,
+   "population": 213850,
    "revenu_median": 24020,
    "menages_motorises": 87.3
   },
@@ -313,7 +313,7 @@
    "code": "37",
    "nom": "Indre-et-Loire",
    "region": "24",
-   "population": 619362,
+   "population": 621399,
    "revenu_median": 25930,
    "menages_motorises": 84.4
   },
@@ -321,7 +321,7 @@
    "code": "38",
    "nom": "Isère",
    "region": "84",
-   "population": 1298990,
+   "population": 1312721,
    "revenu_median": 27290,
    "menages_motorises": 85.5
   },
@@ -329,7 +329,7 @@
    "code": "39",
    "nom": "Jura",
    "region": "27",
-   "population": 257973,
+   "population": 257848,
    "revenu_median": 26090,
    "menages_motorises": 89.7
   },
@@ -337,7 +337,7 @@
    "code": "40",
    "nom": "Landes",
    "region": "75",
-   "population": 433570,
+   "population": 444983,
    "revenu_median": 25650,
    "menages_motorises": 92.4
   },
@@ -345,7 +345,7 @@
    "code": "41",
    "nom": "Loir-et-Cher",
    "region": "24",
-   "population": 328543,
+   "population": 326446,
    "revenu_median": 25240,
    "menages_motorises": 88.9
   },
@@ -353,7 +353,7 @@
    "code": "42",
    "nom": "Loire",
    "region": "84",
-   "population": 774133,
+   "population": 777253,
    "revenu_median": 24800,
    "menages_motorises": 83.1
   },
@@ -361,7 +361,7 @@
    "code": "43",
    "nom": "Haute-Loire",
    "region": "84",
-   "population": 228654,
+   "population": 229650,
    "revenu_median": 25140,
    "menages_motorises": 89.6
   },
@@ -369,7 +369,7 @@
    "code": "44",
    "nom": "Loire-Atlantique",
    "region": "52",
-   "population": 1487570,
+   "population": 1506136,
    "revenu_median": 27150,
    "menages_motorises": 85.4
   },
@@ -377,7 +377,7 @@
    "code": "45",
    "nom": "Loiret",
    "region": "24",
-   "population": 691268,
+   "population": 698258,
    "revenu_median": 25800,
    "menages_motorises": 86.2
   },
@@ -385,7 +385,7 @@
    "code": "46",
    "nom": "Lot",
    "region": "76",
-   "population": 176473,
+   "population": 177973,
    "revenu_median": 24740,
    "menages_motorises": 89.9
   },
@@ -393,7 +393,7 @@
    "code": "47",
    "nom": "Lot-et-Garonne",
    "region": "75",
-   "population": 333602,
+   "population": 335162,
    "revenu_median": 23730,
    "menages_motorises": 89.3
   },
@@ -401,7 +401,7 @@
    "code": "48",
    "nom": "Lozère",
    "region": "76",
-   "population": 76486,
+   "population": 76114,
    "revenu_median": 24270,
    "menages_motorises": 89.5
   },
@@ -409,7 +409,7 @@
    "code": "49",
    "nom": "Maine-et-Loire",
    "region": "52",
-   "population": 833776,
+   "population": 842845,
    "revenu_median": 25550,
    "menages_motorises": 87.0
   },
@@ -417,7 +417,7 @@
    "code": "50",
    "nom": "Manche",
    "region": "28",
-   "population": 497522,
+   "population": 499054,
    "revenu_median": 25430,
    "menages_motorises": 88.9
   },
@@ -425,7 +425,7 @@
    "code": "51",
    "nom": "Marne",
    "region": "44",
-   "population": 563076,
+   "population": 563959,
    "revenu_median": 25700,
    "menages_motorises": 82.7
   },
@@ -433,7 +433,7 @@
    "code": "52",
    "nom": "Haute-Marne",
    "region": "44",
-   "population": 168331,
+   "population": 165864,
    "revenu_median": 23980,
    "menages_motorises": 86.4
   },
@@ -441,7 +441,7 @@
    "code": "53",
    "nom": "Mayenne",
    "region": "52",
-   "population": 305468,
+   "population": 306714,
    "revenu_median": 25140,
    "menages_motorises": 89.4
   },
@@ -449,7 +449,7 @@
    "code": "54",
    "nom": "Meurthe-et-Moselle",
    "region": "44",
-   "population": 732236,
+   "population": 731963,
    "revenu_median": 25910,
    "menages_motorises": 82.2
   },
@@ -457,7 +457,7 @@
    "code": "55",
    "nom": "Meuse",
    "region": "44",
-   "population": 180290,
+   "population": 178547,
    "revenu_median": 24740,
    "menages_motorises": 87.3
   },
@@ -465,7 +465,7 @@
    "code": "56",
    "nom": "Morbihan",
    "region": "53",
-   "population": 783390,
+   "population": 797025,
    "revenu_median": 26250,
    "menages_motorises": 89.5
   },
@@ -473,7 +473,7 @@
    "code": "57",
    "nom": "Moselle",
    "region": "44",
-   "population": 1051309,
+   "population": 1053693,
    "revenu_median": 26030,
    "menages_motorises": 86.6
   },
@@ -481,7 +481,7 @@
    "code": "58",
    "nom": "Nièvre",
    "region": "27",
-   "population": 201417,
+   "population": 199554,
    "revenu_median": 24010,
    "menages_motorises": 85.7
   },
@@ -489,7 +489,7 @@
    "code": "59",
    "nom": "Nord",
    "region": "32",
-   "population": 2615635,
+   "population": 2615137,
    "revenu_median": 23810,
    "menages_motorises": 79.1
   },
@@ -497,7 +497,7 @@
    "code": "60",
    "nom": "Oise",
    "region": "32",
-   "population": 829899,
+   "population": 831662,
    "revenu_median": 25970,
    "menages_motorises": 87.6
   },
@@ -505,7 +505,7 @@
    "code": "61",
    "nom": "Orne",
    "region": "28",
-   "population": 275201,
+   "population": 273279,
    "revenu_median": 24110,
    "menages_motorises": 87.2
   },
@@ -513,7 +513,7 @@
    "code": "62",
    "nom": "Pas-de-Calais",
    "region": "32",
-   "population": 1457905,
+   "population": 1457868,
    "revenu_median": 23260,
    "menages_motorises": 84.0
   },
@@ -521,7 +521,7 @@
    "code": "63",
    "nom": "Puy-de-Dôme",
    "region": "84",
-   "population": 664453,
+   "population": 664888,
    "revenu_median": 26040,
    "menages_motorises": 85.8
   },
@@ -529,7 +529,7 @@
    "code": "64",
    "nom": "Pyrénées-Atlantiques",
    "region": "75",
-   "population": 706564,
+   "population": 717086,
    "revenu_median": 26300,
    "menages_motorises": 88.4
   },
@@ -537,7 +537,7 @@
    "code": "65",
    "nom": "Hautes-Pyrénées",
    "region": "76",
-   "population": 231349,
+   "population": 232491,
    "revenu_median": 24320,
    "menages_motorises": 88.0
   },
@@ -545,7 +545,7 @@
    "code": "66",
    "nom": "Pyrénées-Orientales",
    "region": "76",
-   "population": 496855,
+   "population": 503765,
    "revenu_median": 23080,
    "menages_motorises": 85.6
   },
@@ -553,7 +553,7 @@
    "code": "67",
    "nom": "Bas-Rhin",
    "region": "44",
-   "population": 1163810,
+   "population": 1177849,
    "revenu_median": 26890,
    "menages_motorises": 81.7
   },
@@ -561,7 +561,7 @@
    "code": "68",
    "nom": "Haut-Rhin",
    "region": "44",
-   "population": 770738,
+   "population": 777106,
    "revenu_median": 27620,
    "menages_motorises": 87.3
   },
@@ -569,7 +569,7 @@
    "code": "69",
    "nom": "Rhône",
    "region": "84",
-   "population": 1914667,
+   "population": 1927505,
    "revenu_median": 27500,
    "menages_motorises": 75.2
   },
@@ -577,7 +577,7 @@
    "code": "70",
    "nom": "Haute-Saône",
    "region": "27",
-   "population": 233185,
+   "population": 232380,
    "revenu_median": 24750,
    "menages_motorises": 89.6
   },
@@ -585,7 +585,7 @@
    "code": "71",
    "nom": "Saône-et-Loire",
    "region": "27",
-   "population": 550310,
+   "population": 550023,
    "revenu_median": 24970,
    "menages_motorises": 87.8
   },
@@ -593,7 +593,7 @@
    "code": "72",
    "nom": "Sarthe",
    "region": "52",
-   "population": 566733,
+   "population": 565646,
    "revenu_median": 24990,
    "menages_motorises": 85.7
   },
@@ -601,7 +601,7 @@
    "code": "73",
    "nom": "Savoie",
    "region": "84",
-   "population": 448226,
+   "population": 451423,
    "revenu_median": 27910,
    "menages_motorises": 88.5
   },
@@ -609,7 +609,7 @@
    "code": "74",
    "nom": "Haute-Savoie",
    "region": "84",
-   "population": 861158,
+   "population": 885791,
    "revenu_median": 32180,
    "menages_motorises": 89.9
   },
@@ -617,7 +617,7 @@
    "code": "75",
    "nom": "Paris",
    "region": "11",
-   "population": 2103778,
+   "population": 2089752,
    "revenu_median": 33650,
    "menages_motorises": 31.2
   },
@@ -625,7 +625,7 @@
    "code": "76",
    "nom": "Seine-Maritime",
    "region": "28",
-   "population": 1260964,
+   "population": 1266749,
    "revenu_median": 24940,
    "menages_motorises": 80.4
   },
@@ -633,7 +633,7 @@
    "code": "77",
    "nom": "Seine-et-Marne",
    "region": "11",
-   "population": 1468108,
+   "population": 1502077,
    "revenu_median": 27480,
    "menages_motorises": 84.9
   },
@@ -641,7 +641,7 @@
    "code": "78",
    "nom": "Yvelines",
    "region": "11",
-   "population": 1485086,
+   "population": 1506285,
    "revenu_median": 31520,
    "menages_motorises": 83.2
   },
@@ -649,7 +649,7 @@
    "code": "79",
    "nom": "Deux-Sèvres",
    "region": "75",
-   "population": 375229,
+   "population": 375506,
    "revenu_median": 25080,
    "menages_motorises": 90.4
   },
@@ -657,7 +657,7 @@
    "code": "80",
    "nom": "Somme",
    "region": "32",
-   "population": 565413,
+   "population": 563386,
    "revenu_median": 24200,
    "menages_motorises": 82.8
   },
@@ -665,7 +665,7 @@
    "code": "81",
    "nom": "Tarn",
    "region": "76",
-   "population": 397352,
+   "population": 401395,
    "revenu_median": 24420,
    "menages_motorises": 88.9
   },
@@ -673,7 +673,7 @@
    "code": "82",
    "nom": "Tarn-et-Garonne",
    "region": "76",
-   "population": 265817,
+   "population": 269268,
    "revenu_median": 24350,
    "menages_motorises": 90.9
   },
@@ -681,7 +681,7 @@
    "code": "83",
    "nom": "Var",
    "region": "93",
-   "population": 1119307,
+   "population": 1135585,
    "revenu_median": 25940,
    "menages_motorises": 86.7
   },
@@ -689,7 +689,7 @@
    "code": "84",
    "nom": "Vaucluse",
    "region": "93",
-   "population": 572056,
+   "population": 579921,
    "revenu_median": 23840,
    "menages_motorises": 87.4
   },
@@ -697,7 +697,7 @@
    "code": "85",
    "nom": "Vendée",
    "region": "52",
-   "population": 713609,
+   "population": 727290,
    "revenu_median": 25850,
    "menages_motorises": 92.4
   },
@@ -705,7 +705,7 @@
    "code": "86",
    "nom": "Vienne",
    "region": "75",
-   "population": 438897,
+   "population": 437951,
    "revenu_median": 24940,
    "menages_motorises": 86.3
   },
@@ -713,7 +713,7 @@
    "code": "87",
    "nom": "Haute-Vienne",
    "region": "75",
-   "population": 373167,
+   "population": 371438,
    "revenu_median": 24740,
    "menages_motorises": 84.8
   },
@@ -721,7 +721,7 @@
    "code": "88",
    "nom": "Vosges",
    "region": "44",
-   "population": 357248,
+   "population": 356196,
    "revenu_median": 24320,
    "menages_motorises": 87.1
   },
@@ -729,7 +729,7 @@
    "code": "89",
    "nom": "Yonne",
    "region": "27",
-   "population": 332267,
+   "population": 330351,
    "revenu_median": 24590,
    "menages_motorises": 86.9
   },
@@ -737,7 +737,7 @@
    "code": "90",
    "nom": "Territoire de Belfort",
    "region": "27",
-   "population": 140255,
+   "population": 140392,
    "revenu_median": 25910,
    "menages_motorises": 83.8
   },
@@ -745,7 +745,7 @@
    "code": "91",
    "nom": "Essonne",
    "region": "11",
-   "population": 1338485,
+   "population": 1366536,
    "revenu_median": 27940,
    "menages_motorises": 82.7
   },
@@ -753,7 +753,7 @@
    "code": "92",
    "nom": "Hauts-de-Seine",
    "region": "11",
-   "population": 1654712,
+   "population": 1668675,
    "revenu_median": 33790,
    "menages_motorises": 62.2
   },
@@ -761,7 +761,7 @@
    "code": "93",
    "nom": "Seine-Saint-Denis",
    "region": "11",
-   "population": 1704316,
+   "population": 1736907,
    "revenu_median": 21250,
    "menages_motorises": 60.3
   },
@@ -769,7 +769,7 @@
    "code": "94",
    "nom": "Val-de-Marne",
    "region": "11",
-   "population": 1426929,
+   "population": 1445427,
    "revenu_median": 27250,
    "menages_motorises": 65.3
   },
@@ -777,7 +777,7 @@
    "code": "95",
    "nom": "Val-d'Oise",
    "region": "11",
-   "population": 1281653,
+   "population": 1301592,
    "revenu_median": 25890,
    "menages_motorises": 79.8
   },
@@ -785,7 +785,7 @@
    "code": "971",
    "nom": "Guadeloupe",
    "region": "01",
-   "population": 384160,
+   "population": 386754,
    "revenu_median": null,
    "menages_motorises": 72.2
   },
@@ -793,7 +793,7 @@
    "code": "972",
    "nom": "Martinique",
    "region": "02",
-   "population": 360630,
+   "population": 359413,
    "revenu_median": null,
    "menages_motorises": 75.3
   },
@@ -801,7 +801,7 @@
    "code": "973",
    "nom": "Guyane",
    "region": "03",
-   "population": 293996,
+   "population": 300343,
    "revenu_median": null,
    "menages_motorises": 58.2
   },
@@ -809,7 +809,7 @@
    "code": "974",
    "nom": "La Réunion",
    "region": "04",
-   "population": 889679,
+   "population": 901673,
    "revenu_median": 19110,
    "menages_motorises": 74.8
   },
@@ -817,10 +817,10 @@
    "code": "976",
    "nom": "Mayotte",
    "region": "06",
-   "population": 310563,
+   "population": 329208,
    "revenu_median": null,
    "menages_motorises": null,
-   "note_population": "Estimation de population au 1er janvier 2023 (pas de population légale publiée)"
+   "note_population": "Estimation de population au 1er janvier 2025 (pas de population légale publiée)"
   }
  },
  "villes": {
@@ -831,7 +831,7 @@
    "region": "11",
    "lon": 2.347,
    "lat": 48.8589,
-   "population": 2103778,
+   "population": 2089752,
    "revenu_median": 33650,
    "menages_motorises": 31.2
   },
@@ -842,7 +842,7 @@
    "region": "11",
    "lon": 2.3657,
    "lat": 48.9378,
-   "population": 149077,
+   "population": 149968,
    "revenu_median": 18130,
    "menages_motorises": 47.2
   },
@@ -853,7 +853,7 @@
    "region": "11",
    "lon": 2.2429,
    "lat": 48.8375,
-   "population": 119019,
+   "population": 117500,
    "revenu_median": 40000,
    "menages_motorises": 57.0
   },
@@ -864,7 +864,7 @@
    "region": "11",
    "lon": 2.2478,
    "lat": 48.9501,
-   "population": 106130,
+   "population": 107824,
    "revenu_median": 21300,
    "menages_motorises": 67.4
   },
@@ -875,7 +875,7 @@
    "region": "84",
    "lon": 4.8351,
    "lat": 45.758,
-   "population": 519127,
+   "population": 518921,
    "revenu_median": 28290,
    "menages_motorises": 58.3
   },
@@ -886,7 +886,7 @@
    "region": "84",
    "lon": 4.3665,
    "lat": 45.4241,
-   "population": 173136,
+   "population": 173930,
    "revenu_median": 20880,
    "menages_motorises": 66.4
   },
@@ -897,7 +897,7 @@
    "region": "84",
    "lon": 5.7155,
    "lat": 45.1842,
-   "population": 156140,
+   "population": 154014,
    "revenu_median": 24270,
    "menages_motorises": 59.9
   },
@@ -908,7 +908,7 @@
    "region": "84",
    "lon": 3.1127,
    "lat": 45.787,
-   "population": 146351,
+   "population": 144608,
    "revenu_median": 22640,
    "menages_motorises": 70.7
   },
@@ -919,7 +919,7 @@
    "region": "32",
    "lon": 3.0468,
    "lat": 50.6311,
-   "population": 238246,
+   "population": 236369,
    "revenu_median": 22470,
    "menages_motorises": 54.8
   },
@@ -930,7 +930,7 @@
    "region": "32",
    "lon": 2.2847,
    "lat": 49.8987,
-   "population": 136449,
+   "population": 137405,
    "revenu_median": 21400,
    "menages_motorises": 67.0
   },
@@ -941,7 +941,7 @@
    "region": "32",
    "lon": 1.869,
    "lat": 50.9523,
-   "population": 67571,
+   "population": 67803,
    "revenu_median": 20270,
    "menages_motorises": 71.6
   },
@@ -952,7 +952,7 @@
    "region": "32",
    "lon": 2.0877,
    "lat": 49.4425,
-   "population": 55550,
+   "population": 56639,
    "revenu_median": 21400,
    "menages_motorises": 75.8
   },
@@ -963,7 +963,7 @@
    "region": "75",
    "lon": -0.5848,
    "lat": 44.8624,
-   "population": 267991,
+   "population": 272596,
    "revenu_median": 27590,
    "menages_motorises": 62.4
   },
@@ -974,7 +974,7 @@
    "region": "75",
    "lon": 1.226,
    "lat": 45.8567,
-   "population": 129937,
+   "population": 127062,
    "revenu_median": 22690,
    "menages_motorises": 73.6
   },
@@ -985,7 +985,7 @@
    "region": "75",
    "lon": 0.3715,
    "lat": 46.5846,
-   "population": 89916,
+   "population": 90273,
    "revenu_median": 22350,
    "menages_motorises": 69.9
   },
@@ -996,7 +996,7 @@
    "region": "75",
    "lon": -0.3435,
    "lat": 43.3219,
-   "population": 80441,
+   "population": 83523,
    "revenu_median": 23320,
    "menages_motorises": 75.0
   },
@@ -1007,7 +1007,7 @@
    "region": "76",
    "lon": 1.4328,
    "lat": 43.6007,
-   "population": 514819,
+   "population": 523875,
    "revenu_median": 24500,
    "menages_motorises": 66.9
   },
@@ -1018,7 +1018,7 @@
    "region": "76",
    "lon": 3.8742,
    "lat": 43.61,
-   "population": 310240,
+   "population": 314309,
    "revenu_median": 21440,
    "menages_motorises": 67.9
   },
@@ -1029,7 +1029,7 @@
    "region": "76",
    "lon": 4.3429,
    "lat": 43.8322,
-   "population": 151839,
+   "population": 148845,
    "revenu_median": 20830,
    "menages_motorises": 74.9
   },
@@ -1040,7 +1040,7 @@
    "region": "76",
    "lon": 2.9045,
    "lat": 42.699,
-   "population": 121616,
+   "population": 122761,
    "revenu_median": 19110,
    "menages_motorises": 74.4
   },
@@ -1051,7 +1051,7 @@
    "region": "93",
    "lon": 5.3806,
    "lat": 43.2803,
-   "population": 886040,
+   "population": 891244,
    "revenu_median": 22860,
    "menages_motorises": 66.9
   },
@@ -1062,7 +1062,7 @@
    "region": "93",
    "lon": 7.2528,
    "lat": 43.7032,
-   "population": 357737,
+   "population": 360751,
    "revenu_median": 24080,
    "menages_motorises": 62.4
   },
@@ -1073,7 +1073,7 @@
    "region": "93",
    "lon": 5.9334,
    "lat": 43.1364,
-   "population": 179116,
+   "population": 175839,
    "revenu_median": 23270,
    "menages_motorises": 74.3
   },
@@ -1084,7 +1084,7 @@
    "region": "93",
    "lon": 4.8333,
    "lat": 43.9416,
-   "population": 92188,
+   "population": 92825,
    "revenu_median": 19500,
    "menages_motorises": 73.9
   },
@@ -1095,7 +1095,7 @@
    "region": "44",
    "lon": 7.7621,
    "lat": 48.5691,
-   "population": 293771,
+   "population": 295211,
    "revenu_median": 21980,
    "menages_motorises": 60.2
   },
@@ -1106,7 +1106,7 @@
    "region": "44",
    "lon": 4.0551,
    "lat": 49.2535,
-   "population": 177674,
+   "population": 179079,
    "revenu_median": 22410,
    "menages_motorises": 71.2
   },
@@ -1117,7 +1117,7 @@
    "region": "44",
    "lon": 6.1962,
    "lat": 49.1048,
-   "population": 122572,
+   "population": 122495,
    "revenu_median": 23070,
    "menages_motorises": 71.2
   },
@@ -1128,7 +1128,7 @@
    "region": "44",
    "lon": 7.3255,
    "lat": 47.7526,
-   "population": 104978,
+   "population": 106514,
    "revenu_median": 18680,
    "menages_motorises": 68.7
   },
@@ -1139,7 +1139,7 @@
    "region": "52",
    "lon": -1.5603,
    "lat": 47.2382,
-   "population": 327734,
+   "population": 331105,
    "revenu_median": 26720,
    "menages_motorises": 68.4
   },
@@ -1150,7 +1150,7 @@
    "region": "52",
    "lon": -0.5629,
    "lat": 47.4819,
-   "population": 159022,
+   "population": 162845,
    "revenu_median": 23930,
    "menages_motorises": 71.7
   },
@@ -1161,7 +1161,7 @@
    "region": "52",
    "lon": 0.1957,
    "lat": 47.9819,
-   "population": 146249,
+   "population": 146373,
    "revenu_median": 23610,
    "menages_motorises": 73.8
   },
@@ -1172,7 +1172,7 @@
    "region": "52",
    "lon": -1.4162,
    "lat": 46.6659,
-   "population": 54849,
+   "population": 55349,
    "revenu_median": 25090,
    "menages_motorises": 84.5
   },
@@ -1183,7 +1183,7 @@
    "region": "28",
    "lon": 0.1312,
    "lat": 49.4958,
-   "population": 166687,
+   "population": 167466,
    "revenu_median": 22480,
    "menages_motorises": 68.8
   },
@@ -1194,7 +1194,7 @@
    "region": "28",
    "lon": -0.3722,
    "lat": 49.1846,
-   "population": 109400,
+   "population": 109302,
    "revenu_median": 23650,
    "menages_motorises": 71.0
   },
@@ -1205,7 +1205,7 @@
    "region": "28",
    "lon": -1.6356,
    "lat": 49.6277,
-   "population": 78258,
+   "population": 78187,
    "revenu_median": 25450,
    "menages_motorises": 79.9
   },
@@ -1216,7 +1216,7 @@
    "region": "28",
    "lon": 1.1406,
    "lat": 49.018,
-   "population": 49360,
+   "population": 50072,
    "revenu_median": 20290,
    "menages_motorises": 74.8
   },
@@ -1227,7 +1227,7 @@
    "region": "53",
    "lon": -1.6884,
    "lat": 48.1159,
-   "population": 230890,
+   "population": 233392,
    "revenu_median": 25100,
    "menages_motorises": 68.1
   },
@@ -1238,7 +1238,7 @@
    "region": "53",
    "lon": -4.4996,
    "lat": 48.4085,
-   "population": 142346,
+   "population": 143798,
    "revenu_median": 24030,
    "menages_motorises": 73.3
   },
@@ -1249,7 +1249,7 @@
    "region": "53",
    "lon": -3.3799,
    "lat": 47.7494,
-   "population": 58329,
+   "population": 58961,
    "revenu_median": 23810,
    "menages_motorises": 74.0
   },
@@ -1260,7 +1260,7 @@
    "region": "53",
    "lon": -2.7657,
    "lat": 48.5108,
-   "population": 44364,
+   "population": 44666,
    "revenu_median": 23440,
    "menages_motorises": 78.2
   },
@@ -1271,7 +1271,7 @@
    "region": "27",
    "lon": 5.0322,
    "lat": 47.3319,
-   "population": 161830,
+   "population": 161000,
    "revenu_median": 25140,
    "menages_motorises": 69.9
   },
@@ -1282,7 +1282,7 @@
    "region": "27",
    "lon": 6.0123,
    "lat": 47.2602,
-   "population": 118489,
+   "population": 117955,
    "revenu_median": 23240,
    "menages_motorises": 71.5
   },
@@ -1293,7 +1293,7 @@
    "region": "27",
    "lon": 6.841,
    "lat": 47.6458,
-   "population": 45912,
+   "population": 46311,
    "revenu_median": 20930,
    "menages_motorises": 70.3
   },
@@ -1304,7 +1304,7 @@
    "region": "27",
    "lon": 4.8509,
    "lat": 46.7896,
-   "population": 45102,
+   "population": 44645,
    "revenu_median": 21780,
    "menages_motorises": 74.3
   },
@@ -1315,7 +1315,7 @@
    "region": "24",
    "lon": 0.6949,
    "lat": 47.3943,
-   "population": 139259,
+   "population": 137217,
    "revenu_median": 23390,
    "menages_motorises": 68.0
   },
@@ -1326,7 +1326,7 @@
    "region": "24",
    "lon": 1.9122,
    "lat": 47.8734,
-   "population": 116357,
+   "population": 118693,
    "revenu_median": 23630,
    "menages_motorises": 70.5
   },
@@ -1337,7 +1337,7 @@
    "region": "24",
    "lon": 2.3983,
    "lat": 47.078,
-   "population": 64186,
+   "population": 64107,
    "revenu_median": 24230,
    "menages_motorises": 79.0
   },
@@ -1348,7 +1348,7 @@
    "region": "24",
    "lon": 1.3049,
    "lat": 47.5813,
-   "population": 47219,
+   "population": 46491,
    "revenu_median": 21640,
    "menages_motorises": 75.8
   },
@@ -1359,7 +1359,7 @@
    "region": "94",
    "lon": 8.7058,
    "lat": 41.9228,
-   "population": 76320,
+   "population": 76706,
    "revenu_median": 25880,
    "menages_motorises": 86.8
   },
@@ -1370,7 +1370,7 @@
    "region": "94",
    "lon": 9.424,
    "lat": 42.6861,
-   "population": 46867,
+   "population": 46111,
    "revenu_median": 22880,
    "menages_motorises": 80.3
   }
