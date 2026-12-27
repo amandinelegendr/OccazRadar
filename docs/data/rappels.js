@@ -3,12 +3,144 @@ window.RAPPELS = {
  "source": "RappelConso (DGCCRF), jeu « RappelConso V2 - Rappels de produits », sous-catégorie « automobiles, motos, scooters »",
  "jeu_de_donnees": "https://data.economie.gouv.fr/explore/dataset/rappelconso-v2-gtin-espaces/",
  "licence": "Licence Ouverte 2.0",
- "mise_a_jour": "2026-12-26",
- "fiches_lues": 1853,
+ "mise_a_jour": "2026-12-27",
+ "fiches_lues": 1870,
  "rappels": [
   {
+   "fiche": "sr/03867/26",
+   "date": "2026-12-25",
+   "modeles": "1, 2, 3, 4, 5, x1, x3, x4, x5, x6, z4 voiture particulière.",
+   "fabrication": [
+    2009,
+    2019
+   ],
+   "motif": "le matériau du connecteur électrique de la pompe à eau pourrait se dégrader, de sorte que le connecteur serait mal scellé. cela peut permettre à l'humidité de pénétrer dans le connecteur et provoquer un court-circuit, ce qui peut entraîner une surchauffe locale et un incendie du véhicule. même lorsqu'un véhicule est stationné et éteint, un incendie de véhicule ne peut être exclu.",
+   "risque": "incendie",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50141/rapex"
+  },
+  {
+   "fiche": "sr/03923/26",
+   "date": "2026-12-25",
+   "modeles": "kangoo iii voiture particulière.",
+   "fabrication": [
+    2026,
+    2026
+   ],
+   "motif": "en raison d'un défaut de soudage, les sièges arrière de la troisième rangée peuvent ne pas être correctement fixés à la voie du siège. en conséquence, les sièges pourraient se déplacer hors de leur position lors d'un freinage dur ou d'une collision, ce qui augmenterait le risque de blessures pour les occupants du véhicule.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50147/rapex"
+  },
+  {
+   "fiche": "sr/03965/26",
+   "date": "2026-12-25",
+   "modeles": "edge voiture particulière, équipée d'airbags takata.",
+   "fabrication": [
+    2015,
+    2017
+   ],
+   "motif": "le propulseur dans l'airbag conducteur peut se détériorer avec le temps. si les airbags se déploient, des fragments du gonfleur pourraient blesser les occupants du véhicule.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50136/rapex"
+  },
+  {
+   "fiche": "sr/03865/26",
+   "date": "2026-12-25",
+   "modeles": "traveller, expert 4 fourgonnette de passagers.",
+   "fabrication": [
+    2024,
+    2026
+   ],
+   "motif": "l'unité de commande du coussin gonflable peut contenir un composant endommagé qui peut tomber en panne et provoquer un dysfonctionnement de l'unité et déclencher le voyant d'avertissement du coussin gonflable sur le tableau de bord. en cas de collision, les airbags ne peuvent pas se déployer comme prévu, ce qui augmente le risque de blessures pour les occupants du véhicule.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50142/rapex"
+  },
+  {
+   "fiche": "sr/03860/26",
+   "date": "2026-12-25",
+   "modeles": "proace city & proace city verso voiture particulière / véhicule de tourisme.",
+   "fabrication": [
+    2026,
+    2026
+   ],
+   "motif": "l'avertissement de faible niveau adblue peut ne pas être affiché sur le tableau de bord lorsque la portée restante tombe en dessous de 2 400 km. en conséquence, le conducteur peut ne pas être informé de la nécessité de recharger le réservoir adblue. si l'autonomie restante de l'adblue atteint 0 km, le moteur peut ne pas redémarrer une fois le véhicule arrêté, ce qui augmente le risque d'accident.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50143/rapex"
+  },
+  {
+   "fiche": "sr/03968/26",
+   "date": "2026-12-25",
+   "modeles": "grande panda bev/mhev voiture particulière.",
+   "fabrication": [
+    2023,
+    2025
+   ],
+   "motif": "les véhicules peuvent être équipés d’airbags et/ou d’un logiciel de contrôle des airbags qui ne répondent pas aux spécifications du constructeur. par conséquent, les coussins gonflables peuvent ne pas se déployer comme prévu en cas de collision, ce qui augmente le risque de blessures pour les occupants du véhicule.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50146/rapex"
+  },
+  {
+   "fiche": "sr/03871/26",
+   "date": "2026-12-25",
+   "modeles": "rifter, partner voiture particulière / véhicule de tourisme.",
+   "fabrication": [
+    2026,
+    2026
+   ],
+   "motif": "l'avertissement de faible niveau adblue peut ne pas être affiché sur le tableau de bord lorsque la portée restante tombe en dessous de 2 400 km. en conséquence, le conducteur peut ne pas être informé de la nécessité de recharger le réservoir adblue. si l'autonomie restante de l'adblue atteint 0 km, le moteur peut ne pas redémarrer une fois le véhicule arrêté, ce qui augmente le risque d'accident.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50139/rapex"
+  },
+  {
+   "fiche": "sr/03815/26",
+   "date": "2026-12-25",
+   "modeles": "911, panamera voiture particulière.",
+   "fabrication": [
+    2022,
+    2026
+   ],
+   "motif": "un faisceau de câblage pincé peut provoquer le déploiement inattendu et sans avertissement de l'airbag du conducteur dans le volant. cela pourrait blesser les occupants du véhicule ou faire perdre au conducteur le contrôle du véhicule, augmentant ainsi le risque d'accident.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50135/rapex"
+  },
+  {
+   "fiche": "sr/03819/26",
+   "date": "2026-12-25",
+   "modeles": "ds3 crossback voiture particulière.",
+   "fabrication": [
+    2026,
+    2026
+   ],
+   "motif": "l'unité de commande du coussin gonflable peut contenir un composant endommagé qui peut tomber en panne et provoquer un dysfonctionnement de l'unité et déclencher le voyant d'avertissement du coussin gonflable sur le tableau de bord. en cas de collision, les airbags ne peuvent pas se déployer comme prévu, ce qui augmente le risque de blessures pour les occupants du véhicule.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50134/rapex"
+  },
+  {
+   "fiche": "sr/03866/26",
+   "date": "2026-12-25",
+   "modeles": "berlingo (k9) voiture particulière.",
+   "fabrication": [
+    2026,
+    2026
+   ],
+   "motif": "l'avertissement de faible niveau adblue peut ne pas être affiché sur le tableau de bord lorsque la portée restante tombe en dessous de 2 400 km. en conséquence, le conducteur peut ne pas être informé de la nécessité de recharger le réservoir adblue. si l'autonomie restante de l'adblue atteint 0 km, le moteur peut ne pas redémarrer une fois le véhicule arrêté, ce qui augmente le risque d'accident.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50137/rapex"
+  },
+  {
+   "fiche": "sr/03643/26",
+   "date": "2026-12-22",
+   "modeles": "c3 aircross v3, c3 v5 voiture particulière.",
+   "fabrication": [
+    2025,
+    2026
+   ],
+   "motif": "un composant de montage près de l'ensemble de connexion de batterie 12 v peut interférer avec l'ensemble en cas de collision, entraînant une perte d'énergie électrique. en conséquence, certaines fonctions, y compris l'ouverture des portes du véhicule de l'extérieur, peuvent échouer. cela pourrait entraver le sauvetage des occupants à la suite d'un accident, augmentant ainsi le risque de blessure.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50120/rapex"
+  },
+  {
    "fiche": "sr/03670/26",
-   "date": "2026-12-18",
+   "date": "2026-12-22",
    "modeles": "grande panda - bev voiture particulière.",
    "fabrication": [
     2025,
@@ -19,8 +151,20 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50122/rapex"
   },
   {
+   "fiche": "sr/03666/26",
+   "date": "2026-12-22",
+   "modeles": "tourneo courier, tourneo custom, transit courier, transit custom voiture particulière / véhicule de tourisme.",
+   "fabrication": [
+    2026,
+    2026
+   ],
+   "motif": "les courroies de gaz défectueuses peuvent provoquer la fermeture soudaine et sans amortissement du hayon. cela pourrait provoquer le hayon de frapper l'utilisateur, ce qui augmente le risque de blessure.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50126/rapex"
+  },
+  {
    "fiche": "sr/03669/26",
-   "date": "2026-12-18",
+   "date": "2026-12-22",
    "modeles": "t7 caravelle, t7 transporter fourgonnette de passagers.",
    "fabrication": [
     2026,
@@ -43,18 +187,6 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50121/rapex"
   },
   {
-   "fiche": "sr/03666/26",
-   "date": "2026-12-18",
-   "modeles": "tourneo courier, tourneo custom, transit courier, transit custom voiture particulière / véhicule de tourisme.",
-   "fabrication": [
-    2026,
-    2026
-   ],
-   "motif": "les courroies de gaz défectueuses peuvent provoquer la fermeture soudaine et sans amortissement du hayon. cela pourrait provoquer le hayon de frapper l'utilisateur, ce qui augmente le risque de blessure.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50126/rapex"
-  },
-  {
    "fiche": "sr/02850/26",
    "date": "2026-12-17",
    "modeles": "model 3 voiture particulière.",
@@ -65,18 +197,6 @@ window.RAPPELS = {
    "motif": "la force latérale exercée sur l'épaule peut dépasser la limite autorisée (3 kn) lors d'une collision avec un poteau. en conséquence, le véhicule peut ne pas offrir une protection suffisante en cas de choc latéral, ce qui augmente le risque de blessures pour les occupants du véhicule.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50104/rapex"
-  },
-  {
-   "fiche": "sr/03168/26",
-   "date": "2026-12-17",
-   "modeles": "octavia iii, superb iii, karoq, kodiaq i voiture particulière.",
-   "fabrication": [
-    2015,
-    2024
-   ],
-   "motif": "la pénétration d'humidité pourrait entraîner la corrosion d'un boulon de crémaillère de direction, ce qui pourrait entraîner une fracture du boulon et une perte de la capacité de direction, augmentant ainsi le risque d'accidents.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50108/rapex"
   },
   {
    "fiche": "or/00115/26",
@@ -103,30 +223,6 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50116/rapex"
   },
   {
-   "fiche": "sr/02938/26",
-   "date": "2026-12-17",
-   "modeles": "ateca, tarraco voiture particulière.",
-   "fabrication": [
-    2016,
-    2026
-   ],
-   "motif": "la pénétration d'humidité pourrait entraîner la corrosion d'un boulon de crémaillère de direction, ce qui pourrait entraîner une fracture du boulon et une perte de la capacité de direction, augmentant ainsi le risque d'accidents.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50102/rapex"
-  },
-  {
-   "fiche": "sr/03079/26",
-   "date": "2026-12-17",
-   "modeles": "q3, q3 sportback voiture particulière.",
-   "fabrication": [
-    2017,
-    2024
-   ],
-   "motif": "la pénétration d'humidité dans la zone du crémaillère de direction peut provoquer la corrosion d'un boulon du crémaillère de direction. en conséquence, le boulon pourrait se fracturer et entraîner une perte de la capacité de direction, augmentant ainsi le risque d'accident.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50099/rapex"
-  },
-  {
    "fiche": "sr/01853/26",
    "date": "2026-12-15",
    "modeles": "fabia, rapid, yeti, octavia, superb, citigo, kodiaq, roomster voiture de tourisme, équipée d'airbags takata.",
@@ -137,18 +233,6 @@ window.RAPPELS = {
    "motif": "le propulseur dans l'airbag du conducteur peut se détériorer avec le temps. si les airbags se déploient, des fragments du gonfleur pourraient blesser les occupants du véhicule.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49885/rapex"
-  },
-  {
-   "fiche": "sr/03643/26",
-   "date": "2026-12-11",
-   "modeles": "c3 aircross v3, c3 v5 voiture particulière.",
-   "fabrication": [
-    2025,
-    2026
-   ],
-   "motif": "un composant de montage près de l'ensemble de connexion de batterie 12 v peut interférer avec l'ensemble en cas de collision, entraînant une perte d'énergie électrique. en conséquence, certaines fonctions, y compris l'ouverture des portes du véhicule de l'extérieur, peuvent échouer. cela pourrait entraver le sauvetage des occupants à la suite d'un accident, augmentant ainsi le risque de blessure.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50120/rapex"
   },
   {
    "fiche": "sr/03273/26",
@@ -197,6 +281,18 @@ window.RAPPELS = {
    "motif": "une anomalie dans le processus de serrage peut entraîner un serrage insuffisant des écrous de l'articulation de la balle du bras de contrôle inférieur avant. cela peut provoquer des claquements anormaux ou des bruits de frappe pendant la conduite, en particulier pendant le freinage ou le virage. au fil du temps, la connexion entre la roue et le cadre du véhicule peut se desserrer ou être perdue, c",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49915/rapex"
+  },
+  {
+   "fiche": "sr/03168/26",
+   "date": "2026-11-13",
+   "modeles": "octavia iii, superb iii, karoq, kodiaq i voiture particulière.",
+   "fabrication": [
+    2015,
+    2024
+   ],
+   "motif": "la pénétration d'humidité pourrait entraîner la corrosion d'un boulon de crémaillère de direction, ce qui pourrait entraîner une fracture du boulon et une perte de la capacité de direction, augmentant ainsi le risque d'accidents.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50108/rapex"
   },
   {
    "fiche": "sr/01586/26",
@@ -283,6 +379,18 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50096/rapex"
   },
   {
+   "fiche": "sr/03079/26",
+   "date": "2026-10-30",
+   "modeles": "q3, q3 sportback voiture particulière.",
+   "fabrication": [
+    2017,
+    2024
+   ],
+   "motif": "la pénétration d'humidité dans la zone du crémaillère de direction peut provoquer la corrosion d'un boulon du crémaillère de direction. en conséquence, le boulon pourrait se fracturer et entraîner une perte de la capacité de direction, augmentant ainsi le risque d'accident.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50099/rapex"
+  },
+  {
    "fiche": "sr/03066/26",
    "date": "2026-10-30",
    "modeles": "jumper ng véhicule utilitaire léger. niv : vf7ycf6f5tg053561 - vf7ydt6fxvmd44074.",
@@ -293,30 +401,6 @@ window.RAPPELS = {
    "motif": "sur les véhicules équipés d'un moteur diesel de 2,2 l, un serrage insuffisant de l'amortisseur de pression de carburant peut créer une lacune dans l'assemblage et provoquer une fuite de diesel du système de carburant. si le combustible qui fuit entre en contact avec une source d'allumage, il pourrait s'enflammer et provoquer un incendie.",
    "risque": "incendie",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50095/rapex"
-  },
-  {
-   "fiche": "sr/02287/26",
-   "date": "2026-10-26",
-   "modeles": "q3 voiture de tourisme.",
-   "fabrication": [
-    2025,
-    2026
-   ],
-   "motif": "un joint sur le générateur de gaz pyrotechnique dans les prétensionneurs de ceinture de sécurité avant peut ne pas avoir été correctement soudé. en cas d'accident, de petites pièces pourraient se détacher, ce qui augmenterait le risque de blessures pour les passagers.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49926/rapex"
-  },
-  {
-   "fiche": "sr/02289/26",
-   "date": "2026-10-26",
-   "modeles": "qashqai voiture de tourisme.",
-   "fabrication": [
-    2025,
-    2026
-   ],
-   "motif": "en raison d'un mauvais étalonnage du logiciel, le contrôleur de batterie lithium-ion peut ne pas détecter de manière fiable les anomalies des cellules de batterie. il peut identifier incorrectement des défauts en raison d'interférences électriques ou de fluctuations de la résistance du circuit. en conséquence, le système peut passer en mode de sécurité intégrée pendant la conduite du véhicule, ce ",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49927/rapex"
   },
   {
    "fiche": "sr/02570/26",
@@ -367,6 +451,18 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50090/rapex"
   },
   {
+   "fiche": "sr/02938/26",
+   "date": "2026-10-23",
+   "modeles": "ateca, tarraco voiture particulière.",
+   "fabrication": [
+    2016,
+    2026
+   ],
+   "motif": "la pénétration d'humidité pourrait entraîner la corrosion d'un boulon de crémaillère de direction, ce qui pourrait entraîner une fracture du boulon et une perte de la capacité de direction, augmentant ainsi le risque d'accidents.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/50102/rapex"
+  },
+  {
    "fiche": "sr/01577/26",
    "date": "2026-10-20",
    "modeles": "tourneo courier, transit courier une fourgonnette.",
@@ -377,30 +473,6 @@ window.RAPPELS = {
    "motif": "le frein à main peut glisser, entraînant une perte totale de puissance de maintien. cela pourrait permettre au véhicule de rouler involontairement, augmentant ainsi le risque d'accident.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49857/rapex"
-  },
-  {
-   "fiche": "sr/02180/26",
-   "date": "2026-10-01",
-   "modeles": "series 2, series 3, series 4, series 5, series 6,  series 7, x3, x4, x5, x6, z4 voiture de tourisme.",
-   "fabrication": [
-    2020,
-    2026
-   ],
-   "motif": "le démarreur rsw22 avec étanchéité renforcée à l'eau (rwt) peut subir une abrasion accrue du contact magnétique, provoquant l'accumulation de dépôts au point le plus bas à l'intérieur du relais. ces dépôts peuvent augmenter la résistance de contact du relais, entraînant des défaillances de démarrage ou des courts-circuits. si un court-circuit se produit, soit lors de la tentative de démarrage du v",
-   "risque": "incendie",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49935/rapex"
-  },
-  {
-   "fiche": "sr/01993/26",
-   "date": "2026-09-30",
-   "modeles": "x-trail voiture de tourisme.",
-   "fabrication": [
-    2021,
-    2026
-   ],
-   "motif": "le contrôleur de batterie lithium-ion (lbc) peut ne pas fournir de résultats de diagnostic fiables en raison d'effets parasites ou de fluctuations de la résistance du circuit, ce qui peut entraîner la détection incorrecte d'anomalies par les circuits intégrés surveillant la tension de la cellule de batterie. en conséquence, le système peut passer en mode de sécurité intégrée pendant la conduite du",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49897/rapex"
   },
   {
    "fiche": "sr/01682/26",
@@ -473,15 +545,6 @@ window.RAPPELS = {
    "motif": "les joints de l'essieu arrière peuvent ne pas avoir été serrés au couple requis pendant le montage. si un joint affecté se détache complètement, le conducteur peut remarquer un désalignement du volant lorsqu'il roule en ligne droite. dans les cas graves, l'articulation peut tomber en panne sans avertissement, entraînant une perte de contrôle directionnel de la roue arrière. bien que les freins res",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49815/rapex"
-  },
-  {
-   "fiche": "sr/01940/26",
-   "date": "2026-09-30",
-   "modeles": "série 1 (e81  e82  e87  e88) - série 3 (e90  e91  e92  e93) voiture de tourisme, équipée d'airbags takata.",
-   "fabrication": null,
-   "motif": "le propulseur dans l'airbag du conducteur peut se détériorer avec le temps. si les airbags se déploient, des fragments du gonfleur pourraient blesser les occupants du véhicule.",
-   "risque": "blessures",
-   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49890/rapex"
   },
   {
    "fiche": "sr/00958/25",
@@ -1057,6 +1120,18 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/48243/rapex"
   },
   {
+   "fiche": "sr/02287/26",
+   "date": "2026-08-21",
+   "modeles": "q3 voiture de tourisme.",
+   "fabrication": [
+    2025,
+    2026
+   ],
+   "motif": "un joint sur le générateur de gaz pyrotechnique dans les prétensionneurs de ceinture de sécurité avant peut ne pas avoir été correctement soudé. en cas d'accident, de petites pièces pourraient se détacher, ce qui augmenterait le risque de blessures pour les passagers.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49926/rapex"
+  },
+  {
    "fiche": "sr/02314/26",
    "date": "2026-08-21",
    "modeles": "transit custom, tourneo custom une fourgonnette.",
@@ -1067,6 +1142,18 @@ window.RAPPELS = {
    "motif": "des fissures dans la conduite de carburant pourraient entraîner une fuite de carburant au-dessus des systèmes de post-traitement des gaz d'échappement. si le carburant qui fuit entre en contact avec des composants chauds, il pourrait s'enflammer et provoquer un incendie du véhicule.",
    "risque": "incendie",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49928/rapex"
+  },
+  {
+   "fiche": "sr/02289/26",
+   "date": "2026-08-21",
+   "modeles": "qashqai voiture de tourisme.",
+   "fabrication": [
+    2025,
+    2026
+   ],
+   "motif": "en raison d'un mauvais étalonnage du logiciel, le contrôleur de batterie lithium-ion peut ne pas détecter de manière fiable les anomalies des cellules de batterie. il peut identifier incorrectement des défauts en raison d'interférences électriques ou de fluctuations de la résistance du circuit. en conséquence, le système peut passer en mode de sécurité intégrée pendant la conduite du véhicule, ce ",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49927/rapex"
   },
   {
    "fiche": "sr/02286/26",
@@ -1184,6 +1271,18 @@ window.RAPPELS = {
    "motif": "en raison de la carbonisation de l'huile et de la pression de contact élevée, la résistance de la chaîne de l'arbre à cames de 7 mm peut être réduite. cela peut provoquer la rupture de la chaîne de l'arbre à cames, entraînant une panne moteur. cela peut entraîner une perte de contrôle du véhicule et augmenter le risque d'accidents et de blessures.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47785/rapex"
+  },
+  {
+   "fiche": "sr/02180/26",
+   "date": "2026-08-07",
+   "modeles": "series 2, series 3, series 4, series 5, series 6,  series 7, x3, x4, x5, x6, z4 voiture de tourisme.",
+   "fabrication": [
+    2020,
+    2026
+   ],
+   "motif": "le démarreur rsw22 avec étanchéité renforcée à l'eau (rwt) peut subir une abrasion accrue du contact magnétique, provoquant l'accumulation de dépôts au point le plus bas à l'intérieur du relais. ces dépôts peuvent augmenter la résistance de contact du relais, entraînant des défaillances de démarrage ou des courts-circuits. si un court-circuit se produit, soit lors de la tentative de démarrage du v",
+   "risque": "incendie",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49935/rapex"
   },
   {
    "fiche": "sr/00135/26",
@@ -1390,6 +1489,18 @@ window.RAPPELS = {
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47795/rapex"
   },
   {
+   "fiche": "sr/01993/26",
+   "date": "2026-07-10",
+   "modeles": "x-trail voiture de tourisme.",
+   "fabrication": [
+    2021,
+    2026
+   ],
+   "motif": "le contrôleur de batterie lithium-ion (lbc) peut ne pas fournir de résultats de diagnostic fiables en raison d'effets parasites ou de fluctuations de la résistance du circuit, ce qui peut entraîner la détection incorrecte d'anomalies par les circuits intégrés surveillant la tension de la cellule de batterie. en conséquence, le système peut passer en mode de sécurité intégrée pendant la conduite du",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49897/rapex"
+  },
+  {
    "fiche": "sr/01992/26",
    "date": "2026-07-10",
    "modeles": "cherokee voiture particulière, permis d'exploitation d'homologation individuelle.",
@@ -1436,6 +1547,15 @@ window.RAPPELS = {
    "motif": "les ceintures de sécurité de la deuxième rangée peuvent ne pas avoir été fabriquées correctement et pourraient provoquer la défaillance des capteurs de sensibilité de la voiture. cela pourrait réduire l'effet protecteur des ceintures de sécurité et entraîner des blessures.",
    "risque": "blessures",
    "lien": "https://rappel.conso.gouv.fr/fiche-rappel/47676/rapex"
+  },
+  {
+   "fiche": "sr/01940/26",
+   "date": "2026-07-03",
+   "modeles": "série 1 (e81  e82  e87  e88) - série 3 (e90  e91  e92  e93) voiture de tourisme, équipée d'airbags takata.",
+   "fabrication": null,
+   "motif": "le propulseur dans l'airbag du conducteur peut se détériorer avec le temps. si les airbags se déploient, des fragments du gonfleur pourraient blesser les occupants du véhicule.",
+   "risque": "blessures",
+   "lien": "https://rappel.conso.gouv.fr/fiche-rappel/49890/rapex"
   },
   {
    "fiche": "sr/01914/26",
@@ -12003,2421 +12123,2437 @@ window.RAPPELS = {
  ],
  "par_modele": {
   "Alfa Romeo|Giulia": [
-   351,
-   479,
-   570,
-   679
+   361,
+   489,
+   580,
+   689
   ],
   "Alfa Romeo|Stelvio": [
-   351,
-   479,
-   570,
-   679
+   361,
+   489,
+   580,
+   689
   ],
   "Alpine|A110": [
-   234,
-   551,
-   1039,
-   1040
+   244,
+   561,
+   1049,
+   1050
   ],
   "Audi|A3": [
-   198,
-   423,
-   610,
-   651,
-   788
+   208,
+   433,
+   620,
+   661,
+   798
   ],
   "Audi|A4": [
-   165,
-   198,
-   216,
-   217,
-   423,
-   620,
-   647,
-   661,
-   670,
-   684,
-   819,
-   835,
-   837,
-   998
-  ],
-  "Audi|A5": [
-   165,
-   186,
-   198,
-   218,
-   310,
-   342,
-   620,
-   647,
-   661,
-   670,
-   819,
-   837,
-   998
-  ],
-  "Audi|A6": [
-   58,
-   59,
-   130,
-   186,
-   216,
-   217,
-   256,
-   310,
-   620,
-   622,
-   647,
-   661,
-   684,
-   819,
-   837,
-   901,
-   998
-  ],
-  "Audi|A8": [
-   217,
-   258,
-   365,
-   620,
-   622,
-   647,
-   669,
-   684,
-   837,
-   980,
-   999
-  ],
-  "Audi|E-Tron": [
-   186,
-   273,
-   310,
-   316,
-   322,
-   327,
-   328,
-   336,
-   363,
-   364,
-   418,
-   542,
-   610,
-   617,
-   621,
-   624,
-   647,
-   734,
-   837
-  ],
-  "Audi|Q2": [
-   13,
-   930
-  ],
-  "Audi|Q3": [
-   9,
-   24,
-   49,
-   165,
-   610,
-   670,
-   699,
-   758,
-   788,
-   930,
-   936,
-   986
-  ],
-  "Audi|Q5": [
-   100,
-   130,
-   198,
-   218,
-   256,
-   257,
-   620,
-   647,
-   819,
-   837,
-   956,
-   998,
-   1017
-  ],
-  "Audi|Q7": [
-   59,
-   165,
-   258,
-   337,
-   565,
-   620,
-   622,
-   647,
-   837,
-   980,
-   1003,
-   1008,
-   1011
-  ],
-  "Audi|Q8": [
-   59,
-   165,
-   258,
-   322,
-   337,
-   418,
-   622,
-   647,
-   837,
-   980,
-   1008
-  ],
-  "Audi|Rs4": [
-   216
-  ],
-  "Audi|Rs6": [
-   216
-  ],
-  "Audi|SQ5": [
-   218
-  ],
-  "Audi|Tt": [
-   217,
-   684,
-   699,
-   861
-  ],
-  "Bmw|I3": [
-   516,
-   636,
-   735,
-   754,
-   825
-  ],
-  "Bmw|M3": [
-   204,
-   206,
-   357,
-   386,
-   437,
-   455,
-   459,
-   496,
-   516,
-   569,
-   686,
-   804
-  ],
-  "Bmw|M5": [
-   138,
-   139,
-   194,
-   277,
-   459,
-   735
-  ],
-  "Bmw|Serie 1": [
-   39,
-   120
-  ],
-  "Bmw|Serie 3": [
-   39,
+   175,
    208,
-   211,
-   212
-  ],
-  "Bmw|Serie 5": [
-   203,
-   205,
-   208,
-   212
-  ],
-  "Bmw|Serie 7": [
-   212
-  ],
-  "Bmw|X1": [
-   126,
-   139,
-   206,
-   232,
-   244,
-   252,
-   267,
-   278,
-   352,
-   357,
-   396,
-   419,
-   420,
-   421,
-   437,
-   444,
-   455,
-   516,
-   528,
-   569,
-   735,
-   823,
-   825
-  ],
-  "Bmw|X2": [
-   126,
-   139,
-   252,
-   267,
-   278,
-   396,
-   516,
-   528,
-   735,
-   823,
-   825
-  ],
-  "Bmw|X3": [
-   31,
-   81,
-   111,
-   203,
-   206,
-   208,
-   212,
-   230,
-   233,
-   241,
-   262,
-   277,
-   308,
-   352,
-   357,
-   396,
-   400,
-   420,
-   430,
-   437,
-   455,
-   456,
-   459,
-   460,
-   528,
-   539,
-   563,
-   569,
-   822,
-   823,
-   828,
-   829,
-   899
-  ],
-  "Bmw|X4": [
-   31,
-   203,
-   208,
-   212,
-   262,
-   277,
-   396,
-   437,
-   459,
-   460,
-   563,
-   569,
-   828,
-   829
-  ],
-  "Bmw|X5": [
-   31,
-   126,
-   139,
-   153,
-   205,
-   208,
-   212,
-   233,
-   240,
-   261,
-   262,
-   277,
-   396,
-   420,
-   431,
-   437,
-   457,
-   459,
-   489,
-   528,
-   558,
-   569,
-   616,
-   804,
-   823,
-   826,
-   932
-  ],
-  "Bmw|X6": [
-   31,
-   126,
-   139,
-   212,
-   240,
-   261,
-   262,
-   396,
-   420,
-   431,
-   437,
-   455,
-   457,
-   459,
-   489,
-   558,
-   569,
-   804,
-   826,
-   827,
-   932,
-   1012
-  ],
-  "Chevrolet|Aveo": [
-   149,
-   223
-  ],
-  "Chevrolet|Cruze": [
-   149,
-   223
-  ],
-  "Chevrolet|Orlando": [
-   149,
-   223
-  ],
-  "Chevrolet|Trax": [
-   149,
-   223
-  ],
-  "Citroen|Berlingo": [
-   68,
-   76,
-   103,
-   183,
-   187,
-   228,
-   281,
-   284,
-   387,
-   606,
-   611,
-   710,
-   740,
-   894,
-   897,
-   969,
-   1075
-  ],
-  "Citroen|C-crosser": [
-   1055,
-   1056,
-   1077
-  ],
-  "Citroen|C-elysee": [
-   602,
-   740,
-   966,
-   1034,
-   1075
-  ],
-  "Citroen|C-zero": [
-   294,
-   811,
-   1045
-  ],
-  "Citroen|C1": [
-   812
-  ],
-  "Citroen|C3": [
-   7,
-   11,
-   56,
-   57,
-   76,
-   243,
-   281,
-   284,
-   298,
-   349,
-   374,
-   438,
-   503,
-   602,
-   606,
-   706,
-   737,
-   740,
-   772,
-   883,
-   954,
-   1036,
-   1047,
-   1063,
-   1086
-  ],
-  "Citroen|C3 Aircross": [
-   11,
-   56,
-   57,
-   76,
-   176,
-   243,
-   245,
-   284,
-   298,
-   897
-  ],
-  "Citroen|C3 Picasso": [
-   687,
-   740
-  ],
-  "Citroen|C4": [
-   57,
-   76,
-   78,
-   103,
    226,
-   245,
-   249,
-   281,
-   284,
-   297,
-   298,
-   503,
-   531,
-   606,
-   635,
-   675,
-   687,
-   740,
-   770,
-   772,
-   795,
-   813,
-   954,
-   1000,
-   1046,
-   1059,
-   1061,
-   1087,
-   1093,
-   1095
-  ],
-  "Citroen|C4 Picasso": [
-   76,
-   281,
-   284,
-   580,
-   606,
-   740,
-   1065,
-   1066,
-   1075,
-   1087
-  ],
-  "Citroen|C5": [
-   68,
-   76,
-   176,
-   235,
-   265,
-   275,
-   281,
-   284,
-   298,
-   361,
-   541,
-   580,
-   606,
-   739,
-   757,
-   798,
-   938,
-   954,
-   1087
-  ],
-  "Citroen|Ds3": [
-   503,
-   687,
-   740,
-   772,
-   1081
-  ],
-  "Citroen|Ds4": [
-   79,
-   503,
-   687,
-   740,
-   772,
-   795,
-   1087
-  ],
-  "Citroen|Ds5": [
-   79,
-   503,
-   740,
-   772
-  ],
-  "Citroen|Jumper": [
-   23,
-   101,
-   210,
-   281,
-   797
-  ],
-  "Citroen|Jumpy": [
-   68,
-   103,
-   168,
-   187,
-   236,
-   248,
-   253,
-   260,
-   264,
-   280,
-   281,
-   284,
-   323,
-   381,
-   416,
-   445,
-   512,
-   541,
-   577,
-   631,
-   635,
-   708,
-   709,
-   740,
-   773,
-   799,
-   800,
-   880,
-   885,
-   886,
-   892,
-   893,
-   903,
-   987,
-   989,
-   990,
-   1037,
-   1066,
-   1068,
-   1069,
-   1097
-  ],
-  "Citroen|Spacetourer": [
-   103,
-   168,
-   253,
-   264,
-   280,
-   281,
-   284,
-   381,
-   416,
-   512,
-   577,
-   631,
-   635,
-   708,
-   709,
-   773,
-   799,
-   800,
-   814,
-   880,
-   885,
-   886,
-   892,
-   893,
-   903,
-   987,
-   989,
-   990,
-   1034,
-   1066,
-   1069,
-   1097
-  ],
-  "Dacia|Dokker": [
-   1049,
-   1051
-  ],
-  "Dacia|Duster": [
-   122,
-   133,
-   134,
-   135,
-   268,
-   285,
-   889,
-   945,
-   1089
-  ],
-  "Dacia|Lodgy": [
-   1049,
-   1051
-  ],
-  "Dacia|Logan": [
-   805,
-   945,
-   948,
-   965,
-   1049,
-   1051,
-   1073
-  ],
-  "Dacia|Sandero": [
-   776,
-   805,
-   945,
-   965,
-   1049,
-   1051,
-   1073
-  ],
-  "Ds|Ds3": [
-   77,
-   105,
-   192,
-   282,
-   302,
-   317,
-   359,
-   463,
-   494,
-   696,
-   703,
-   711,
-   724,
-   817,
-   953,
-   1033
-  ],
-  "Ds|Ds4": [
-   33,
-   77,
-   158,
-   188,
-   214,
-   302,
-   318,
-   358,
-   494,
-   532,
-   533
-  ],
-  "Ds|Ds7": [
-   77,
-   110,
-   128,
-   178,
-   188,
-   214,
-   247,
-   325,
-   494,
-   552,
-   603,
-   604,
-   724,
-   746,
-   830,
-   949,
-   964
-  ],
-  "Fiat|500": [
-   382,
-   527,
-   792
-  ],
-  "Fiat|600": [
-   301,
-   413
-  ],
-  "Fiat|Doblo": [
-   181,
-   191,
-   312,
-   345,
-   390,
-   833
-  ],
-  "Fiat|Panda": [
-   0,
-   89,
-   197,
-   301
-  ],
-  "Fiat|Tipo": [
-   526,
-   529
-  ],
-  "Fiat|Ulysse": [
-   93,
-   312,
-   372,
-   582
-  ],
-  "Ford|C-max": [
-   47,
-   907,
-   1050
-  ],
-  "Ford|Ecosport": [
-   917
-  ],
-  "Ford|Edge": [
-   915
-  ],
-  "Ford|Explorer": [
-   14,
-   38,
-   53,
-   54,
-   55,
-   225,
-   292,
-   406,
-   534,
-   843
-  ],
-  "Ford|Fiesta": [
-   37,
-   411,
-   536,
-   665,
-   904,
-   1027
-  ],
-  "Ford|Focus": [
-   47,
-   229,
-   411,
-   466,
-   500,
-   523,
-   537,
-   628,
-   677,
-   843,
-   900,
-   907,
-   908,
-   910,
-   911,
-   917,
-   1026,
-   1050
-  ],
-  "Ford|Fusion": [
-   915
-  ],
-  "Ford|Galaxy": [
-   47,
-   667,
-   843,
-   905,
-   909,
-   1010,
-   1050
-  ],
-  "Ford|Ka": [
-   906
-  ],
-  "Ford|Kuga": [
-   47,
-   106,
-   189,
-   238,
-   411,
-   412,
-   428,
-   626,
-   843,
-   913,
-   916,
-   1050
-  ],
-  "Ford|Mondeo": [
-   47,
-   905,
-   909,
-   1050
-  ],
-  "Ford|Puma": [
-   37,
-   99,
-   411,
-   665,
-   843,
-   912,
-   914
-  ],
-  "Ford|S-max": [
-   47,
-   667,
-   843,
-   909,
-   1010,
-   1050
-  ],
-  "Ford|Tourneo": [
-   3,
-   30,
-   37,
-   88,
-   99,
-   300,
-   367
-  ],
-  "Honda|Accord": [
-   557,
-   559
-  ],
-  "Honda|Civic": [
-   90,
-   129,
-   136,
-   250,
-   319,
-   353,
+   227,
    433,
-   442,
-   557,
-   559
-  ],
-  "Honda|Cr-v": [
-   104,
-   129,
-   250,
-   333,
-   353,
-   433,
-   557,
-   559,
-   947
-  ],
-  "Honda|Hr-v": [
-   90,
-   250,
-   433
-  ],
-  "Honda|Insight": [
-   557
-  ],
-  "Honda|Jazz": [
-   136,
-   522,
-   557
-  ],
-  "Hyundai|Coupe": [
-   64
-  ],
-  "Hyundai|I10": [
-   199,
-   283,
-   346,
-   510
-  ],
-  "Hyundai|I20": [
-   156,
-   270,
-   330,
-   660
-  ],
-  "Hyundai|I30": [
-   154,
-   498,
-   853
-  ],
-  "Hyundai|I40": [
-   383,
-   660
-  ],
-  "Hyundai|Ioniq": [
-   27,
-   113,
-   155,
-   329,
-   506,
-   612,
-   736
-  ],
-  "Hyundai|Ix35": [
-   347,
-   511,
-   660
-  ],
-  "Hyundai|Kona": [
-   123,
-   207,
-   224,
-   513,
-   736
-  ],
-  "Hyundai|Santa Fe": [
-   48,
-   131,
-   397,
-   440,
-   441,
-   507,
-   852
-  ],
-  "Hyundai|Tucson": [
-   73,
-   344,
-   453,
-   498,
-   509,
-   733,
-   781,
-   836
-  ],
-  "Hyundai|Veloster": [
-   660
-  ],
-  "Infiniti|Q30": [
-   824
-  ],
-  "Jaguar|E-pace": [
-   41,
-   94,
-   117,
-   320,
-   597,
-   789
-  ],
-  "Jaguar|F-pace": [
-   42,
-   117,
-   157,
-   320,
-   377,
-   461,
-   562,
-   789
-  ],
-  "Jaguar|Xe": [
-   42,
-   157,
-   320,
-   377,
-   789
-  ],
-  "Jaguar|Xf": [
-   42,
-   51,
-   157,
-   320,
-   377,
-   789
-  ],
-  "Jaguar|Xj": [
-   891
-  ],
-  "Jeep|Cherokee": [
-   116,
-   946
-  ],
-  "Jeep|Grand  Cherokee": [
-   200,
-   854
-  ],
-  "Jeep|Renegade": [
-   150,
-   391
-  ],
-  "Jeep|Wrangler": [
-   71,
-   200,
-   478,
-   668
-  ],
-  "Kia|Carens": [
-   62
-  ],
-  "Kia|Carnival": [
-   692
-  ],
-  "Kia|Niro": [
-   140,
-   163,
-   341,
-   499,
-   750
-  ],
-  "Kia|Optima": [
-   50,
-   356,
-   495
-  ],
-  "Kia|Picanto": [
-   61,
-   141,
-   146
-  ],
-  "Kia|Rio": [
-   124,
-   355
-  ],
-  "Kia|Sorento": [
-   288,
-   484,
-   495,
-   508,
-   571,
-   627,
-   689,
-   692
-  ],
-  "Kia|Soul": [
-   125,
-   163,
-   289,
-   290,
-   594,
+   630,
+   657,
    671,
-   691,
-   750
-  ],
-  "Kia|Sportage": [
-   63,
-   115,
-   354,
-   403,
-   495,
-   499,
-   676
-  ],
-  "Kia|Stonic": [
-   141
-  ],
-  "Kia|XCeed": [
-   127,
-   627
-  ],
-  "Lancia|Ypsilon": [
-   169,
-   193,
-   242
-  ],
-  "Land Rover|Defender": [
-   28,
-   46,
-   72,
-   85,
-   376,
-   379,
-   467,
-   488,
-   517,
-   546,
-   561,
-   752
-  ],
-  "Land Rover|Discovery": [
-   17,
-   20,
-   21,
-   28,
-   46,
-   52,
-   376,
-   483,
-   490,
-   546,
-   702,
-   752,
-   790,
-   895,
-   896
-  ],
-  "Land Rover|Range Rover": [
-   17,
-   20,
-   21,
-   26,
-   28,
-   46,
-   91,
-   185,
-   311,
-   335,
-   376,
-   378,
-   380,
-   384,
-   385,
-   417,
-   422,
-   468,
-   475,
-   490,
-   546,
-   553,
-   561,
-   598,
-   664,
-   890,
-   895
-  ],
-  "Land Rover|Range Rover Velar": [
-   46,
-   376,
-   490,
-   561
-  ],
-  "Lexus|Is": [
-   434
-  ],
-  "Lexus|Nx": [
-   18,
-   144,
-   448
-  ],
-  "Lexus|UX": [
-   145
-  ],
-  "Maserati|Ghibli": [
-   613
-  ],
-  "Maserati|Levante": [
-   599,
-   613
-  ],
-  "Maserati|Quattroporte": [
-   613
-  ],
-  "Mazda|2": [
-   339,
-   718,
-   720
-  ],
-  "Mazda|3": [
-   593,
-   607,
-   609,
-   715,
-   720,
-   727,
-   728,
-   729,
-   730,
-   731,
-   747,
-   802,
-   993
-  ],
-  "Mazda|323": [
-   601
-  ],
-  "Mazda|5": [
-   339,
-   600,
-   609
-  ],
-  "Mazda|6": [
-   596,
-   609,
-   618,
-   715,
-   720,
-   727,
-   730,
-   760,
-   1015,
-   1071
-  ],
-  "Mazda|CX-3": [
-   595,
-   609,
-   720
-  ],
-  "Mazda|CX-30": [
-   638,
-   728,
-   749,
-   751,
-   866,
-   993
-  ],
-  "Mazda|Cx-5": [
-   609,
-   715,
-   717,
-   720,
-   727,
-   730,
-   991
-  ],
-  "Mazda|Mx-5": [
-   720,
-   732
-  ],
-  "Mazda|Rx-8": [
-   596,
-   760
-  ],
-  "Mercedes|300": [
-   641
-  ],
-  "Mercedes|AMG GT": [
-   137,
-   331,
-   332,
-   366,
-   469,
-   501,
-   535,
-   652,
-   744,
-   807,
-   840,
-   845,
-   937,
-   967,
-   976
-  ],
-  "Mercedes|Classe A": [
-   469,
-   471,
-   524,
-   723,
-   764,
-   845,
-   862,
-   920
-  ],
-  "Mercedes|Classe B": [
-   764,
-   845
-  ],
-  "Mercedes|Classe C": [
-   469,
-   470,
-   525,
-   641,
-   753,
-   759,
+   680,
+   694,
+   829,
    845,
    847,
-   862,
-   941,
-   967
+   1008
   ],
-  "Mercedes|Classe Cls": [
-   845
-  ],
-  "Mercedes|Classe E": [
-   469,
-   515,
-   759,
-   780,
-   845,
-   847
-  ],
-  "Mercedes|Classe G": [
-   501
-  ],
-  "Mercedes|Classe S": [
-   469,
-   470,
-   481,
-   501,
-   515,
-   845,
-   862,
-   984
-  ],
-  "Mercedes|Sl": [
-   114,
-   331,
-   469,
-   472,
-   744,
-   845
-  ],
-  "Mercedes|Slk": [
-   744,
-   845,
-   962
-  ],
-  "Mercedes|Sprinter": [
-   435,
-   491,
-   505,
-   518,
-   519,
-   572,
-   673,
-   688,
-   842,
-   846,
-   848,
-   849,
-   858,
-   918,
-   919,
-   940,
-   942,
-   944,
-   952,
-   958,
-   959,
-   963,
-   973,
-   982,
-   996,
-   1028,
-   1032
-  ],
-  "Mercedes|V": [
-   486,
-   514,
-   672,
-   682,
-   821,
-   842,
-   851,
-   855,
-   959,
-   970,
-   992,
-   1019,
-   1023,
-   1029
-  ],
-  "Mercedes|Viano": [
-   427,
-   521,
-   959
-  ],
-  "Mini|Countryman": [
-   74,
-   86,
-   92,
-   119,
-   315,
-   326,
-   530
-  ],
-  "Mini|Mini": [
-   119,
-   530
-  ],
-  "Mitsubishi|Colt": [
-   15
-  ],
-  "Mitsubishi|Eclipse": [
-   785
-  ],
-  "Mitsubishi|Outlander": [
-   850
-  ],
-  "Mitsubishi|Pajero": [
-   762
-  ],
-  "Nissan|Juke": [
-   502,
-   567,
-   859,
-   925
-  ],
-  "Nissan|Leaf": [
-   480,
-   860
-  ],
-  "Nissan|Micra": [
-   190,
-   568
-  ],
-  "Nissan|Note": [
-   556,
-   859
-  ],
-  "Nissan|Pulsar": [
-   859
-  ],
-  "Nissan|Qashqai": [
-   25,
-   121,
-   251,
-   859
-  ],
-  "Nissan|Terrano": [
-   674
-  ],
-  "Nissan|X-trail": [
-   32,
-   674
-  ],
-  "Opel|Astra": [
-   166,
-   303,
-   426,
-   575,
-   663,
-   681
-  ],
-  "Opel|Cascada": [
-   303
-  ],
-  "Opel|Combo": [
-   108,
-   182,
-   393,
-   765,
-   856,
-   1041
-  ],
-  "Opel|Corsa": [
-   108,
-   296,
-   487,
-   615,
-   639,
-   697,
-   743,
-   763,
-   766
-  ],
-  "Opel|Crossland X": [
-   108,
-   1041
-  ],
-  "Opel|Frontera": [
-   196
-  ],
-  "Opel|Grandland X": [
-   108,
-   161,
-   164,
-   239,
-   321,
-   548,
-   579,
-   712,
-   721,
-   741,
-   745,
-   771,
-   794,
-   803,
-   831,
-   832,
-   995,
-   1041,
-   1064,
-   1074
-  ],
-  "Opel|Insignia": [
-   375,
-   439,
-   742,
-   761,
-   768
-  ],
-  "Opel|Meriva": [
-   303
-  ],
-  "Opel|Mokka": [
-   160,
-   239,
-   303,
-   614,
-   693,
-   793
-  ],
-  "Opel|Vectra": [
-   303
-  ],
-  "Opel|Zafira": [
-   108,
-   109,
-   171,
-   263,
-   303,
-   371,
-   584,
-   592,
-   633,
-   646,
-   680,
-   700,
-   713,
-   755,
-   767,
-   769,
-   815,
-   868
-  ],
-  "Peugeot|108": [
-   779
-  ],
-  "Peugeot|2008": [
-   60,
-   75,
-   83,
-   107,
+  "Audi|A5": [
    175,
-   246,
-   286,
-   299,
-   306,
-   388,
-   398,
-   497,
-   520,
-   574,
-   605,
+   196,
+   208,
+   228,
+   320,
+   352,
    630,
-   648,
-   775,
-   881,
-   951,
+   657,
+   671,
+   680,
+   829,
+   847,
+   1008
+  ],
+  "Audi|A6": [
+   63,
+   64,
+   140,
+   196,
+   226,
+   227,
+   266,
+   320,
+   630,
+   632,
+   657,
+   671,
+   694,
+   829,
+   847,
+   911,
+   1008
+  ],
+  "Audi|A8": [
+   227,
+   268,
+   375,
+   630,
+   632,
+   657,
+   679,
+   694,
+   847,
+   990,
    1009
   ],
-  "Peugeot|208": [
-   29,
-   60,
-   69,
-   75,
-   83,
-   107,
-   162,
-   170,
-   286,
-   295,
-   299,
-   306,
-   348,
+  "Audi|E-Tron": [
+   196,
+   283,
+   320,
+   326,
+   332,
+   337,
+   338,
+   346,
    373,
-   398,
-   402,
-   414,
-   462,
-   497,
-   520,
-   544,
-   574,
-   576,
-   605,
-   630,
-   645,
-   648,
-   695,
-   705,
-   775,
-   867,
-   871,
-   874,
-   951,
-   955,
-   994,
-   1009,
-   1048,
-   1080,
-   1088
+   374,
+   428,
+   552,
+   620,
+   627,
+   631,
+   634,
+   657,
+   744,
+   847
   ],
-  "Peugeot|3008": [
-   6,
-   75,
-   80,
-   82,
-   112,
-   159,
+  "Audi|Q2": [
+   20,
+   940
+  ],
+  "Audi|Q3": [
+   31,
+   54,
+   93,
    175,
-   177,
-   213,
-   231,
-   276,
-   286,
-   299,
-   324,
-   350,
-   360,
-   389,
-   398,
-   497,
-   543,
-   560,
-   605,
-   640,
-   643,
-   756,
-   775,
-   810,
-   881,
-   882,
-   887,
-   902,
-   924,
-   951,
-   1014,
-   1035,
-   1070,
-   1072,
-   1079,
-   1090,
-   1099
+   620,
+   680,
+   709,
+   768,
+   798,
+   940,
+   946,
+   996
   ],
-  "Peugeot|308": [
-   67,
-   69,
-   75,
-   159,
-   175,
-   231,
-   286,
-   287,
-   299,
-   305,
-   360,
-   398,
-   474,
-   497,
-   543,
-   573,
-   605,
-   608,
-   637,
-   775,
-   881,
-   951,
-   961,
-   1070,
-   1076,
-   1090
-  ],
-  "Peugeot|4007": [
-   1054,
-   1057,
-   1078
-  ],
-  "Peugeot|4008": [
-   943,
-   1060,
-   1062,
-   1091,
-   1096
-  ],
-  "Peugeot|5008": [
-   6,
-   75,
-   80,
-   82,
-   112,
-   159,
-   175,
-   177,
-   213,
-   231,
-   259,
-   286,
-   299,
-   350,
-   360,
-   389,
-   398,
-   497,
-   605,
-   756,
-   775,
-   809,
-   881,
-   951,
-   1014,
-   1043,
-   1058,
-   1070,
-   1090,
-   1092
-  ],
-  "Peugeot|508": [
-   75,
-   246,
-   259,
-   276,
-   286,
-   324,
-   497,
-   543,
-   560,
-   573,
-   640,
-   643,
-   649,
-   775,
-   810,
-   870,
-   882,
-   1090
-  ],
-  "Peugeot|Boxer": [
-   22,
-   102,
-   209,
-   286,
-   497,
-   796
-  ],
-  "Peugeot|Ion": [
-   293,
-   719,
-   1044
-  ],
-  "Peugeot|Partner": [
-   67,
-   69,
-   75,
-   107,
-   179,
-   180,
-   227,
-   286,
-   388,
-   398,
-   497,
-   725,
-   775,
-   857,
-   879,
-   884,
-   951,
-   955,
-   1076
-  ],
-  "Peugeot|Rifter": [
-   67,
-   69,
-   75,
-   107,
-   179,
-   180,
-   227,
-   286,
-   388,
-   392,
-   497,
-   725,
-   857,
-   879,
-   884,
-   955
-  ],
-  "Peugeot|Traveller": [
-   16,
-   107,
-   118,
-   237,
-   279,
-   286,
-   370,
-   405,
-   446,
-   447,
-   497,
-   520,
-   578,
-   644,
-   678,
-   694,
-   707,
-   774,
-   775,
-   869,
-   872,
-   873,
-   875,
-   876,
-   877,
-   878,
-   931,
-   933,
-   935,
-   988,
-   1067,
-   1070,
-   1098
-  ],
-  "Porsche|911": [
-   12,
-   40,
-   44,
+  "Audi|Q5": [
+   108,
+   140,
+   208,
+   228,
    266,
-   550,
-   591,
-   784,
-   801,
-   838
+   267,
+   630,
+   657,
+   829,
+   847,
+   966,
+   1008,
+   1027
   ],
-  "Porsche|Boxster": [
-   492,
-   656,
-   787,
-   839
+  "Audi|Q7": [
+   64,
+   175,
+   268,
+   347,
+   575,
+   630,
+   632,
+   657,
+   847,
+   990,
+   1013,
+   1018,
+   1021
   ],
-  "Porsche|Cayenne": [
-   45,
-   655,
-   726,
-   738,
-   783,
-   834
+  "Audi|Q8": [
+   64,
+   175,
+   268,
+   332,
+   347,
+   428,
+   632,
+   657,
+   847,
+   990,
+   1018
   ],
-  "Porsche|Cayman": [
-   492,
-   656,
-   787,
+  "Audi|Rs4": [
+   226
+  ],
+  "Audi|Rs6": [
+   226
+  ],
+  "Audi|SQ5": [
+   228
+  ],
+  "Audi|Tt": [
+   227,
+   694,
+   709,
+   871
+  ],
+  "Bmw|I3": [
+   526,
+   646,
+   745,
+   764,
+   835
+  ],
+  "Bmw|M3": [
+   214,
+   216,
+   367,
+   396,
+   447,
+   465,
+   469,
+   506,
+   526,
+   579,
+   696,
+   814
+  ],
+  "Bmw|M5": [
+   148,
+   149,
+   204,
+   287,
+   469,
+   745
+  ],
+  "Bmw|Serie 1": [
+   129,
+   130
+  ],
+  "Bmw|Serie 3": [
+   129,
+   218,
+   221,
+   222
+  ],
+  "Bmw|Serie 5": [
+   213,
+   215,
+   218,
+   222
+  ],
+  "Bmw|Serie 7": [
+   222
+  ],
+  "Bmw|X1": [
+   0,
+   136,
+   149,
+   216,
+   242,
+   254,
+   262,
+   277,
+   288,
+   362,
+   367,
+   406,
+   429,
+   430,
+   431,
+   447,
+   454,
+   465,
+   526,
+   538,
+   579,
+   745,
+   833,
+   835
+  ],
+  "Bmw|X2": [
+   136,
+   149,
+   262,
+   277,
+   288,
+   406,
+   526,
+   538,
+   745,
+   833,
+   835
+  ],
+  "Bmw|X3": [
+   0,
+   86,
+   106,
+   119,
+   213,
+   216,
+   218,
+   222,
+   240,
+   243,
+   251,
+   272,
+   287,
+   318,
+   362,
+   367,
+   406,
+   410,
+   430,
+   440,
+   447,
+   465,
+   466,
+   469,
+   470,
+   538,
+   549,
+   573,
+   579,
+   832,
+   833,
+   838,
+   839,
+   909
+  ],
+  "Bmw|X4": [
+   0,
+   106,
+   213,
+   218,
+   222,
+   272,
+   287,
+   406,
+   447,
+   469,
+   470,
+   573,
+   579,
    838,
    839
   ],
-  "Porsche|Macan": [
-   493,
-   538,
-   786
-  ],
-  "Porsche|Panamera": [
-   266,
-   272,
-   538,
-   545,
-   658
-  ],
-  "Porsche|Taycan": [
-   34,
-   35,
-   36,
+  "Bmw|X5": [
+   0,
+   106,
+   136,
+   149,
+   163,
+   215,
+   218,
+   222,
+   243,
+   250,
    271,
-   343,
-   564,
-   656,
-   658,
-   784
+   272,
+   287,
+   406,
+   430,
+   441,
+   447,
+   467,
+   469,
+   499,
+   538,
+   568,
+   579,
+   626,
+   814,
+   833,
+   836,
+   942
   ],
-  "Renault|Arkana": [
-   184
+  "Bmw|X6": [
+   0,
+   106,
+   136,
+   149,
+   222,
+   250,
+   271,
+   272,
+   406,
+   430,
+   441,
+   447,
+   465,
+   467,
+   469,
+   499,
+   568,
+   579,
+   814,
+   836,
+   837,
+   942,
+   1022
   ],
-  "Renault|Captur": [
-   143,
-   151,
-   152,
-   888,
-   974,
-   1016,
-   1018,
-   1052,
-   1083,
-   1084
+  "Chevrolet|Aveo": [
+   159,
+   233
   ],
-  "Renault|Clio": [
-   174,
-   555,
-   1016,
-   1018,
-   1021,
-   1052,
-   1083,
-   1084
+  "Chevrolet|Cruze": [
+   159,
+   233
   ],
-  "Renault|Espace": [
-   151,
-   152,
-   452,
-   922,
-   1030
+  "Chevrolet|Orlando": [
+   159,
+   233
   ],
-  "Renault|Kadjar": [
-   950,
-   972
+  "Chevrolet|Trax": [
+   159,
+   233
   ],
-  "Renault|Kangoo": [
+  "Citroen|Berlingo": [
+   9,
+   73,
+   81,
+   111,
+   193,
+   197,
+   238,
    291,
-   464,
-   898,
-   1031,
-   1052
+   294,
+   397,
+   616,
+   621,
+   720,
+   750,
+   904,
+   907,
+   979,
+   1085
   ],
-  "Renault|Koleos": [
-   313,
-   368
+  "Citroen|C-crosser": [
+   1065,
+   1066,
+   1087
   ],
-  "Renault|Megane": [
-   151,
-   152,
-   454,
-   540,
-   549,
-   554,
-   968,
-   972,
-   1038,
-   1053
+  "Citroen|C-elysee": [
+   612,
+   750,
+   976,
+   1044,
+   1085
   ],
-  "Renault|Scenic": [
-   151,
-   152,
-   968,
-   1030,
-   1082
+  "Citroen|C-zero": [
+   304,
+   821,
+   1055
   ],
-  "Renault|Talisman": [
-   968,
-   1030
+  "Citroen|C1": [
+   822
   ],
-  "Renault|Twingo": [
-   722
+  "Citroen|C3": [
+   10,
+   17,
+   61,
+   62,
+   81,
+   253,
+   291,
+   294,
+   308,
+   359,
+   384,
+   448,
+   513,
+   612,
+   616,
+   716,
+   747,
+   750,
+   782,
+   893,
+   964,
+   1046,
+   1057,
+   1073,
+   1096
   ],
-  "Renault|Zoe": [
-   407,
-   451,
-   547,
-   923,
-   1018,
-   1084,
+  "Citroen|C3 Aircross": [
+   10,
+   61,
+   62,
+   81,
+   186,
+   253,
+   255,
+   294,
+   308,
+   907
+  ],
+  "Citroen|C3 Picasso": [
+   697,
+   750
+  ],
+  "Citroen|C4": [
+   62,
+   81,
+   83,
+   111,
+   236,
+   255,
+   259,
+   291,
+   294,
+   307,
+   308,
+   513,
+   541,
+   616,
+   645,
+   685,
+   697,
+   750,
+   780,
+   782,
+   805,
+   823,
+   964,
+   1010,
+   1056,
+   1069,
+   1071,
+   1097,
+   1103,
+   1105
+  ],
+  "Citroen|C4 Picasso": [
+   81,
+   291,
+   294,
+   590,
+   616,
+   750,
+   1075,
+   1076,
    1085,
-   1094
+   1097
   ],
-  "Seat|Alhambra": [
-   147,
-   148,
-   1025
-  ],
-  "Seat|Altea": [
-   147,
-   148
-  ],
-  "Seat|Arona": [
-   309,
-   748,
-   983
-  ],
-  "Seat|Ateca": [
-   8,
-   666
-  ],
-  "Seat|Exeo": [
-   219
-  ],
-  "Seat|Ibiza": [
-   309,
-   748,
-   983,
-   1001
-  ],
-  "Seat|Leon": [
-   147,
-   148,
-   172,
-   473,
-   642,
-   662,
-   690,
-   701
-  ],
-  "Seat|Toledo": [
-   147,
-   172
-  ],
-  "Skoda|Citigo": [
-   10,
-   43,
-   87,
-   201
-  ],
-  "Skoda|Fabia": [
-   10,
-   43,
-   87,
-   201,
-   307,
-   482,
-   716
-  ],
-  "Skoda|Kamiq": [
-   927,
-   1013
-  ],
-  "Skoda|Karoq": [
-   5,
-   43,
-   928
-  ],
-  "Skoda|Kodiaq": [
-   5,
-   10,
-   43,
-   84,
-   87,
-   698,
-   926,
-   928
-  ],
-  "Skoda|Octavia": [
-   5,
-   10,
-   43,
-   87,
-   201,
-   476,
-   588,
-   698,
-   926,
-   971
-  ],
-  "Skoda|Rapid": [
-   10,
-   43,
-   87,
-   201
-  ],
-  "Skoda|Roomster": [
-   10,
-   43,
-   87,
-   201
-  ],
-  "Skoda|Scala": [
-   927,
-   1013
-  ],
-  "Skoda|Superb": [
-   5,
-   10,
-   43,
-   87,
-   201,
-   307,
-   588,
-   698
-  ],
-  "Skoda|Yeti": [
-   10,
-   87,
-   201
-  ],
-  "Subaru|Forester": [
-   816,
-   1042
-  ],
-  "Subaru|Impreza": [
-   1042
-  ],
-  "Subaru|Legacy": [
-   1002
-  ],
-  "Subaru|Xv": [
-   1042
-  ],
-  "Suzuki|Grand Vitara": [
-   215
-  ],
-  "Suzuki|Ignis": [
-   254
-  ],
-  "Suzuki|Jimny": [
-   202
-  ],
-  "Suzuki|Swift": [
-   254,
-   395
-  ],
-  "Suzuki|Sx4": [
-   274
-  ],
-  "Suzuki|Vitara": [
-   274,
-   395
-  ],
-  "Tesla|Model 3": [
-   4,
-   425,
-   458,
-   504
-  ],
-  "Tesla|Model Y": [
-   425,
-   458,
-   504,
-   704
-  ],
-  "Toyota|Auris": [
-   409
-  ],
-  "Toyota|Avensis": [
-   432,
-   436
-  ],
-  "Toyota|Aygo": [
-   401,
-   629,
-   632,
-   634
-  ],
-  "Toyota|C-hr": [
-   409,
-   450
-  ],
-  "Toyota|Corolla": [
-   409,
-   432
-  ],
-  "Toyota|Land Cruiser": [
-   401
-  ],
-  "Toyota|Prius": [
-   195,
-   429,
-   581,
-   818
-  ],
-  "Toyota|Prius+": [
-   581
-  ],
-  "Toyota|Verso": [
-   2,
-   95,
-   96,
-   97,
-   98,
-   142,
-   167,
-   269,
-   369,
-   399,
-   408,
-   432,
-   477,
-   566
-  ],
-  "Toyota|Yaris": [
-   401,
-   410,
-   449,
-   450
-  ],
-  "Volkswagen|Arteon": [
-   589,
+  "Citroen|C5": [
+   73,
+   81,
+   186,
+   245,
+   275,
+   285,
+   291,
+   294,
+   308,
+   371,
+   551,
    590,
-   659,
-   782,
-   791,
-   863
-  ],
-  "Volkswagen|Bora": [
-   1022
-  ],
-  "Volkswagen|Caddy": [
-   65,
-   415,
-   443,
-   1020
-  ],
-  "Volkswagen|California": [
-   394,
-   485,
-   587
-  ],
-  "Volkswagen|Caravelle": [
-   1
-  ],
-  "Volkswagen|Eos": [
-   221,
-   334
-  ],
-  "Volkswagen|Fox": [
-   220,
-   334,
-   424,
-   465,
-   583,
-   1022
-  ],
-  "Volkswagen|Golf": [
-   173,
-   221,
-   314,
-   334,
-   465,
-   589,
-   590,
-   625,
-   791,
-   921,
-   934,
-   978,
-   1022
-  ],
-  "Volkswagen|Jetta": [
-   625,
-   1022
-  ],
-  "Volkswagen|Multivan": [
-   585
-  ],
-  "Volkswagen|New Beetle": [
-   1022
-  ],
-  "Volkswagen|Passat": [
-   173,
-   220,
-   221,
-   222,
-   304,
-   334,
-   424,
-   589,
-   590,
-   659,
-   782,
-   863,
-   1022
-  ],
-  "Volkswagen|Polo": [
-   220,
-   221,
-   222,
-   304,
-   334,
-   465,
-   583,
-   714,
-   820,
-   865,
-   985,
-   1022
-  ],
-  "Volkswagen|Sharan": [
-   221,
-   334
-  ],
-  "Volkswagen|T-cross": [
-   586,
-   864
-  ],
-  "Volkswagen|T-roc": [
-   132,
-   404,
-   589,
-   654,
-   934
-  ],
-  "Volkswagen|Tiguan": [
-   66,
-   340,
-   362,
-   589,
-   590,
-   625,
-   653,
-   657,
+   616,
+   749,
+   767,
    808,
-   934,
-   997,
-   1022,
-   1024
+   948,
+   964,
+   1097
   ],
-  "Volkswagen|Tiguan Allspace": [
-   19,
-   70,
+  "Citroen|Ds3": [
+   513,
+   697,
+   750,
+   782,
+   1091
+  ],
+  "Citroen|Ds4": [
+   84,
+   513,
+   697,
+   750,
+   782,
+   805,
+   1097
+  ],
+  "Citroen|Ds5": [
+   84,
+   513,
+   750,
+   782
+  ],
+  "Citroen|Jumper": [
+   32,
+   109,
+   220,
+   291,
+   807
+  ],
+  "Citroen|Jumpy": [
+   73,
+   111,
+   178,
+   197,
+   246,
+   258,
+   263,
+   270,
+   274,
+   290,
+   291,
+   294,
+   333,
+   391,
+   426,
+   455,
+   522,
+   551,
+   587,
+   641,
+   645,
+   718,
+   719,
+   750,
+   783,
+   809,
+   810,
+   890,
+   895,
+   896,
+   902,
+   903,
+   913,
+   997,
+   999,
+   1000,
+   1047,
+   1076,
+   1078,
+   1079,
+   1107
+  ],
+  "Citroen|Spacetourer": [
+   111,
+   178,
+   263,
+   274,
+   290,
+   291,
+   294,
+   391,
+   426,
+   522,
+   587,
+   641,
+   645,
+   718,
+   719,
+   783,
+   809,
+   810,
+   824,
+   890,
+   895,
+   896,
+   902,
+   903,
+   913,
+   997,
+   999,
+   1000,
+   1044,
+   1076,
+   1079,
+   1107
+  ],
+  "Dacia|Dokker": [
+   1059,
+   1061
+  ],
+  "Dacia|Duster": [
+   132,
+   143,
+   144,
+   145,
+   278,
+   295,
+   899,
+   955,
+   1099
+  ],
+  "Dacia|Lodgy": [
+   1059,
+   1061
+  ],
+  "Dacia|Logan": [
+   815,
+   955,
+   958,
+   975,
+   1059,
+   1061,
+   1083
+  ],
+  "Dacia|Sandero": [
+   786,
+   815,
+   955,
+   975,
+   1059,
+   1061,
+   1083
+  ],
+  "Ds|Ds3": [
+   8,
+   82,
+   113,
+   202,
+   292,
+   312,
+   327,
+   369,
+   473,
+   504,
+   706,
+   713,
+   721,
+   734,
+   827,
+   963,
+   1043
+  ],
+  "Ds|Ds4": [
+   39,
+   82,
+   168,
+   198,
+   224,
+   312,
+   328,
+   368,
+   504,
+   542,
+   543
+  ],
+  "Ds|Ds7": [
+   82,
+   118,
+   138,
+   188,
+   198,
+   224,
+   257,
+   335,
+   504,
+   562,
+   613,
+   614,
+   734,
+   756,
+   840,
+   959,
+   974
+  ],
+  "Fiat|500": [
+   392,
+   537,
+   802
+  ],
+  "Fiat|600": [
+   311,
+   423
+  ],
+  "Fiat|Doblo": [
+   191,
+   201,
+   322,
+   355,
+   400,
+   843
+  ],
+  "Fiat|Panda": [
+   5,
+   11,
+   96,
+   207,
+   311
+  ],
+  "Fiat|Tipo": [
+   536,
+   539
+  ],
+  "Fiat|Ulysse": [
+   100,
+   322,
+   382,
+   592
+  ],
+  "Ford|C-max": [
+   52,
+   917,
+   1060
+  ],
+  "Ford|Ecosport": [
+   927
+  ],
+  "Ford|Edge": [
+   2,
+   925
+  ],
+  "Ford|Explorer": [
+   21,
+   44,
+   58,
+   59,
+   60,
+   235,
+   302,
+   416,
+   544,
+   853
+  ],
+  "Ford|Fiesta": [
+   43,
+   421,
+   546,
+   675,
+   914,
+   1037
+  ],
+  "Ford|Focus": [
+   52,
+   239,
+   421,
+   476,
+   510,
+   533,
+   547,
+   638,
+   687,
+   853,
+   910,
+   917,
+   918,
+   920,
+   921,
+   927,
+   1036,
+   1060
+  ],
+  "Ford|Fusion": [
+   925
+  ],
+  "Ford|Galaxy": [
+   52,
+   677,
+   853,
+   915,
+   919,
+   1020,
+   1060
+  ],
+  "Ford|Ka": [
+   916
+  ],
+  "Ford|Kuga": [
+   52,
+   114,
+   199,
+   248,
+   421,
+   422,
+   438,
+   636,
+   853,
+   923,
+   926,
+   1060
+  ],
+  "Ford|Mondeo": [
+   52,
+   915,
+   919,
+   1060
+  ],
+  "Ford|Puma": [
+   43,
+   107,
+   421,
+   675,
+   853,
+   922,
+   924
+  ],
+  "Ford|S-max": [
+   52,
+   677,
+   853,
+   919,
+   1020,
+   1060
+  ],
+  "Ford|Tourneo": [
+   12,
+   38,
+   43,
+   94,
+   107,
+   310,
+   377
+  ],
+  "Honda|Accord": [
+   567,
+   569
+  ],
+  "Honda|Civic": [
+   97,
+   139,
+   146,
+   260,
+   329,
+   363,
+   443,
+   452,
+   567,
+   569
+  ],
+  "Honda|Cr-v": [
+   112,
+   139,
+   260,
+   343,
+   363,
+   443,
+   567,
+   569,
    957
   ],
-  "Volkswagen|Touareg": [
-   255,
-   338,
+  "Honda|Hr-v": [
+   97,
+   260,
+   443
+  ],
+  "Honda|Insight": [
+   567
+  ],
+  "Honda|Jazz": [
+   146,
+   532,
+   567
+  ],
+  "Hyundai|Coupe": [
+   69
+  ],
+  "Hyundai|I10": [
+   209,
+   293,
+   356,
+   520
+  ],
+  "Hyundai|I20": [
+   166,
+   280,
+   340,
+   670
+  ],
+  "Hyundai|I30": [
+   164,
+   508,
+   863
+  ],
+  "Hyundai|I40": [
+   393,
+   670
+  ],
+  "Hyundai|Ioniq": [
+   34,
+   121,
+   165,
+   339,
+   516,
+   622,
+   746
+  ],
+  "Hyundai|Ix35": [
+   357,
+   521,
+   670
+  ],
+  "Hyundai|Kona": [
+   133,
+   217,
+   234,
+   523,
+   746
+  ],
+  "Hyundai|Santa Fe": [
+   53,
+   141,
+   407,
+   450,
+   451,
+   517,
+   862
+  ],
+  "Hyundai|Tucson": [
+   78,
+   354,
+   463,
+   508,
+   519,
+   743,
+   791,
+   846
+  ],
+  "Hyundai|Veloster": [
+   670
+  ],
+  "Infiniti|Q30": [
+   834
+  ],
+  "Jaguar|E-pace": [
+   46,
+   101,
+   126,
+   330,
+   607,
+   799
+  ],
+  "Jaguar|F-pace": [
+   47,
+   126,
+   167,
+   330,
+   387,
+   471,
+   572,
+   799
+  ],
+  "Jaguar|Xe": [
+   47,
+   167,
+   330,
+   387,
+   799
+  ],
+  "Jaguar|Xf": [
+   47,
+   56,
+   167,
+   330,
+   387,
+   799
+  ],
+  "Jaguar|Xj": [
+   901
+  ],
+  "Jeep|Cherokee": [
+   125,
+   956
+  ],
+  "Jeep|Grand  Cherokee": [
+   210,
+   864
+  ],
+  "Jeep|Renegade": [
+   160,
+   401
+  ],
+  "Jeep|Wrangler": [
+   76,
+   210,
+   488,
+   678
+  ],
+  "Kia|Carens": [
+   67
+  ],
+  "Kia|Carnival": [
+   702
+  ],
+  "Kia|Niro": [
+   150,
+   173,
+   351,
+   509,
+   760
+  ],
+  "Kia|Optima": [
+   55,
+   366,
+   505
+  ],
+  "Kia|Picanto": [
+   66,
+   151,
+   156
+  ],
+  "Kia|Rio": [
+   134,
+   365
+  ],
+  "Kia|Sorento": [
+   298,
+   494,
+   505,
+   518,
+   581,
+   637,
+   699,
+   702
+  ],
+  "Kia|Soul": [
+   135,
+   173,
+   299,
+   300,
+   604,
+   681,
+   701,
+   760
+  ],
+  "Kia|Sportage": [
+   68,
+   123,
+   364,
+   413,
+   505,
+   509,
+   686
+  ],
+  "Kia|Stonic": [
+   151
+  ],
+  "Kia|XCeed": [
+   137,
+   637
+  ],
+  "Lancia|Ypsilon": [
+   179,
+   203,
+   252
+  ],
+  "Land Rover|Defender": [
+   35,
+   51,
+   77,
+   90,
+   386,
+   389,
+   477,
+   498,
+   527,
+   556,
+   571,
+   762
+  ],
+  "Land Rover|Discovery": [
+   25,
+   28,
+   29,
+   35,
+   51,
+   57,
+   386,
+   493,
+   500,
+   556,
+   712,
+   762,
+   800,
+   905,
+   906
+  ],
+  "Land Rover|Range Rover": [
+   25,
+   28,
+   29,
+   33,
+   35,
+   51,
+   98,
+   195,
+   321,
+   345,
+   386,
+   388,
+   390,
+   394,
+   395,
+   427,
+   432,
+   478,
+   485,
+   500,
+   556,
+   563,
+   571,
+   608,
+   674,
+   900,
+   905
+  ],
+  "Land Rover|Range Rover Velar": [
+   51,
+   386,
+   500,
+   571
+  ],
+  "Lexus|Is": [
+   444
+  ],
+  "Lexus|Nx": [
+   26,
+   154,
+   458
+  ],
+  "Lexus|UX": [
+   155
+  ],
+  "Maserati|Ghibli": [
+   623
+  ],
+  "Maserati|Levante": [
+   609,
+   623
+  ],
+  "Maserati|Quattroporte": [
+   623
+  ],
+  "Mazda|2": [
+   349,
+   728,
+   730
+  ],
+  "Mazda|3": [
+   603,
+   617,
    619,
-   623,
-   979,
+   725,
+   730,
+   737,
+   738,
+   739,
+   740,
+   741,
+   757,
+   812,
+   1003
+  ],
+  "Mazda|323": [
+   611
+  ],
+  "Mazda|5": [
+   349,
+   610,
+   619
+  ],
+  "Mazda|6": [
+   606,
+   619,
+   628,
+   725,
+   730,
+   737,
+   740,
+   770,
+   1025,
+   1081
+  ],
+  "Mazda|CX-3": [
+   605,
+   619,
+   730
+  ],
+  "Mazda|CX-30": [
+   648,
+   738,
+   759,
+   761,
+   876,
+   1003
+  ],
+  "Mazda|Cx-5": [
+   619,
+   725,
+   727,
+   730,
+   737,
+   740,
+   1001
+  ],
+  "Mazda|Mx-5": [
+   730,
+   742
+  ],
+  "Mazda|Rx-8": [
+   606,
+   770
+  ],
+  "Mercedes|300": [
+   651
+  ],
+  "Mercedes|AMG GT": [
+   147,
+   341,
+   342,
+   376,
+   479,
+   511,
+   545,
+   662,
+   754,
+   817,
+   850,
+   855,
+   947,
+   977,
+   986
+  ],
+  "Mercedes|Classe A": [
+   479,
+   481,
+   534,
+   733,
+   774,
+   855,
+   872,
+   930
+  ],
+  "Mercedes|Classe B": [
+   774,
+   855
+  ],
+  "Mercedes|Classe C": [
+   479,
+   480,
+   535,
+   651,
+   763,
+   769,
+   855,
+   857,
+   872,
+   951,
+   977
+  ],
+  "Mercedes|Classe Cls": [
+   855
+  ],
+  "Mercedes|Classe E": [
+   479,
+   525,
+   769,
+   790,
+   855,
+   857
+  ],
+  "Mercedes|Classe G": [
+   511
+  ],
+  "Mercedes|Classe S": [
+   479,
+   480,
+   491,
+   511,
+   525,
+   855,
+   872,
+   994
+  ],
+  "Mercedes|Sl": [
+   122,
+   341,
+   479,
+   482,
+   754,
+   855
+  ],
+  "Mercedes|Slk": [
+   754,
+   855,
+   972
+  ],
+  "Mercedes|Sprinter": [
+   445,
+   501,
+   515,
+   528,
+   529,
+   582,
+   683,
+   698,
+   852,
+   856,
+   858,
+   859,
+   868,
+   928,
+   929,
+   950,
+   952,
+   954,
+   962,
+   968,
+   969,
+   973,
+   983,
+   992,
+   1006,
+   1038,
+   1042
+  ],
+  "Mercedes|V": [
+   496,
+   524,
+   682,
+   692,
+   831,
+   852,
+   861,
+   865,
+   969,
+   980,
+   1002,
+   1029,
+   1033,
+   1039
+  ],
+  "Mercedes|Viano": [
+   437,
+   531,
+   969
+  ],
+  "Mini|Countryman": [
+   79,
+   91,
+   99,
+   128,
+   325,
+   336,
+   540
+  ],
+  "Mini|Mini": [
+   128,
+   540
+  ],
+  "Mitsubishi|Colt": [
+   22
+  ],
+  "Mitsubishi|Eclipse": [
+   795
+  ],
+  "Mitsubishi|Outlander": [
+   860
+  ],
+  "Mitsubishi|Pajero": [
+   772
+  ],
+  "Nissan|Juke": [
+   512,
+   577,
+   869,
+   935
+  ],
+  "Nissan|Leaf": [
+   490,
+   870
+  ],
+  "Nissan|Micra": [
+   200,
+   578
+  ],
+  "Nissan|Note": [
+   566,
+   869
+  ],
+  "Nissan|Pulsar": [
+   869
+  ],
+  "Nissan|Qashqai": [
+   95,
+   131,
+   261,
+   869
+  ],
+  "Nissan|Terrano": [
+   684
+  ],
+  "Nissan|X-trail": [
+   124,
+   684
+  ],
+  "Opel|Astra": [
+   176,
+   313,
+   436,
+   585,
+   673,
+   691
+  ],
+  "Opel|Cascada": [
+   313
+  ],
+  "Opel|Combo": [
+   116,
+   192,
+   403,
+   775,
+   866,
+   1051
+  ],
+  "Opel|Corsa": [
+   116,
+   306,
+   497,
+   625,
+   649,
+   707,
+   753,
+   773,
+   776
+  ],
+  "Opel|Crossland X": [
+   116,
+   1051
+  ],
+  "Opel|Frontera": [
+   206
+  ],
+  "Opel|Grandland X": [
+   116,
+   171,
+   174,
+   249,
+   331,
+   558,
+   589,
+   722,
+   731,
+   751,
+   755,
+   781,
+   804,
+   813,
+   841,
+   842,
    1005,
-   1022
+   1051,
+   1074,
+   1084
+  ],
+  "Opel|Insignia": [
+   385,
+   449,
+   752,
+   771,
+   778
+  ],
+  "Opel|Meriva": [
+   313
+  ],
+  "Opel|Mokka": [
+   170,
+   249,
+   313,
+   624,
+   703,
+   803
+  ],
+  "Opel|Vectra": [
+   313
+  ],
+  "Opel|Zafira": [
+   116,
+   117,
+   181,
+   273,
+   313,
+   381,
+   594,
+   602,
+   643,
+   656,
+   690,
+   710,
+   723,
+   765,
+   777,
+   779,
+   825,
+   878
+  ],
+  "Peugeot|108": [
+   789
+  ],
+  "Peugeot|2008": [
+   65,
+   80,
+   88,
+   115,
+   185,
+   256,
+   296,
+   309,
+   316,
+   398,
+   408,
+   507,
+   530,
+   584,
+   615,
+   640,
+   658,
+   785,
+   891,
+   961,
+   1019
+  ],
+  "Peugeot|208": [
+   36,
+   65,
+   74,
+   80,
+   88,
+   115,
+   172,
+   180,
+   296,
+   305,
+   309,
+   316,
+   358,
+   383,
+   408,
+   412,
+   424,
+   472,
+   507,
+   530,
+   554,
+   584,
+   586,
+   615,
+   640,
+   655,
+   658,
+   705,
+   715,
+   785,
+   877,
+   881,
+   884,
+   961,
+   965,
+   1004,
+   1019,
+   1058,
+   1090,
+   1098
+  ],
+  "Peugeot|3008": [
+   16,
+   80,
+   85,
+   87,
+   120,
+   169,
+   185,
+   187,
+   223,
+   241,
+   286,
+   296,
+   309,
+   334,
+   360,
+   370,
+   399,
+   408,
+   507,
+   553,
+   570,
+   615,
+   650,
+   653,
+   766,
+   785,
+   820,
+   891,
+   892,
+   897,
+   912,
+   934,
+   961,
+   1024,
+   1045,
+   1080,
+   1082,
+   1089,
+   1100,
+   1109
+  ],
+  "Peugeot|308": [
+   72,
+   74,
+   80,
+   169,
+   185,
+   241,
+   296,
+   297,
+   309,
+   315,
+   370,
+   408,
+   484,
+   507,
+   553,
+   583,
+   615,
+   618,
+   647,
+   785,
+   891,
+   961,
+   971,
+   1080,
+   1086,
+   1100
+  ],
+  "Peugeot|4007": [
+   1064,
+   1067,
+   1088
+  ],
+  "Peugeot|4008": [
+   953,
+   1070,
+   1072,
+   1101,
+   1106
+  ],
+  "Peugeot|5008": [
+   16,
+   80,
+   85,
+   87,
+   120,
+   169,
+   185,
+   187,
+   223,
+   241,
+   269,
+   296,
+   309,
+   360,
+   370,
+   399,
+   408,
+   507,
+   615,
+   766,
+   785,
+   819,
+   891,
+   961,
+   1024,
+   1053,
+   1068,
+   1080,
+   1100,
+   1102
+  ],
+  "Peugeot|508": [
+   80,
+   256,
+   269,
+   286,
+   296,
+   334,
+   507,
+   553,
+   570,
+   583,
+   650,
+   653,
+   659,
+   785,
+   820,
+   880,
+   892,
+   1100
+  ],
+  "Peugeot|Boxer": [
+   30,
+   110,
+   219,
+   296,
+   507,
+   806
+  ],
+  "Peugeot|Ion": [
+   303,
+   729,
+   1054
+  ],
+  "Peugeot|Partner": [
+   6,
+   72,
+   74,
+   80,
+   115,
+   189,
+   190,
+   237,
+   296,
+   398,
+   408,
+   507,
+   735,
+   785,
+   867,
+   889,
+   894,
+   961,
+   965,
+   1086
+  ],
+  "Peugeot|Rifter": [
+   6,
+   72,
+   74,
+   80,
+   115,
+   189,
+   190,
+   237,
+   296,
+   398,
+   402,
+   507,
+   735,
+   867,
+   889,
+   894,
+   965
+  ],
+  "Peugeot|Traveller": [
+   3,
+   24,
+   115,
+   127,
+   247,
+   289,
+   296,
+   380,
+   415,
+   456,
+   457,
+   507,
+   530,
+   588,
+   654,
+   688,
+   704,
+   717,
+   784,
+   785,
+   879,
+   882,
+   883,
+   885,
+   886,
+   887,
+   888,
+   941,
+   943,
+   945,
+   998,
+   1077,
+   1080,
+   1108
+  ],
+  "Porsche|911": [
+   7,
+   19,
+   45,
+   49,
+   276,
+   560,
+   601,
+   794,
+   811,
+   848
+  ],
+  "Porsche|Boxster": [
+   502,
+   666,
+   797,
+   849
+  ],
+  "Porsche|Cayenne": [
+   50,
+   665,
+   736,
+   748,
+   793,
+   844
+  ],
+  "Porsche|Cayman": [
+   502,
+   666,
+   797,
+   848,
+   849
+  ],
+  "Porsche|Macan": [
+   503,
+   548,
+   796
+  ],
+  "Porsche|Panamera": [
+   7,
+   276,
+   282,
+   548,
+   555,
+   668
+  ],
+  "Porsche|Taycan": [
+   40,
+   41,
+   42,
+   281,
+   353,
+   574,
+   666,
+   668,
+   794
+  ],
+  "Renault|Arkana": [
+   194
+  ],
+  "Renault|Captur": [
+   153,
+   161,
+   162,
+   898,
+   984,
+   1026,
+   1028,
+   1062,
+   1093,
+   1094
+  ],
+  "Renault|Clio": [
+   184,
+   565,
+   1026,
+   1028,
+   1031,
+   1062,
+   1093,
+   1094
+  ],
+  "Renault|Espace": [
+   161,
+   162,
+   462,
+   932,
+   1040
+  ],
+  "Renault|Kadjar": [
+   960,
+   982
+  ],
+  "Renault|Kangoo": [
+   1,
+   301,
+   474,
+   908,
+   1041,
+   1062
+  ],
+  "Renault|Koleos": [
+   323,
+   378
+  ],
+  "Renault|Megane": [
+   161,
+   162,
+   464,
+   550,
+   559,
+   564,
+   978,
+   982,
+   1048,
+   1063
+  ],
+  "Renault|Scenic": [
+   161,
+   162,
+   978,
+   1040,
+   1092
+  ],
+  "Renault|Talisman": [
+   978,
+   1040
+  ],
+  "Renault|Twingo": [
+   732
+  ],
+  "Renault|Zoe": [
+   417,
+   461,
+   557,
+   933,
+   1028,
+   1094,
+   1095,
+   1104
+  ],
+  "Seat|Alhambra": [
+   157,
+   158,
+   1035
+  ],
+  "Seat|Altea": [
+   157,
+   158
+  ],
+  "Seat|Arona": [
+   319,
+   758,
+   993
+  ],
+  "Seat|Ateca": [
+   37,
+   676
+  ],
+  "Seat|Exeo": [
+   229
+  ],
+  "Seat|Ibiza": [
+   319,
+   758,
+   993,
+   1011
+  ],
+  "Seat|Leon": [
+   157,
+   158,
+   182,
+   483,
+   652,
+   672,
+   700,
+   711
+  ],
+  "Seat|Toledo": [
+   157,
+   182
+  ],
+  "Skoda|Citigo": [
+   18,
+   48,
+   92,
+   211
+  ],
+  "Skoda|Fabia": [
+   18,
+   48,
+   92,
+   211,
+   317,
+   492,
+   726
+  ],
+  "Skoda|Kamiq": [
+   937,
+   1023
+  ],
+  "Skoda|Karoq": [
+   23,
+   48,
+   938
+  ],
+  "Skoda|Kodiaq": [
+   18,
+   23,
+   48,
+   89,
+   92,
+   708,
+   936,
+   938
+  ],
+  "Skoda|Octavia": [
+   18,
+   23,
+   48,
+   92,
+   211,
+   486,
+   598,
+   708,
+   936,
+   981
+  ],
+  "Skoda|Rapid": [
+   18,
+   48,
+   92,
+   211
+  ],
+  "Skoda|Roomster": [
+   18,
+   48,
+   92,
+   211
+  ],
+  "Skoda|Scala": [
+   937,
+   1023
+  ],
+  "Skoda|Superb": [
+   18,
+   23,
+   48,
+   92,
+   211,
+   317,
+   598,
+   708
+  ],
+  "Skoda|Yeti": [
+   18,
+   92,
+   211
+  ],
+  "Subaru|Forester": [
+   826,
+   1052
+  ],
+  "Subaru|Impreza": [
+   1052
+  ],
+  "Subaru|Legacy": [
+   1012
+  ],
+  "Subaru|Xv": [
+   1052
+  ],
+  "Suzuki|Grand Vitara": [
+   225
+  ],
+  "Suzuki|Ignis": [
+   264
+  ],
+  "Suzuki|Jimny": [
+   212
+  ],
+  "Suzuki|Swift": [
+   264,
+   405
+  ],
+  "Suzuki|Sx4": [
+   284
+  ],
+  "Suzuki|Vitara": [
+   284,
+   405
+  ],
+  "Tesla|Model 3": [
+   15,
+   435,
+   468,
+   514
+  ],
+  "Tesla|Model Y": [
+   435,
+   468,
+   514,
+   714
+  ],
+  "Toyota|Auris": [
+   419
+  ],
+  "Toyota|Avensis": [
+   442,
+   446
+  ],
+  "Toyota|Aygo": [
+   411,
+   639,
+   642,
+   644
+  ],
+  "Toyota|C-hr": [
+   419,
+   460
+  ],
+  "Toyota|Corolla": [
+   419,
+   442
+  ],
+  "Toyota|Land Cruiser": [
+   411
+  ],
+  "Toyota|Prius": [
+   205,
+   439,
+   591,
+   828
+  ],
+  "Toyota|Prius+": [
+   591
+  ],
+  "Toyota|Verso": [
+   4,
+   14,
+   102,
+   103,
+   104,
+   105,
+   152,
+   177,
+   279,
+   379,
+   409,
+   418,
+   442,
+   487,
+   576
+  ],
+  "Toyota|Yaris": [
+   411,
+   420,
+   459,
+   460
+  ],
+  "Volkswagen|Arteon": [
+   599,
+   600,
+   669,
+   792,
+   801,
+   873
+  ],
+  "Volkswagen|Bora": [
+   1032
+  ],
+  "Volkswagen|Caddy": [
+   70,
+   425,
+   453,
+   1030
+  ],
+  "Volkswagen|California": [
+   404,
+   495,
+   597
+  ],
+  "Volkswagen|Caravelle": [
+   13
+  ],
+  "Volkswagen|Eos": [
+   231,
+   344
+  ],
+  "Volkswagen|Fox": [
+   230,
+   344,
+   434,
+   475,
+   593,
+   1032
+  ],
+  "Volkswagen|Golf": [
+   183,
+   231,
+   324,
+   344,
+   475,
+   599,
+   600,
+   635,
+   801,
+   931,
+   944,
+   988,
+   1032
+  ],
+  "Volkswagen|Jetta": [
+   635,
+   1032
+  ],
+  "Volkswagen|Multivan": [
+   595
+  ],
+  "Volkswagen|New Beetle": [
+   1032
+  ],
+  "Volkswagen|Passat": [
+   183,
+   230,
+   231,
+   232,
+   314,
+   344,
+   434,
+   599,
+   600,
+   669,
+   792,
+   873,
+   1032
+  ],
+  "Volkswagen|Polo": [
+   230,
+   231,
+   232,
+   314,
+   344,
+   475,
+   593,
+   724,
+   830,
+   875,
+   995,
+   1032
+  ],
+  "Volkswagen|Sharan": [
+   231,
+   344
+  ],
+  "Volkswagen|T-cross": [
+   596,
+   874
+  ],
+  "Volkswagen|T-roc": [
+   142,
+   414,
+   599,
+   664,
+   944
+  ],
+  "Volkswagen|Tiguan": [
+   71,
+   350,
+   372,
+   599,
+   600,
+   635,
+   663,
+   667,
+   818,
+   944,
+   1007,
+   1032,
+   1034
+  ],
+  "Volkswagen|Tiguan Allspace": [
+   27,
+   75,
+   967
+  ],
+  "Volkswagen|Touareg": [
+   265,
+   348,
+   629,
+   633,
+   989,
+   1015,
+   1032
   ],
   "Volkswagen|Touran": [
-   66,
-   404,
-   934,
-   1024
+   71,
+   414,
+   944,
+   1034
   ],
   "Volvo|S60": [
-   683,
-   778,
-   844,
-   975,
-   977,
-   981,
-   1004,
-   1006,
-   1007
+   693,
+   788,
+   854,
+   985,
+   987,
+   991,
+   1014,
+   1016,
+   1017
   ],
   "Volvo|S80": [
-   844,
-   975,
-   977
+   854,
+   985,
+   987
   ],
   "Volvo|V40": [
-   844,
-   975,
-   1006,
-   1007
+   854,
+   985,
+   1016,
+   1017
   ],
   "Volvo|V60": [
-   683,
-   777,
-   778,
-   844,
-   975,
-   977,
-   981,
-   1004,
-   1006,
-   1007
+   693,
+   787,
+   788,
+   854,
+   985,
+   987,
+   991,
+   1014,
+   1016,
+   1017
   ],
   "Volvo|V70": [
-   844,
-   975,
-   977,
-   1006,
-   1007
+   854,
+   985,
+   987,
+   1016,
+   1017
   ],
   "Volvo|Xc40": [
-   650,
-   683,
-   929,
+   660,
+   693,
    939,
-   960,
-   1004
+   949,
+   970,
+   1014
   ],
   "Volvo|Xc60": [
-   683,
-   685,
-   777,
-   778,
-   841,
-   844,
-   975,
-   977,
-   1004
+   693,
+   695,
+   787,
+   788,
+   851,
+   854,
+   985,
+   987,
+   1014
   ],
   "Volvo|Xc70": [
-   844,
-   975,
-   977
+   854,
+   985,
+   987
   ],
   "Volvo|Xc90": [
-   683,
-   685,
-   777,
-   778,
-   806,
-   1004
+   693,
+   695,
+   787,
+   788,
+   816,
+   1014
   ]
  }
 };
