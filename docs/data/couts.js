@@ -6,18 +6,18 @@ window.COUTS = {
   "electricite": "CRE, tarif réglementé de vente d'électricité, option Base 6 kVA, prix TTC du kWh en vigueur depuis le 01/08/2026"
  },
  "licence": "Licence Ouverte 2.0",
- "mise_a_jour": "2026-12-28",
+ "mise_a_jour": "2026-12-29",
  "versions_ademe": 3604,
  "prix": {
   "gazole": 1.952,
   "e10": 1.904,
-  "sp95": 1.967,
-  "sp98": 2.006,
+  "sp95": 1.968,
+  "sp98": 2.007,
   "kwh": 0.2001
  },
  "kwh_depuis": "01/08/2026",
- "prix_releve": "2026-12-28",
- "stations": 9851,
+ "prix_releve": "2026-12-29",
+ "stations": 9850,
  "pompe": {
   "Essence": "e10",
   "Diesel": "gazole",
