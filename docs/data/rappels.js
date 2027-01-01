@@ -3,7 +3,7 @@ window.RAPPELS = {
  "source": "RappelConso (DGCCRF), jeu « RappelConso V2 - Rappels de produits », sous-catégorie « automobiles, motos, scooters »",
  "jeu_de_donnees": "https://data.economie.gouv.fr/explore/dataset/rappelconso-v2-gtin-espaces/",
  "licence": "Licence Ouverte 2.0",
- "mise_a_jour": "2026-12-31",
+ "mise_a_jour": "2027-01-01",
  "fiches_lues": 1870,
  "rappels": [
   {
